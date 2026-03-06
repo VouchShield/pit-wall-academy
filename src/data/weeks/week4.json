@@ -1,0 +1,657 @@
+{
+  "week": 4,
+  "grandPrix": "British Grand Prix",
+  "circuit": "Silverstone",
+  "sessions": [
+    {
+      "sessionId": "maths_1",
+      "subject": "maths",
+      "title": "Grid Patterns: Sequences",
+      "briefing": "Silverstone is all about rhythm — fast corners, smooth straights. Number sequences have rhythm too. Find the pattern, predict the next number!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Nose Cone",
+      "questions": [
+        {
+          "id": "w4_m1_q1",
+          "stem": "The pit crew counts laps in groups of 4:\n4, 8, 12, 16, ___\nWhat is the next number?",
+          "inputType": "number_input",
+          "correctAnswer": "20",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Look at the sequence: 4, 8, 12, 16.",
+              "Find the difference: 8-4=4, 12-8=4, 16-12=4.",
+              "The rule is: add 4 each time.",
+              "16 + 4 = 20. ✓"
+            ]
+          },
+          "pitWallHint": "What is the difference between each pair of numbers?"
+        },
+        {
+          "id": "w4_m1_q2",
+          "stem": "Which rule describes this sequence?\n5, 10, 15, 20, 25",
+          "inputType": "multiple_choice",
+          "options": ["Add 5 each time", "Multiply by 2 each time", "Add 4 each time", "Subtract 5 each time"],
+          "correctIndex": 0,
+          "correctAnswer": "Add 5 each time",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Find the difference: 10-5=5, 15-10=5, 20-15=5.",
+              "The gap between each term is always 5.",
+              "If it were ×2, the sequence would be 5, 10, 20, 40 — too big!",
+              "The rule is: add 5 each time. ✓"
+            ]
+          },
+          "pitWallHint": "Subtract consecutive terms. What number do you always get?"
+        },
+        {
+          "id": "w4_m1_q3",
+          "stem": "The car's engine boost doubles each lap:\n3, 6, 12, 24, ___\nWhat comes next?",
+          "inputType": "multiple_choice",
+          "options": ["48", "36", "30", "28"],
+          "correctIndex": 0,
+          "correctAnswer": "48",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Check: is each term double the previous? 6÷3=2, 12÷6=2, 24÷12=2. Yes!",
+              "The rule is: multiply by 2.",
+              "24 × 2 = 48.",
+              "The next boost reading is 48! ✓"
+            ]
+          },
+          "pitWallHint": "Doubling means ×2. What is 24 × 2?"
+        },
+        {
+          "id": "w4_m1_q4",
+          "stem": "A tyre sensor records these values:\n14, ___, 28, 35, 42\nWhat is the missing reading?",
+          "inputType": "number_input",
+          "correctAnswer": "21",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Find the difference using known terms: 35-28=7, 42-35=7.",
+              "The rule is: add 7 each time.",
+              "Go back: 28 - 7 = 21. Check: 14 + 7 = 21. ✓",
+              "The missing sensor reading is 21! ✓"
+            ]
+          },
+          "pitWallHint": "Find the difference between two consecutive terms you CAN see first."
+        },
+        {
+          "id": "w4_m1_q5",
+          "stem": "Fuel laps are counting down:\n100, 90, 80, ___, 60, 50\nWhat is the missing number?",
+          "inputType": "number_input",
+          "correctAnswer": "70",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "The sequence is decreasing: 100, 90, 80, ___, 60, 50.",
+              "Difference: 100-90=10, 90-80=10. Rule: subtract 10.",
+              "80 - 10 = 70.",
+              "The missing fuel lap count is 70! ✓"
+            ]
+          },
+          "pitWallHint": "This is a decreasing sequence. What is being subtracted each time?"
+        },
+        {
+          "id": "w4_m1_q6",
+          "stem": "Drag the missing lap time into the sequence:\n9, 18, 27, ___, 45",
+          "inputType": "drag_and_drop",
+          "dragItems": ["36", "30", "40", "33"],
+          "dropZoneLabel": "Missing term (9, 18, 27, ___, 45)",
+          "correctAnswer": "36",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "These are multiples of 9: 9×1=9, 9×2=18, 9×3=27, 9×4=?, 9×5=45.",
+              "9 × 4 = 36.",
+              "Check: 27 + 9 = 36 ✓, 36 + 9 = 45 ✓.",
+              "The missing term is 36! ✓"
+            ]
+          },
+          "pitWallHint": "These are multiples of 9. What is 9 × 4?"
+        },
+        {
+          "id": "w4_m1_q7",
+          "stem": "A special sequence uses the rule: multiply by 2, then add 1.\nStarting at 1:\n1 → 3 → 7 → 15 → ___\nWhat comes next?",
+          "inputType": "number_input",
+          "correctAnswer": "31",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Rule: (previous term × 2) + 1.",
+              "Check: 1×2+1=3 ✓, 3×2+1=7 ✓, 7×2+1=15 ✓.",
+              "Apply to 15: 15 × 2 = 30, then 30 + 1 = 31.",
+              "The next term is 31! ✓"
+            ]
+          },
+          "pitWallHint": "Try: (last number × 2) + 1"
+        },
+        {
+          "id": "w4_m1_q8",
+          "stem": "Which number does NOT belong in this sequence?\n4, 8, 12, 17, 20, 24",
+          "inputType": "multiple_choice",
+          "options": ["17", "8", "20", "24"],
+          "correctIndex": 0,
+          "correctAnswer": "17",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Find the rule: 8-4=4, 12-8=4. The rule is add 4.",
+              "After 12 should be 12+4=16, then 20, 24.",
+              "But the sequence shows 17 instead of 16!",
+              "17 does NOT belong. The sequence should be 4, 8, 12, 16, 20, 24. ✓"
+            ]
+          },
+          "pitWallHint": "Find the rule, then check each term. Which one breaks the pattern?"
+        }
+      ]
+    },
+    {
+      "sessionId": "maths_2",
+      "subject": "maths",
+      "title": "Position & Rules",
+      "briefing": "Every lap has a lap number. Every position in a sequence has a value. Can you find the rule and work out any term — without listing every number first?",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Halo",
+      "questions": [
+        {
+          "id": "w4_m2_q1",
+          "stem": "Sequence: 4, 8, 12, 16...\nWhat is the 4th term?",
+          "inputType": "multiple_choice",
+          "options": ["16", "20", "12", "24"],
+          "correctIndex": 0,
+          "correctAnswer": "16",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "List the terms: term 1=4, term 2=8, term 3=12, term 4=?",
+              "Rule: add 4 each time.",
+              "Term 4: 12 + 4 = 16. Or: 4 × 4 = 16.",
+              "The 4th term is 16! ✓"
+            ]
+          },
+          "pitWallHint": "Count along the sequence to reach the 4th position."
+        },
+        {
+          "id": "w4_m2_q2",
+          "stem": "Sequence: 2, 4, 6, 8...\nWhat is the 6th term?",
+          "inputType": "number_input",
+          "correctAnswer": "12",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "These are even numbers — multiples of 2.",
+              "Term 1=2, term 2=4, term 3=6, term 4=8, term 5=10, term 6=12.",
+              "Or use: term n = 2 × n. Term 6 = 2 × 6 = 12.",
+              "The 6th term is 12! ✓"
+            ]
+          },
+          "pitWallHint": "These are even numbers. What is 2 × 6?"
+        },
+        {
+          "id": "w4_m2_q3",
+          "stem": "A sequence starts at 50 and subtracts 10 each time.\nWhat is the 3rd term?\n50, 40, ___",
+          "inputType": "multiple_choice",
+          "options": ["30", "20", "40", "25"],
+          "correctIndex": 0,
+          "correctAnswer": "30",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Term 1: 50.",
+              "Term 2: 50 - 10 = 40.",
+              "Term 3: 40 - 10 = 30.",
+              "The 3rd term is 30! ✓"
+            ]
+          },
+          "pitWallHint": "Start at 50 and subtract 10 twice to reach position 3."
+        },
+        {
+          "id": "w4_m2_q4",
+          "stem": "Sequence: 7, 14, 21, 28...\nWhat is the 7th term?",
+          "inputType": "number_input",
+          "correctAnswer": "49",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "These are multiples of 7.",
+              "Term n = 7 × n.",
+              "Term 7 = 7 × 7 = 49.",
+              "The 7th term is 49! ✓"
+            ]
+          },
+          "pitWallHint": "These are the 7 times table. What is 7 × 7?"
+        },
+        {
+          "id": "w4_m2_q5",
+          "stem": "A sequence starts at 2 and the rule is ×3:\n2, 6, 18, ___\nWhat is the 4th term?",
+          "inputType": "multiple_choice",
+          "options": ["54", "36", "21", "48"],
+          "correctIndex": 0,
+          "correctAnswer": "54",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Rule: multiply by 3 each time.",
+              "Term 1: 2. Term 2: 2×3=6. Term 3: 6×3=18.",
+              "Term 4: 18 × 3 = 54.",
+              "The 4th term is 54! ✓"
+            ]
+          },
+          "pitWallHint": "Multiply the last term (18) by 3."
+        },
+        {
+          "id": "w4_m2_q6",
+          "stem": "Drag the missing 5th term into the sequence:\n11, 22, 33, 44, ___",
+          "inputType": "drag_and_drop",
+          "dragItems": ["55", "60", "48", "50"],
+          "dropZoneLabel": "5th term (11, 22, 33, 44, ___)",
+          "correctAnswer": "55",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "These are multiples of 11.",
+              "Term n = 11 × n.",
+              "Term 5 = 11 × 5 = 55.",
+              "The 5th term is 55! ✓"
+            ]
+          },
+          "pitWallHint": "These are the 11 times table. What is 11 × 5?"
+        },
+        {
+          "id": "w4_m2_q7",
+          "stem": "Sequence: 5, 10, 15, 20...\nAt which position does the number 60 appear?",
+          "inputType": "number_input",
+          "correctAnswer": "12",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "These are multiples of 5. Term n = 5 × n.",
+              "We need: 5 × n = 60.",
+              "Divide: 60 ÷ 5 = 12.",
+              "60 appears at position 12! ✓"
+            ]
+          },
+          "pitWallHint": "If term n = 5 × n, divide 60 by 5 to find the position."
+        },
+        {
+          "id": "w4_m2_q8",
+          "stem": "Sequence rule: start at 3, add 7 each time.\nTerms: 3, 10, 17, 24, 31, 38, 45...\nWhich of these numbers is NOT in this sequence?",
+          "inputType": "multiple_choice",
+          "options": ["22", "17", "31", "45"],
+          "correctIndex": 0,
+          "correctAnswer": "22",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Rule: start at 3, add 7. Terms: 3, 10, 17, 24, 31, 38, 45...",
+              "Check 22: after 17, next is 17+7=24. There is no 22!",
+              "17 ✓, 31 ✓, 45 ✓ are all valid terms.",
+              "22 is NOT in this sequence. ✓"
+            ]
+          },
+          "pitWallHint": "List the terms: 3, 10, 17, 24... Which option doesn't appear?"
+        }
+      ]
+    },
+    {
+      "sessionId": "english_1",
+      "subject": "english",
+      "title": "Tracking the Team: Pronoun Referents",
+      "briefing": "Team radio crackles with 'he', 'she', 'they', 'it'. But who or what do they actually mean? Careful readers always track the referent!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Bargeboards",
+      "questions": [
+        {
+          "id": "w4_e1_q1",
+          "stem": "Read this passage:\n\"Carlos drove the fastest lap of the race. He pumped his fist in celebration.\"\n\nWho does 'He' refer to in the second sentence?",
+          "inputType": "multiple_choice",
+          "options": ["Carlos", "The race", "His fist", "The engineer"],
+          "correctIndex": 0,
+          "correctAnswer": "Carlos",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Carlos drove the fastest lap of the race. He pumped his fist.",
+            "reasoning": "The pronoun 'He' is in the second sentence. The subject of the first sentence is 'Carlos'. Since no new person is introduced, 'He' refers back to Carlos — the same person we just read about.",
+            "samLine": "When a pronoun appears right after a name, it almost always refers back to that name!"
+          },
+          "pitWallHint": "Who was mentioned in the sentence just before 'He'?"
+        },
+        {
+          "id": "w4_e1_q2",
+          "stem": "Read this passage:\n\"Lena had been the chief engineer for five years. She knew every bolt on the car.\"\n\nWho does 'She' refer to?",
+          "inputType": "multiple_choice",
+          "options": ["Lena", "The car", "The bolt", "The team"],
+          "correctIndex": 0,
+          "correctAnswer": "Lena",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Lena had been the chief engineer for five years. She knew every bolt on the car.",
+            "reasoning": "'She' is a female pronoun — it refers to a person. The only female person mentioned is Lena. Engineers are people, not cars or bolts.",
+            "samLine": "Look for the nearest person who matches the pronoun — 'she' always refers to a female person!"
+          },
+          "pitWallHint": "Who is the only person mentioned? 'She' must refer to a person."
+        },
+        {
+          "id": "w4_e1_q3",
+          "stem": "Read this passage:\n\"The mechanics and the driver had discussed the strategy all morning. They decided to pit on lap 28.\"\n\nTap who 'They' refers to in the second sentence.",
+          "inputType": "text_tap_select",
+          "passage": "The mechanics and the driver had discussed the strategy all morning. They decided to pit on lap 28.",
+          "selectableSegments": ["The mechanics", "the driver", "The mechanics and the driver", "the strategy"],
+          "correctAnswer": "The mechanics and the driver",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The mechanics and the driver had discussed the strategy all morning. They decided to pit on lap 28.",
+            "reasoning": "'They' is a plural pronoun — it refers to more than one person. The only plural group in this passage is 'the mechanics and the driver' together.",
+            "samLine": "'They' is always plural — look for a group, not just one person!"
+          },
+          "pitWallHint": "'They' is a plural pronoun. Look for a group, not just one person."
+        },
+        {
+          "id": "w4_e1_q4",
+          "stem": "Read this passage:\n\"The red car had taken an early lead. But by lap 10, it was struggling on worn tyres.\"\n\nWhat does 'it' refer to?",
+          "inputType": "multiple_choice",
+          "options": ["The red car", "Lap 10", "The tyres", "The lead"],
+          "correctIndex": 0,
+          "correctAnswer": "The red car",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The red car had taken an early lead. But by lap 10, it was struggling on worn tyres.",
+            "reasoning": "'It' is used for things (not people). The main subject of this passage is the red car. Cars struggle on worn tyres — the red car is struggling. So 'it' = the red car.",
+            "samLine": "Ask yourself: what is performing the action described? That gives you the referent!"
+          },
+          "pitWallHint": "What is the topic of this passage? 'It' most likely refers to the main subject."
+        },
+        {
+          "id": "w4_e1_q5",
+          "stem": "Read this passage:\n\"The pit crew radioed the driver with the updated strategy. His reply came instantly — he was ready to box.\"\n\nWho does 'His' refer to?",
+          "inputType": "multiple_choice",
+          "options": ["The driver", "The pit crew", "The strategy", "The radio"],
+          "correctIndex": 0,
+          "correctAnswer": "The driver",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The pit crew radioed the driver with the updated strategy. His reply came instantly.",
+            "reasoning": "'His reply' — the reply came from whoever was radioed. The pit crew radioed the driver. The driver replied. 'His reply' = the driver's reply.",
+            "samLine": "Possessive pronouns like 'his' show ownership — ask who owns the thing described!"
+          },
+          "pitWallHint": "A reply comes from the person being spoken to. Who was radioed?"
+        },
+        {
+          "id": "w4_e1_q6",
+          "stem": "Read this passage:\n\"Sam and Tom were both working on the front wing. Tom had been awake since 4am, and he looked exhausted.\"\n\nTap who 'he' refers to in the second sentence.",
+          "inputType": "text_tap_select",
+          "passage": "Sam and Tom were both working on the front wing. Tom had been awake since 4am, and he looked exhausted.",
+          "selectableSegments": ["Sam", "Tom", "Sam and Tom", "4am"],
+          "correctAnswer": "Tom",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Tom had been awake since 4am, and he looked exhausted.",
+            "reasoning": "The second sentence focuses on Tom — 'Tom had been awake since 4am.' The pronoun 'he' continues talking about the same person. If 'he' meant Sam, the sentence would switch subjects.",
+            "samLine": "When a sentence continues about one person, the pronoun refers to the last named subject in that sentence!"
+          },
+          "pitWallHint": "The second sentence starts by talking about Tom. Who does 'he' continue to talk about?"
+        },
+        {
+          "id": "w4_e1_q7",
+          "stem": "Read this passage:\n\"After the crash, the safety car was deployed. Several drivers complained it had ruined their strategies. The team principal said he understood their frustration.\"\n\nIn the last sentence, who does 'their' refer to?",
+          "inputType": "multiple_choice",
+          "options": ["Several drivers", "The team principal", "The safety car", "The pit crew"],
+          "correctIndex": 0,
+          "correctAnswer": "Several drivers",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Several drivers complained it had ruined their strategies. The team principal said he understood their frustration.",
+            "reasoning": "'Their frustration' — whose frustration? The drivers complained and were frustrated. The team principal understood the drivers' frustration. 'Their' = several drivers.",
+            "samLine": "When 'their' appears, ask: whose thing is this? Trace back to find the group who owns it!"
+          },
+          "pitWallHint": "Who was frustrated in this passage? 'Their frustration' belongs to those people."
+        },
+        {
+          "id": "w4_e1_q8",
+          "stem": "Read this passage:\n\"The mechanics worked through the entire night. By morning, they had completely rebuilt the front suspension. Their dedication amazed the whole team.\"\n\nWho does 'Their' refer to in the final sentence?",
+          "inputType": "multiple_choice",
+          "options": ["The mechanics", "The whole team", "The front suspension", "The engineers"],
+          "correctIndex": 0,
+          "correctAnswer": "The mechanics",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The mechanics worked through the entire night... Their dedication amazed the whole team.",
+            "reasoning": "'Their dedication' means the dedication belonging to some group. The mechanics worked through the night — they showed dedication. 'Their' = the mechanics.",
+            "samLine": "Track the noun through the whole paragraph — pronouns carry that same referent until a new subject appears!"
+          },
+          "pitWallHint": "Who worked through the night and showed dedication? 'Their' refers to those people."
+        }
+      ]
+    },
+    {
+      "sessionId": "english_2",
+      "subject": "english",
+      "title": "Pit Lane Pronouns",
+      "briefing": "More pronouns, trickier passages! Track 'he', 'she', 'they', 'it', and 'their' through texts with multiple characters. Stay sharp — the referent can be sneaky!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Floor",
+      "questions": [
+        {
+          "id": "w4_e2_q1",
+          "stem": "Read this passage:\n\"The new front wing had been fitted just before qualifying. It gave the car much better downforce.\"\n\nWhat does 'It' refer to?",
+          "inputType": "multiple_choice",
+          "options": ["The new front wing", "Qualifying", "The car", "Downforce"],
+          "correctIndex": 0,
+          "correctAnswer": "The new front wing",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The new front wing had been fitted just before qualifying. It gave the car much better downforce.",
+            "reasoning": "'It' gave the car downforce. Wings create downforce — the front wing is the subject of the first sentence. 'It' continues referring to the front wing.",
+            "samLine": "The pronoun 'it' usually refers to the main object from the previous sentence!"
+          },
+          "pitWallHint": "What was the main thing introduced in the sentence before 'It'?"
+        },
+        {
+          "id": "w4_e2_q2",
+          "stem": "Read this passage:\n\"The team's new recruit had just arrived from a junior series. She had won three championships before joining.\"\n\nWho does 'She' refer to?",
+          "inputType": "multiple_choice",
+          "options": ["The team's new recruit", "The junior series", "The team", "The championship"],
+          "correctIndex": 0,
+          "correctAnswer": "The team's new recruit",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The team's new recruit had just arrived from a junior series. She had won three championships.",
+            "reasoning": "'She' is a female pronoun — it refers to a person. The only person mentioned is the new recruit. Junior series and championships are not people.",
+            "samLine": "Match the pronoun to a person of the right gender — 'she' always refers to a female person!"
+          },
+          "pitWallHint": "Who is the only person mentioned? 'She' must refer to a person."
+        },
+        {
+          "id": "w4_e2_q3",
+          "stem": "Read this passage:\n\"The engineers and the data analysts stayed late to review the telemetry. They found a small but crucial error in the suspension setup.\"\n\nTap who 'They' refers to.",
+          "inputType": "text_tap_select",
+          "passage": "The engineers and the data analysts stayed late to review the telemetry. They found a small but crucial error in the suspension setup.",
+          "selectableSegments": ["The engineers", "the data analysts", "The engineers and the data analysts", "the telemetry"],
+          "correctAnswer": "The engineers and the data analysts",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The engineers and the data analysts stayed late... They found a small but crucial error.",
+            "reasoning": "'They' is plural. The group that stayed late was 'the engineers and the data analysts' together. They both found the error together.",
+            "samLine": "Plural pronouns refer to the whole group — not just one part of it!"
+          },
+          "pitWallHint": "'They' is plural — it refers to everyone who stayed late."
+        },
+        {
+          "id": "w4_e2_q4",
+          "stem": "Read this passage:\n\"The team principal and the head engineer were debating the strategy. The principal felt their plan was far too risky.\"\n\nWho does 'their' refer to?",
+          "inputType": "multiple_choice",
+          "options": ["The team principal and the head engineer", "The team principal only", "The head engineer only", "The whole race team"],
+          "correctIndex": 0,
+          "correctAnswer": "The team principal and the head engineer",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The team principal and the head engineer were debating the strategy. The principal felt their plan was far too risky.",
+            "reasoning": "'Their plan' — whose plan? They were debating it together. The plan belonged to both of them. 'Their' = the team principal and the head engineer.",
+            "samLine": "'Their' shows joint ownership — if two people have something together, 'their' refers to both!"
+          },
+          "pitWallHint": "Whose plan was being discussed? Both people were involved in the debate."
+        },
+        {
+          "id": "w4_e2_q5",
+          "stem": "Read this passage:\n\"Max and Lewis both pushed hard in the final laps. Max made a bold move at Turn 4. He just missed the apex.\"\n\nWho does 'He' refer to in the last sentence?",
+          "inputType": "multiple_choice",
+          "options": ["Max", "Lewis", "Both Max and Lewis", "The apex"],
+          "correctIndex": 0,
+          "correctAnswer": "Max",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Max made a bold move at Turn 4. He just missed the apex.",
+            "reasoning": "The sentence before 'He' describes Max's action. 'He' continues the same subject — Max made a move, and he (Max) missed the apex. Lewis isn't mentioned in that sentence.",
+            "samLine": "When two people are in a text, the pronoun usually refers to whoever was mentioned most recently!"
+          },
+          "pitWallHint": "Which person was the last one mentioned doing an action?"
+        },
+        {
+          "id": "w4_e2_q6",
+          "stem": "Read this passage:\n\"The pit stop was completed in 2.3 seconds. It broke the record for the fastest stop of the season.\"\n\nTap what 'It' refers to.",
+          "inputType": "text_tap_select",
+          "passage": "The pit stop was completed in 2.3 seconds. It broke the record for the fastest stop of the season.",
+          "selectableSegments": ["The pit stop", "2.3 seconds", "the record", "the season"],
+          "correctAnswer": "The pit stop",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The pit stop was completed in 2.3 seconds. It broke the record.",
+            "reasoning": "What broke the record? The pit stop! '2.3 seconds' is a time — it can't break a record on its own. 'It' = the pit stop.",
+            "samLine": "Ask what performed the action in the second sentence — that's your referent!"
+          },
+          "pitWallHint": "What was the subject of the first sentence? That's most likely 'It'."
+        },
+        {
+          "id": "w4_e2_q7",
+          "stem": "Read this passage:\n\"The team's clever strategy put them in a strong position for the final stint.\"\n\nDrag the word or phrase 'them' refers to into the drop zone.",
+          "inputType": "drag_and_drop",
+          "dragItems": ["the team", "the strategy", "the final stint", "a strong position"],
+          "dropZoneLabel": "What does 'them' refer to?",
+          "correctAnswer": "the team",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The team's clever strategy put them in a strong position.",
+            "reasoning": "'Them' is the object — who was placed in a strong position? The team! The strategy (the plan) put the team in a good spot. 'Them' = the team.",
+            "samLine": "Ask 'who benefits from this action?' — that's often the referent of 'them'!"
+          },
+          "pitWallHint": "Who was placed in a strong position? The strategy put someone there."
+        },
+        {
+          "id": "w4_e2_q8",
+          "stem": "Read this passage:\n\"After the race, the drivers gathered for the press conference. The winner thanked his team before anyone else. He said they had made his result possible.\"\n\nIn the last sentence, who does 'they' refer to?",
+          "inputType": "multiple_choice",
+          "options": ["His team", "The drivers", "The press conference", "The winner"],
+          "correctIndex": 0,
+          "correctAnswer": "His team",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The winner thanked his team before anyone else. He said they had made his result possible.",
+            "reasoning": "The winner thanked 'his team'. In the next sentence, 'He' = the winner and 'they' = the team he thanked. He is saying: 'my team made my result possible.'",
+            "samLine": "When a pronoun follows a mention of a group, it usually refers to that same group — trace it back!"
+          },
+          "pitWallHint": "Who did the winner just thank? 'They' refers to those people."
+        }
+      ]
+    }
+  ]
+}

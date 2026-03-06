@@ -1,0 +1,659 @@
+{
+  "week": 5,
+  "grandPrix": "Japanese Grand Prix",
+  "circuit": "Suzuka",
+  "sessions": [
+    {
+      "sessionId": "maths_1",
+      "subject": "maths",
+      "title": "Reading the Race Data",
+      "briefing": "The data engineers at Suzuka track everything — lap times, pit stops, tyre compounds. Can you read the charts and extract the key numbers the team needs?",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Sidepods",
+      "questions": [
+        {
+          "id": "w5_m1_q1",
+          "stem": "This bar chart shows pit stops made by 4 teams:\nRed Team: 3 stops\nBlue Team: 5 stops\nSilver Team: 2 stops\nOrange Team: 4 stops\n\nWhich team made the most pit stops?",
+          "inputType": "multiple_choice",
+          "options": ["Blue Team", "Red Team", "Orange Team", "Silver Team"],
+          "correctIndex": 0,
+          "correctAnswer": "Blue Team",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Read the values: Red=3, Blue=5, Silver=2, Orange=4.",
+              "Find the highest value: 5.",
+              "5 belongs to Blue Team.",
+              "Blue Team made the most pit stops! ✓"
+            ]
+          },
+          "pitWallHint": "Find the highest number in the chart."
+        },
+        {
+          "id": "w5_m1_q2",
+          "stem": "A tally chart shows tyre sets used each day:\nMonday: |||| (4)\nTuesday: |||| | (6)\nWednesday: |||| (4)\n\nHow many tyre sets were used in total across all three days?",
+          "inputType": "number_input",
+          "correctAnswer": "14",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Read each day's tally: Monday=4, Tuesday=6, Wednesday=4.",
+              "Add all three together: 4 + 6 + 4.",
+              "4 + 6 = 10, then 10 + 4 = 14.",
+              "14 tyre sets were used in total! ✓"
+            ]
+          },
+          "pitWallHint": "Add all three days together."
+        },
+        {
+          "id": "w5_m1_q3",
+          "stem": "A pictograph shows fan attendance:\nEach symbol (🏁) = 1000 fans\n\nSuzuka: 🏁🏁🏁🏁🏁 (5 symbols)\nMonza: 🏁🏁🏁 (3 symbols)\n\nHow many fans attended Suzuka?",
+          "inputType": "multiple_choice",
+          "options": ["5000", "3000", "500", "50000"],
+          "correctIndex": 0,
+          "correctAnswer": "5000",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Each symbol represents 1000 fans.",
+              "Suzuka has 5 symbols.",
+              "5 × 1000 = 5000.",
+              "5000 fans attended Suzuka! ✓"
+            ]
+          },
+          "pitWallHint": "Multiply the number of symbols by the key value (1000)."
+        },
+        {
+          "id": "w5_m1_q4",
+          "stem": "The lap time chart shows:\nTeam A fastest lap: 1 min 28 sec\nTeam B fastest lap: 1 min 43 sec\n\nHow many seconds faster is Team A than Team B?",
+          "inputType": "number_input",
+          "correctAnswer": "15",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Convert both to seconds: Team A = 60+28 = 88 seconds, Team B = 60+43 = 103 seconds.",
+              "Find the difference: 103 - 88 = 15.",
+              "Team A is 15 seconds faster.",
+              "The difference is 15 seconds! ✓"
+            ]
+          },
+          "pitWallHint": "Convert to seconds first, then subtract."
+        },
+        {
+          "id": "w5_m1_q5",
+          "stem": "A pictograph shows race wins this season:\nEach symbol (🏆) = 2 wins\n\nTeam X: 🏆🏆🏆🏆 (4 symbols)\n\nHow many wins does Team X have?",
+          "inputType": "multiple_choice",
+          "options": ["8", "4", "2", "6"],
+          "correctIndex": 0,
+          "correctAnswer": "8",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Each symbol = 2 wins.",
+              "Team X has 4 symbols.",
+              "4 × 2 = 8.",
+              "Team X has 8 wins! ✓"
+            ]
+          },
+          "pitWallHint": "Multiply the number of symbols by 2 (the key value)."
+        },
+        {
+          "id": "w5_m1_q6",
+          "stem": "Drag the teams in order of pit stops from LEAST to MOST:\nSilver Team: 2 stops\nRed Team: 3 stops\nOrange Team: 4 stops\nBlue Team: 5 stops",
+          "inputType": "drag_and_drop",
+          "dragItems": ["Silver Team", "Red Team", "Orange Team", "Blue Team"],
+          "dropZoneLabel": "Least stops → Most stops (drag the correct answer first)",
+          "correctAnswer": "Silver Team",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Read the values: Silver=2, Red=3, Orange=4, Blue=5.",
+              "Order from smallest to largest: 2, 3, 4, 5.",
+              "That's: Silver, Red, Orange, Blue.",
+              "Silver Team had the fewest stops (2)! ✓"
+            ]
+          },
+          "pitWallHint": "Which team has the smallest number? That goes first."
+        },
+        {
+          "id": "w5_m1_q7",
+          "stem": "The race data shows points scored by a driver each round:\nRound 1: 25\nRound 2: 18\nRound 3: 15\nRound 4: 12\nRound 5: 8\n\nHow many points did the driver score in total?",
+          "inputType": "number_input",
+          "correctAnswer": "78",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "List the values: 25, 18, 15, 12, 8.",
+              "Add in steps: 25+18=43.",
+              "43+15=58. Then 58+12=70. Then 70+8=78.",
+              "Total points = 78! ✓"
+            ]
+          },
+          "pitWallHint": "Add all five values together, one at a time."
+        },
+        {
+          "id": "w5_m1_q8",
+          "stem": "A line graph shows a team's lap times over 5 laps:\nLap 1: 92 sec, Lap 2: 90 sec, Lap 3: 89 sec, Lap 4: 88 sec, Lap 5: 87 sec\n\nWhat does this trend tell us?",
+          "inputType": "multiple_choice",
+          "options": ["The driver is getting faster each lap", "The driver is getting slower each lap", "The lap times are staying the same", "The driver pitted on lap 3"],
+          "correctIndex": 0,
+          "correctAnswer": "The driver is getting faster each lap",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Look at the lap times: 92, 90, 89, 88, 87.",
+              "Each lap time is smaller than the last — smaller time = faster lap.",
+              "The numbers are decreasing, so the driver is going faster.",
+              "The trend shows the driver is getting faster each lap! ✓"
+            ]
+          },
+          "pitWallHint": "Smaller lap times mean faster laps. Are the numbers going up or down?"
+        }
+      ]
+    },
+    {
+      "sessionId": "maths_2",
+      "subject": "maths",
+      "title": "Data Decoded",
+      "briefing": "The strategy team needs more than raw numbers — they need the mean, the range, and the mode. Decode the data and give the engineers the answers they need!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Wheels",
+      "questions": [
+        {
+          "id": "w5_m2_q1",
+          "stem": "Three drivers scored these points:\nDriver A: 6\nDriver B: 12\nDriver C: 6\n\nWhat is the mean (average) score?",
+          "inputType": "multiple_choice",
+          "options": ["8", "6", "12", "9"],
+          "correctIndex": 0,
+          "correctAnswer": "8",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Mean = total ÷ number of values.",
+              "Add the scores: 6 + 12 + 6 = 24.",
+              "Divide by 3 (there are 3 drivers): 24 ÷ 3 = 8.",
+              "The mean score is 8! ✓"
+            ]
+          },
+          "pitWallHint": "Add all the scores, then divide by how many drivers there are."
+        },
+        {
+          "id": "w5_m2_q2",
+          "stem": "A driver's lap times (in seconds) were:\n82, 85, 88, 91, 79\n\nWhat is the RANGE of lap times?",
+          "inputType": "number_input",
+          "correctAnswer": "12",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Range = highest value − lowest value.",
+              "Find the highest: 91.",
+              "Find the lowest: 79.",
+              "91 − 79 = 12. The range is 12 seconds! ✓"
+            ]
+          },
+          "pitWallHint": "Range = highest minus lowest. Find those two values first."
+        },
+        {
+          "id": "w5_m2_q3",
+          "stem": "A mechanic tightened these many bolts each day:\n5, 8, 5, 3, 5, 9, 5\n\nWhat is the MODE (most common value)?",
+          "inputType": "multiple_choice",
+          "options": ["5", "8", "3", "9"],
+          "correctIndex": 0,
+          "correctAnswer": "5",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "The mode is the number that appears most often.",
+              "Count each value: 5 appears 4 times, 8 appears 1 time, 3 appears 1 time, 9 appears 1 time.",
+              "5 appears the most (4 times).",
+              "The mode is 5! ✓"
+            ]
+          },
+          "pitWallHint": "Which number appears the most times in the list?"
+        },
+        {
+          "id": "w5_m2_q4",
+          "stem": "Four drivers scored these race points:\n10, 15, 20, 15\n\nWhat is the mean score?",
+          "inputType": "number_input",
+          "correctAnswer": "15",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Mean = total ÷ number of values.",
+              "Add: 10 + 15 + 20 + 15 = 60.",
+              "Divide by 4 (four drivers): 60 ÷ 4 = 15.",
+              "The mean score is 15! ✓"
+            ]
+          },
+          "pitWallHint": "Add all 4 scores, then divide by 4."
+        },
+        {
+          "id": "w5_m2_q5",
+          "stem": "Which team has a higher MEAN lap time?\nTeam A lap times: 90, 88, 92 seconds\nTeam B lap times: 95, 87, 91, 95 seconds\n(Higher mean lap time = slower on average)",
+          "inputType": "multiple_choice",
+          "options": ["Team B", "Team A", "They are the same", "Not enough data"],
+          "correctIndex": 0,
+          "correctAnswer": "Team B",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Team A mean: (90+88+92) ÷ 3 = 270 ÷ 3 = 90.",
+              "Team B mean: (95+87+91+95) ÷ 4 = 368 ÷ 4 = 92.",
+              "92 > 90, so Team B has the higher mean.",
+              "Team B is slower on average (higher mean lap time)! ✓"
+            ]
+          },
+          "pitWallHint": "Calculate the mean for each team separately, then compare."
+        },
+        {
+          "id": "w5_m2_q6",
+          "stem": "Drag the team with the LOWEST mean points score into the answer box.\nTeam Red: 10, 20, 30 (mean = 20)\nTeam Blue: 12, 18, 24 (mean = 18)\nTeam Silver: 15, 15, 15 (mean = 15)\nTeam Orange: 20, 22, 28 (mean = 23.3)",
+          "inputType": "drag_and_drop",
+          "dragItems": ["Team Silver", "Team Red", "Team Blue", "Team Orange"],
+          "dropZoneLabel": "Team with the LOWEST mean points",
+          "correctAnswer": "Team Silver",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Means given: Red=20, Blue=18, Silver=15, Orange≈23.",
+              "Find the smallest mean: 15.",
+              "15 belongs to Team Silver.",
+              "Team Silver has the lowest mean! ✓"
+            ]
+          },
+          "pitWallHint": "Compare the means given. Which is the smallest number?"
+        },
+        {
+          "id": "w5_m2_q7",
+          "stem": "Five pit stop times have a mean of 20 seconds.\nFour of the times are: 18, 22, 20, 24.\nWhat is the fifth pit stop time?",
+          "inputType": "number_input",
+          "correctAnswer": "16",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Mean of 5 times = 20. So total = 5 × 20 = 100.",
+              "Add the four known times: 18+22+20+24 = 84.",
+              "Fifth time = 100 − 84 = 16.",
+              "The fifth pit stop time is 16 seconds! ✓"
+            ]
+          },
+          "pitWallHint": "Total = mean × number of values. Then subtract the sum of the known values."
+        },
+        {
+          "id": "w5_m2_q8",
+          "stem": "Two drivers' race results over 3 rounds:\nDriver A: 25, 18, 15 (mean = 19.3)\nDriver B: 12, 25, 25 (mean = 20.7)\n\nThe team wants the driver who scores most CONSISTENTLY (smallest range). Who should they choose?",
+          "inputType": "multiple_choice",
+          "options": ["Driver A", "Driver B", "They are equally consistent", "The one with the higher mean"],
+          "correctIndex": 0,
+          "correctAnswer": "Driver A",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Consistency = smallest range (high score minus low score).",
+              "Driver A range: 25 − 15 = 10.",
+              "Driver B range: 25 − 12 = 13.",
+              "Driver A has a smaller range (10 < 13) — more consistent! ✓"
+            ]
+          },
+          "pitWallHint": "Calculate the range for each driver. Smaller range = more consistent."
+        }
+      ]
+    },
+    {
+      "sessionId": "english_1",
+      "subject": "english",
+      "title": "Pit Wall Purpose",
+      "briefing": "Every time an author writes, they have a reason — to entertain, to inform, to persuade, or to describe. Your job: identify WHY the author chose each word and sentence!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Cockpit",
+      "questions": [
+        {
+          "id": "w5_e1_q1",
+          "stem": "Read this passage:\n\"Formula 1 cars can reach speeds of over 350 km/h. They have more than 80,000 components, and a single pitstop takes less than 3 seconds.\"\n\nWhy did the author most likely write this passage?",
+          "inputType": "multiple_choice",
+          "options": ["To inform readers about F1 cars", "To entertain readers with a story", "To persuade readers to watch F1", "To describe the feeling of speed"],
+          "correctIndex": 0,
+          "correctAnswer": "To inform readers about F1 cars",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Formula 1 cars can reach speeds of over 350 km/h. They have more than 80,000 components.",
+            "reasoning": "This passage lists facts and statistics (350 km/h, 80,000 components, 3 seconds). Facts and statistics are the hallmarks of informational writing. There is no story, no persuasion, and no descriptive sensory language.",
+            "samLine": "Facts, numbers, and statistics = author's purpose is to INFORM!"
+          },
+          "pitWallHint": "Does this passage tell you facts and numbers, or tell a story?"
+        },
+        {
+          "id": "w5_e1_q2",
+          "stem": "Read this passage:\n\"Max lunged for the inside. His tyres screamed. The crowd roared as the two cars touched — and somehow, he held on!\"\n\nWhy did the author most likely write this passage?",
+          "inputType": "multiple_choice",
+          "options": ["To entertain readers with an exciting race moment", "To inform readers about tyre safety", "To persuade readers that Max is the best driver", "To describe the colour of the cars"],
+          "correctIndex": 0,
+          "correctAnswer": "To entertain readers with an exciting race moment",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "His tyres screamed. The crowd roared as the two cars touched — and somehow, he held on!",
+            "reasoning": "Dramatic language ('screamed', 'roared', 'somehow, he held on!') creates excitement and tension. This is storytelling — the author wants the reader to feel the thrill of the moment.",
+            "samLine": "Dramatic action, tension, and emotion = author's purpose is to ENTERTAIN!"
+          },
+          "pitWallHint": "Does this passage feel exciting and dramatic, or does it give you facts?"
+        },
+        {
+          "id": "w5_e1_q3",
+          "stem": "Read this passage:\n\"Every young driver dreams of making it to Formula 1. But here's the truth: without proper coaching and the right opportunities, most talented racers never get the chance they deserve. We need to invest in grassroots motorsport now.\"\n\nTap the sentence that best shows the author wants to PERSUADE the reader.",
+          "inputType": "text_tap_select",
+          "passage": "Every young driver dreams of making it to Formula 1. But here's the truth: without proper coaching and the right opportunities, most talented racers never get the chance they deserve. We need to invest in grassroots motorsport now.",
+          "selectableSegments": ["Every young driver dreams of making it to Formula 1.", "most talented racers never get the chance they deserve.", "We need to invest in grassroots motorsport now."],
+          "correctAnswer": "We need to invest in grassroots motorsport now.",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "We need to invest in grassroots motorsport now.",
+            "reasoning": "'We need to' is a call to action — the author is telling the reader what they should do. 'Now' adds urgency. These are key features of persuasive writing.",
+            "samLine": "Calls to action ('We need to', 'You should', 'It is time to') are the clearest sign of persuasive writing!"
+          },
+          "pitWallHint": "Look for the sentence that tells you what to DO or what SHOULD happen."
+        },
+        {
+          "id": "w5_e1_q4",
+          "stem": "Read this passage:\n\"F1 is the greatest sport on earth. No other competition combines raw speed, technical brilliance, and global drama in the same way. Anyone who hasn't watched a night race in Singapore is missing out on something truly spectacular.\"\n\nWhat is the author's main purpose?",
+          "inputType": "multiple_choice",
+          "options": ["To persuade the reader that F1 is worth watching", "To inform the reader about night races", "To entertain with a story about Singapore", "To describe the technical parts of an F1 car"],
+          "correctIndex": 0,
+          "correctAnswer": "To persuade the reader that F1 is worth watching",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "F1 is the greatest sport on earth... Anyone who hasn't watched a night race in Singapore is missing out.",
+            "reasoning": "Strong opinions ('greatest sport', 'missing out') and direct challenges to the reader ('Anyone who hasn't...') are persuasive techniques. The author isn't just sharing facts — they're trying to change your mind.",
+            "samLine": "Strong opinions + challenges to the reader = persuasive purpose!"
+          },
+          "pitWallHint": "Does the author give opinions and try to change your mind, or just share facts?"
+        },
+        {
+          "id": "w5_e1_q5",
+          "stem": "Read this passage:\n\"The Suzuka circuit winds through dense forest. At dawn, mist hangs over the famous 130R corner, and the air smells of petrol and pine.\"\n\nWhy did the author include these sensory details (mist, smells, dawn)?",
+          "inputType": "multiple_choice",
+          "options": ["To help the reader picture and feel what Suzuka is like", "To persuade the reader to visit Japan", "To inform the reader about the circuit's history", "To entertain with an exciting racing story"],
+          "correctIndex": 0,
+          "correctAnswer": "To help the reader picture and feel what Suzuka is like",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "At dawn, mist hangs over the famous 130R corner, and the air smells of petrol and pine.",
+            "reasoning": "Sensory details (sight: mist; smell: petrol and pine; time: dawn) are used to create a vivid picture. The author wants you to feel like you're there — this is descriptive writing.",
+            "samLine": "Sensory details (what you see, hear, smell, feel) = the author's purpose is to DESCRIBE!"
+          },
+          "pitWallHint": "Notice the details about sight and smell. Why would an author use those?"
+        },
+        {
+          "id": "w5_e1_q6",
+          "stem": "Read this passage:\n\"You might think being an F1 mechanic is just about tightening bolts. Think again. These athletes train for years, memorise thousands of procedures, and perform under pressure that would break most people. They deserve our respect.\"\n\nTap the sentence that most clearly shows the author's persuasive purpose.",
+          "inputType": "text_tap_select",
+          "passage": "You might think being an F1 mechanic is just about tightening bolts. Think again. These athletes train for years, memorise thousands of procedures, and perform under pressure that would break most people. They deserve our respect.",
+          "selectableSegments": ["You might think being an F1 mechanic is just about tightening bolts.", "These athletes train for years, memorise thousands of procedures, and perform under pressure that would break most people.", "They deserve our respect."],
+          "correctAnswer": "They deserve our respect.",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "They deserve our respect.",
+            "reasoning": "'Deserve' is a value judgement — the author is telling you what you should think or feel. This is the clearest statement of the author's argument and purpose: to persuade you to respect mechanics.",
+            "samLine": "The sentence that states what readers SHOULD think or feel is the heart of the persuasive purpose!"
+          },
+          "pitWallHint": "Which sentence tells you what to think or feel? That's the persuasive one."
+        },
+        {
+          "id": "w5_e1_q7",
+          "stem": "Read this passage:\n\"The history of Formula 1 stretches back to 1950. Over seven decades, the sport has seen extraordinary champions, heartbreaking crashes, and moments of pure brilliance. It remains one of the world's most-watched sporting events.\"\n\nWhat is the author's main purpose?",
+          "inputType": "multiple_choice",
+          "options": ["To inform the reader about F1's long history", "To persuade the reader to become an F1 fan", "To entertain with dramatic race stories", "To describe the feeling of watching F1 live"],
+          "correctIndex": 0,
+          "correctAnswer": "To inform the reader about F1's long history",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The history of Formula 1 stretches back to 1950. Over seven decades... It remains one of the world's most-watched sporting events.",
+            "reasoning": "Historical facts ('stretches back to 1950', 'seven decades') and statistics ('most-watched sporting events') are used to give the reader knowledge. This is informational, not persuasive or entertaining.",
+            "samLine": "Historical facts + statistics + no personal opinions = the author's purpose is to INFORM!"
+          },
+          "pitWallHint": "Does the author share facts about F1's history, or try to change what you think?"
+        },
+        {
+          "id": "w5_e1_q8",
+          "stem": "Read this passage:\n\"The pitstop was a disaster. Parts clattered to the concrete. The driver's frustrated face appeared in every camera. And then — silence. The engine wouldn't start.\"\n\nWhich technique does the author use to keep the reader engaged?",
+          "inputType": "multiple_choice",
+          "options": ["Building tension with short sentences and a dramatic ending", "Listing facts to inform the reader about pitstops", "Persuading the reader that pitstops are dangerous", "Describing the technical parts of the engine"],
+          "correctIndex": 0,
+          "correctAnswer": "Building tension with short sentences and a dramatic ending",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Parts clattered to the concrete... And then — silence. The engine wouldn't start.",
+            "reasoning": "Short, punchy sentences create a fast pace. The dash (—) and the word 'silence' slow the reader down for dramatic effect. The final sentence delivers a shocking ending. These are techniques used to entertain and build tension.",
+            "samLine": "Short sentences + dramatic pauses + shocking endings = the author is building tension to ENTERTAIN!"
+          },
+          "pitWallHint": "Look at the sentence lengths. What effect do the short sentences create?"
+        }
+      ]
+    },
+    {
+      "sessionId": "english_2",
+      "subject": "english",
+      "title": "Author's Strategy",
+      "briefing": "Authors make deliberate choices — every word, every sentence structure, every detail has a reason. Can you identify WHY the author made each choice?",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Tyres",
+      "questions": [
+        {
+          "id": "w5_e2_q1",
+          "stem": "Read this passage:\n\"Safety is not just important in Formula 1 — it is everything. Since 1994, the FIA has worked tirelessly to ensure that no driver ever faces the dangers that claimed Ayrton Senna. Today's cars can survive incredible impacts. But the work is never done.\"\n\nWhat is the author's overall purpose?",
+          "inputType": "multiple_choice",
+          "options": ["To inform readers about F1 safety improvements", "To entertain readers with a story about Senna", "To persuade the FIA to change the rules", "To describe what an F1 car looks like"],
+          "correctIndex": 0,
+          "correctAnswer": "To inform readers about F1 safety improvements",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Since 1994, the FIA has worked tirelessly to ensure that no driver ever faces the dangers that claimed Ayrton Senna.",
+            "reasoning": "This passage gives factual information about safety improvements ('since 1994', 'FIA has worked'). It explains what has happened and why, rather than persuading or telling an entertaining story.",
+            "samLine": "When an author explains HOW and WHY something happened using facts, the purpose is to INFORM!"
+          },
+          "pitWallHint": "Does this passage explain facts about what happened, or try to change your mind?"
+        },
+        {
+          "id": "w5_e2_q2",
+          "stem": "Read this passage:\n\"Imagine standing at the start line. The lights go out. Fifty engines scream in unison. The ground shakes. And you — you're in the middle of it all.\"\n\nWhy does the author use the word 'you' throughout this passage?",
+          "inputType": "multiple_choice",
+          "options": ["To make the reader feel part of the experience", "To inform the reader about the starting procedure", "To list the dangers of standing near a race", "To persuade the reader to attend a race"],
+          "correctIndex": 0,
+          "correctAnswer": "To make the reader feel part of the experience",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "And you — you're in the middle of it all.",
+            "reasoning": "Using 'you' directly addresses the reader and puts them inside the scene. This is a descriptive technique that makes writing feel personal and immersive — the author wants you to picture yourself there.",
+            "samLine": "When an author uses 'you' to address the reader directly, they are creating an immersive, descriptive experience!"
+          },
+          "pitWallHint": "Why would an author use 'you' to address the reader? What feeling does it create?"
+        },
+        {
+          "id": "w5_e2_q3",
+          "stem": "Read this passage:\n\"Children who start karting young are twice as likely to reach professional motorsport. Early investment in junior programmes has produced champions for decades. The evidence is clear: fund the grassroots, and the talent will follow.\"\n\nTap the sentence that is most clearly trying to PERSUADE the reader.",
+          "inputType": "text_tap_select",
+          "passage": "Children who start karting young are twice as likely to reach professional motorsport. Early investment in junior programmes has produced champions for decades. The evidence is clear: fund the grassroots, and the talent will follow.",
+          "selectableSegments": ["Children who start karting young are twice as likely to reach professional motorsport.", "Early investment in junior programmes has produced champions for decades.", "The evidence is clear: fund the grassroots, and the talent will follow."],
+          "correctAnswer": "The evidence is clear: fund the grassroots, and the talent will follow.",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The evidence is clear: fund the grassroots, and the talent will follow.",
+            "reasoning": "'The evidence is clear' sounds authoritative and is used to make the reader agree. 'Fund the grassroots' is a direct call to action — the author is telling you what should be done.",
+            "samLine": "Direct commands ('fund', 'invest', 'act now') combined with 'the evidence is clear' = persuasion!"
+          },
+          "pitWallHint": "Which sentence tells you what should be done? That's the persuasive one."
+        },
+        {
+          "id": "w5_e2_q4",
+          "stem": "An author ends an article about F1 with:\n\"So the next time you watch a pitstop flash by in under three seconds, remember: behind that blur of hands and wheels are years of training, thousands of practice runs, and a team that will not accept anything less than perfect.\"\n\nWhy did the author most likely write this ending?",
+          "inputType": "multiple_choice",
+          "options": ["To make the reader appreciate the effort behind F1 pit stops", "To inform the reader of the exact time a pit stop takes", "To entertain the reader with a dramatic race story", "To persuade teams to practise more pit stops"],
+          "correctIndex": 0,
+          "correctAnswer": "To make the reader appreciate the effort behind F1 pit stops",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Remember: behind that blur of hands and wheels are years of training, thousands of practice runs.",
+            "reasoning": "The author uses 'remember' to ask the reader to change their perspective. By revealing what is hidden ('behind that blur'), the author creates admiration. The purpose is to shift the reader's appreciation — a mix of informing and persuading.",
+            "samLine": "When an author says 'remember' or 'consider', they are trying to change what the reader THINKS or FEELS!"
+          },
+          "pitWallHint": "What does the author want you to feel or think differently about after reading this?"
+        },
+        {
+          "id": "w5_e2_q5",
+          "stem": "Read these two sentences:\nSentence A: \"The race was exciting.\"\nSentence B: \"The cars screamed past, tyres smoking, as the crowd erupted in the most deafening roar of the season.\"\n\nWhy is Sentence B more effective for entertaining the reader?",
+          "inputType": "multiple_choice",
+          "options": ["It uses vivid sensory details to create excitement", "It contains more facts about the race", "It persuades the reader to attend the race", "It uses simple language that is easy to understand"],
+          "correctIndex": 0,
+          "correctAnswer": "It uses vivid sensory details to create excitement",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The cars screamed past, tyres smoking, as the crowd erupted in the most deafening roar of the season.",
+            "reasoning": "Sentence B uses sound ('screamed', 'deafening roar'), sight ('tyres smoking'), and action ('erupted') to paint a vivid scene. These details put the reader inside the moment — making writing entertaining.",
+            "samLine": "Vivid sensory details don't just tell — they SHOW! That's what makes entertaining writing powerful."
+          },
+          "pitWallHint": "Look at what each sentence SHOWS versus TELLS you. Which creates a picture in your mind?"
+        },
+        {
+          "id": "w5_e2_q6",
+          "stem": "Read this passage:\n\"Formula 1 is the most expensive sport in the world. A single car costs approximately £12 million to build. The top teams spend over £400 million per year.\"\n\nTap the sentence that best shows the author's purpose is to INFORM.",
+          "inputType": "text_tap_select",
+          "passage": "Formula 1 is the most expensive sport in the world. A single car costs approximately £12 million to build. The top teams spend over £400 million per year.",
+          "selectableSegments": ["Formula 1 is the most expensive sport in the world.", "A single car costs approximately £12 million to build.", "The top teams spend over £400 million per year."],
+          "correctAnswer": "A single car costs approximately £12 million to build.",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "A single car costs approximately £12 million to build.",
+            "reasoning": "This sentence gives a specific statistic (£12 million) with a precise qualifier ('approximately'). This is the hallmark of informational writing — giving the reader accurate data they didn't know before.",
+            "samLine": "Specific facts and figures are the clearest sign that an author's purpose is to INFORM!"
+          },
+          "pitWallHint": "Which sentence gives you a specific, precise fact? That's informational writing."
+        },
+        {
+          "id": "w5_e2_q7",
+          "stem": "Read this passage:\n\"Teams spend millions perfecting their cars. Drivers train every day. And yet, it can all be decided in a single corner, a single second, a single blink. That is why Formula 1 is unlike anything else.\"\n\nWhat technique does the author use in 'a single corner, a single second, a single blink'?",
+          "inputType": "multiple_choice",
+          "options": ["Repeating 'a single' to build tension and emphasise how small the margin is", "Listing facts about how F1 decisions are made", "Persuading the reader that F1 is too unpredictable", "Describing what the drivers can see from the cockpit"],
+          "correctIndex": 0,
+          "correctAnswer": "Repeating 'a single' to build tension and emphasise how small the margin is",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "a single corner, a single second, a single blink.",
+            "reasoning": "Repeating 'a single' three times is a technique called 'repetition' or 'tricolon'. It builds rhythm and emphasises the idea that the margin is tiny — one small moment can change everything. This creates drama to entertain the reader.",
+            "samLine": "When authors repeat a phrase three times in a row, they are creating rhythm and emphasis — this is called a tricolon!"
+          },
+          "pitWallHint": "Notice 'a single' repeated three times. Why would an author repeat a phrase?"
+        },
+        {
+          "id": "w5_e2_q8",
+          "stem": "An author writes about F1 for three different audiences:\nText 1: A children's storybook — 'Max the Mighty Driver'\nText 2: A newspaper article — 'FIA safety review complete'\nText 3: A campaign poster — 'Support grassroots racing today!'\n\nWhich text's author most clearly has a PERSUASIVE purpose?",
+          "inputType": "multiple_choice",
+          "options": ["Text 3 — the campaign poster", "Text 1 — the storybook", "Text 2 — the newspaper article", "All three texts are equally persuasive"],
+          "correctIndex": 0,
+          "correctAnswer": "Text 3 — the campaign poster",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Support grassroots racing today!",
+            "reasoning": "The campaign poster uses a direct command ('Support') and urgency ('today!'). Posters and campaigns are designed to change behaviour — that is the definition of a persuasive purpose. The storybook entertains and the article informs.",
+            "samLine": "The text type often reveals the purpose: stories = entertain, articles = inform, campaigns/posters = persuade!"
+          },
+          "pitWallHint": "Which text type is designed to make you DO something? That's the persuasive one."
+        }
+      ]
+    }
+  ]
+}

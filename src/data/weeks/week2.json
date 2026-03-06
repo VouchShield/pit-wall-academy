@@ -1,0 +1,729 @@
+{
+  "week": 2,
+  "grandPrix": "Bahrain Grand Prix",
+  "circuit": "Bahrain International Circuit, Sakhir",
+  "sessions": [
+    {
+      "sessionId": "maths_1",
+      "subject": "maths",
+      "title": "Number Sentences in the Pits",
+      "briefing": "The strategy board is full of equations — your team needs you to find the missing numbers before the pit window opens. Every calculation matters, Engineer.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Rear Wing Endplate",
+      "questions": [
+        {
+          "id": "w2_m1_q1",
+          "stem": "Complete the number sentence: 48 ÷ ___ = 6",
+          "inputType": "multiple_choice",
+          "options": ["7", "8", "9", "6"],
+          "correctIndex": 1,
+          "correctAnswer": "8",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — We need to find the missing number in: 48 ÷ ___ = 6.",
+              "🔧 CHOOSE YOUR TOOL — Work backwards: if 48 ÷ ___ = 6, then ___ × 6 = 48.",
+              "⚙️ EXECUTE THE STOP — What times 6 equals 48? 6 × 8 = 48. So the missing number is 8.",
+              "📻 RADIO BACK — Check: 48 ÷ 8 = 6. ✅ Confirmed!"
+            ]
+          },
+          "pitWallHint": "Try multiplication to work backwards: what × 6 = 48?"
+        },
+        {
+          "id": "w2_m1_q2",
+          "stem": "Complete the number sentence: ___ × 7 = 63",
+          "inputType": "number_input",
+          "correctAnswer": "9",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Find the missing number: ___ × 7 = 63.",
+              "🔧 CHOOSE YOUR TOOL — Division is the inverse of multiplication: 63 ÷ 7 = ___.",
+              "⚙️ EXECUTE THE STOP — 63 ÷ 7 = 9. The missing number is 9.",
+              "📻 RADIO BACK — Check: 9 × 7 = 63. ✅ Correct!"
+            ]
+          },
+          "pitWallHint": "Division is the opposite of multiplication. Try 63 ÷ 7."
+        },
+        {
+          "id": "w2_m1_q3",
+          "stem": "Which number sentence is TRUE?",
+          "inputType": "multiple_choice",
+          "options": ["6 × 8 = 46", "7 × 9 = 64", "8 × 7 = 56", "9 × 6 = 55"],
+          "correctIndex": 2,
+          "correctAnswer": "8 × 7 = 56",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Check which multiplication sentence gives the correct answer.",
+              "🔧 CHOOSE YOUR TOOL — Calculate each option: 6×8=48, 7×9=63, 8×7=56, 9×6=54.",
+              "⚙️ EXECUTE THE STOP — 8 × 7 = 56. This matches the sentence, so it's TRUE.",
+              "📻 RADIO BACK — The others: 6×8=48 (not 46), 7×9=63 (not 64), 9×6=54 (not 55). Only 8×7=56 is correct!"
+            ]
+          },
+          "pitWallHint": "Check each multiplication by calculating it — only one will match exactly."
+        },
+        {
+          "id": "w2_m1_q4",
+          "stem": "Drag the correct answer into the gap: 72 ÷ ___ = 9",
+          "inputType": "drag_and_drop",
+          "dragItems": ["6", "7", "8", "9"],
+          "dropZoneLabel": "72 ÷ ___ = 9",
+          "correctAnswer": "8",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — 72 ÷ ___ = 9. Find the missing divisor.",
+              "🔧 CHOOSE YOUR TOOL — Work backwards: 9 × ___ = 72.",
+              "⚙️ EXECUTE THE STOP — 9 × 8 = 72. So the missing number is 8.",
+              "📻 RADIO BACK — 72 ÷ 8 = 9. ✅ The gap number is 8."
+            ]
+          },
+          "pitWallHint": "Think: 9 × what = 72?"
+        },
+        {
+          "id": "w2_m1_q5",
+          "stem": "A race team orders tyres for 6 cars. Each car needs 4 tyres. They have 18 tyres already. How many MORE tyres do they need to order?",
+          "inputType": "multiple_choice",
+          "options": ["6", "8", "10", "24"],
+          "correctIndex": 0,
+          "correctAnswer": "6",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — 6 cars × 4 tyres each = total tyres needed. They already have 18. Find: extra tyres needed.",
+              "🔧 CHOOSE YOUR TOOL — Multiply first, then subtract.",
+              "⚙️ EXECUTE THE STOP — 6 × 4 = 24 tyres needed total. 24 − 18 = 6 more tyres to order.",
+              "📻 RADIO BACK — 6 extra tyres makes sense: 18 + 6 = 24 total, which is exactly 6 cars × 4 tyres. ✅"
+            ]
+          },
+          "pitWallHint": "Find the total needed first, then subtract what they already have."
+        },
+        {
+          "id": "w2_m1_q6",
+          "stem": "Write the missing number: 5 × ___ = 3 × 25",
+          "inputType": "number_input",
+          "correctAnswer": "15",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Find ___ so that 5 × ___ equals 3 × 25.",
+              "🔧 CHOOSE YOUR TOOL — Solve the right side first, then work out the left.",
+              "⚙️ EXECUTE THE STOP — Right side: 3 × 25 = 75. Left side: 5 × ___ = 75. So ___ = 75 ÷ 5 = 15.",
+              "📻 RADIO BACK — Check: 5 × 15 = 75. And 3 × 25 = 75. Both sides equal 75. ✅"
+            ]
+          },
+          "pitWallHint": "Calculate the right side (3 × 25) first, then divide by 5."
+        },
+        {
+          "id": "w2_m1_q7",
+          "stem": "The pit crew earns a bonus when their total score equals 120. They score: 6 × 14 + ___ = 120. What is the missing number?",
+          "inputType": "multiple_choice",
+          "options": ["30", "32", "36", "40"],
+          "correctIndex": 2,
+          "correctAnswer": "36",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — 6 × 14 + ___ = 120. Find the missing addend.",
+              "🔧 CHOOSE YOUR TOOL — Work left to right: calculate 6 × 14, then subtract from 120.",
+              "⚙️ EXECUTE THE STOP — 6 × 14 = 84. Then 120 − 84 = 36.",
+              "📻 RADIO BACK — Check: 84 + 36 = 120. ✅ The missing number is 36."
+            ]
+          },
+          "pitWallHint": "Calculate 6 × 14 first, then subtract it from 120."
+        },
+        {
+          "id": "w2_m1_q8",
+          "stem": "In a relay race, 4 engineers each run the same distance. The total race is 1.2 km. How far does each engineer run?",
+          "inputType": "multiple_choice",
+          "options": ["0.25 km", "0.3 km", "0.4 km", "0.48 km"],
+          "correctIndex": 1,
+          "correctAnswer": "0.3 km",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Total: 1.2 km, shared equally between 4 engineers.",
+              "🔧 CHOOSE YOUR TOOL — Division: 1.2 ÷ 4.",
+              "⚙️ EXECUTE THE STOP — 1.2 ÷ 4 = 0.3 km. Think: 12 ÷ 4 = 3, so 1.2 ÷ 4 = 0.3.",
+              "📻 RADIO BACK — Check: 4 × 0.3 = 1.2. ✅ Each engineer runs 0.3 km."
+            ]
+          },
+          "pitWallHint": "Ignore the decimal first: 12 ÷ 4 = 3. Then put the decimal back: 1.2 ÷ 4 = 0.3."
+        }
+      ]
+    },
+    {
+      "sessionId": "maths_2",
+      "subject": "maths",
+      "title": "Operations on the Pit Board",
+      "briefing": "The pit board calculations are incoming — your team needs you to verify every number before the strategy is locked in. One wrong calculation could cost us the race.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Diffuser",
+      "questions": [
+        {
+          "id": "w2_m2_q1",
+          "stem": "What is 345 + 278?",
+          "inputType": "multiple_choice",
+          "options": ["613", "623", "633", "603"],
+          "correctIndex": 1,
+          "correctAnswer": "623",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Add 345 + 278.",
+              "🔧 CHOOSE YOUR TOOL — Column addition: ones, then tens, then hundreds.",
+              "⚙️ EXECUTE THE STOP — Ones: 5+8=13, write 3 carry 1. Tens: 4+7+1=12, write 2 carry 1. Hundreds: 3+2+1=6. Answer: 623.",
+              "📻 RADIO BACK — Estimate: 350+280=630. Our answer 623 is close to 630. ✅"
+            ]
+          },
+          "pitWallHint": "Use column addition: start with the ones column, then tens, then hundreds."
+        },
+        {
+          "id": "w2_m2_q2",
+          "stem": "A team has 502 points. After a penalty they lose 68 points. How many points do they have left?",
+          "inputType": "number_input",
+          "correctAnswer": "434",
+          "unit": "points",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Start: 502 points. Lose: 68. Find: points remaining.",
+              "🔧 CHOOSE YOUR TOOL — Subtraction: 502 − 68.",
+              "⚙️ EXECUTE THE STOP — 502 − 68: borrow from tens (50 becomes 49, 2 becomes 12). 12−8=4. 9−6=3. 4 stays. Answer: 434.",
+              "📻 RADIO BACK — Check: 434 + 68 = 502. ✅"
+            ]
+          },
+          "pitWallHint": "You'll need to borrow when subtracting 8 from 2."
+        },
+        {
+          "id": "w2_m2_q3",
+          "stem": "A fuel truck delivers 250L to each of 3 teams. How much fuel is delivered in total?",
+          "inputType": "multiple_choice",
+          "options": ["650L", "700L", "750L", "800L"],
+          "correctIndex": 2,
+          "correctAnswer": "750L",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — 250L to each team. 3 teams. Find: total fuel.",
+              "🔧 CHOOSE YOUR TOOL — Multiplication: 250 × 3.",
+              "⚙️ EXECUTE THE STOP — 250 × 3 = 750L.",
+              "📻 RADIO BACK — 3 groups of 250: 250+250+250 = 750. ✅"
+            ]
+          },
+          "pitWallHint": "Multiply 250 by 3. You can think of it as 25 × 3, then add a zero."
+        },
+        {
+          "id": "w2_m2_q4",
+          "stem": "Drag the CORRECT operation that makes this true: 96 ___ 8 = 12",
+          "inputType": "drag_and_drop",
+          "dragItems": ["+", "−", "×", "÷"],
+          "dropZoneLabel": "96 ___ 8 = 12",
+          "correctAnswer": "÷",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Which operation makes 96 ___ 8 = 12 true?",
+              "🔧 CHOOSE YOUR TOOL — Test each option: 96+8=104, 96−8=88, 96×8=768, 96÷8=12.",
+              "⚙️ EXECUTE THE STOP — Only 96 ÷ 8 = 12.",
+              "📻 RADIO BACK — Check: 8 × 12 = 96. ✅ Division is correct."
+            ]
+          },
+          "pitWallHint": "Try each operation and see which one gives you 12."
+        },
+        {
+          "id": "w2_m2_q5",
+          "stem": "What is 47 × 6?",
+          "inputType": "multiple_choice",
+          "options": ["262", "272", "282", "292"],
+          "correctIndex": 2,
+          "correctAnswer": "282",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Multiply 47 × 6.",
+              "🔧 CHOOSE YOUR TOOL — Partition: split 47 into 40 + 7.",
+              "⚙️ EXECUTE THE STOP — 40 × 6 = 240. 7 × 6 = 42. 240 + 42 = 282.",
+              "📻 RADIO BACK — Estimate: 50 × 6 = 300. Our answer 282 is close. ✅"
+            ]
+          },
+          "pitWallHint": "Split 47 into 40 + 7, multiply each part by 6, then add the results."
+        },
+        {
+          "id": "w2_m2_q6",
+          "stem": "The race circuit has 3 sections. Section A = 1,250m, Section B = 875m, Section C = 1,375m. What is the total circuit length?",
+          "inputType": "number_input",
+          "correctAnswer": "3500",
+          "unit": "m",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Three sections: 1250m, 875m, 1375m. Find total.",
+              "🔧 CHOOSE YOUR TOOL — Add the three lengths together.",
+              "⚙️ EXECUTE THE STOP — 1250 + 875 = 2125. Then 2125 + 1375 = 3500m.",
+              "📻 RADIO BACK — Estimate: 1250+900+1350=3500. That matches exactly. ✅"
+            ]
+          },
+          "pitWallHint": "Add the sections one at a time: first two, then add the third."
+        },
+        {
+          "id": "w2_m2_q7",
+          "stem": "A team spends £4,860 on parts over 9 months, spending the same each month. How much do they spend per month?",
+          "inputType": "multiple_choice",
+          "options": ["£520", "£540", "£560", "£580"],
+          "correctIndex": 1,
+          "correctAnswer": "£540",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Total: £4,860. Months: 9. Find: monthly spend.",
+              "🔧 CHOOSE YOUR TOOL — Division: £4,860 ÷ 9.",
+              "⚙️ EXECUTE THE STOP — 4860 ÷ 9: Think 9 × 500 = 4500. 4860 − 4500 = 360. 360 ÷ 9 = 40. So 500 + 40 = 540.",
+              "📻 RADIO BACK — Check: 9 × 540 = 9 × 500 + 9 × 40 = 4500 + 360 = 4860. ✅"
+            ]
+          },
+          "pitWallHint": "Try 9 × 500 = 4500 first. How much is left over? Then divide that remainder by 9."
+        },
+        {
+          "id": "w2_m2_q8",
+          "stem": "A mechanic works 8 hours a day for 5 days, then 6 hours a day for 3 days. How many hours total?",
+          "inputType": "number_input",
+          "correctAnswer": "58",
+          "unit": "hours",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Week 1: 8h × 5 days. Week 2: 6h × 3 days. Find: total hours.",
+              "🔧 CHOOSE YOUR TOOL — Two multiplications, then add.",
+              "⚙️ EXECUTE THE STOP — 8 × 5 = 40 hours. 6 × 3 = 18 hours. 40 + 18 = 58 hours total.",
+              "📻 RADIO BACK — 40 + 18 = 58. That's reasonable for 8 days of work. ✅"
+            ]
+          },
+          "pitWallHint": "Calculate each block of days separately, then add them together."
+        }
+      ]
+    },
+    {
+      "sessionId": "english_1",
+      "subject": "english",
+      "title": "Reading Between the Lines: Implied Meaning",
+      "briefing": "The race broadcast is full of hidden messages. Your job is to read what the author IMPLIES — not just what they say. Find the real meaning, Engineer.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Steering Wheel",
+      "questions": [
+        {
+          "id": "w2_e1_q1",
+          "stem": "Read the passage, then answer: What does the author imply about the car's condition?\n\n\"The team principal walked slowly around the car, running her hand along the bodywork. She paused at the rear wing, tilted her head, and said nothing for a long moment.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "The car is in perfect condition",
+            "The car has a problem the team principal has noticed",
+            "The team principal is bored",
+            "The rear wing is a new colour"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "The car has a problem the team principal has noticed",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "paused at the rear wing, tilted her head, and said nothing for a long moment",
+            "reasoning": "When someone pauses and goes silent while inspecting something, it implies they've spotted something concerning. If everything were fine, she would have kept walking. The 'long moment' of silence is the author's way of showing the reader that something is WRONG — without stating it directly.",
+            "samLine": "Silence and hesitation in texts almost always mean something is wrong. Authors use them as quiet clues!"
+          },
+          "pitWallHint": "Why do people pause and go quiet? What does that usually mean?"
+        },
+        {
+          "id": "w2_e1_q2",
+          "stem": "Read the passage. What does the author imply about how the race went?\n\n\"When the car returned to the garage, the mechanics set to work immediately. Nobody spoke. The race data was already loading on the screens before the driver had even removed his gloves.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "The race went perfectly and the team is celebrating",
+            "The team is very relaxed after an easy race",
+            "Something went wrong and the team is urgently reviewing the data",
+            "The driver is upset with the mechanics"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Something went wrong and the team is urgently reviewing the data",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Nobody spoke... already loading on the screens before the driver had even removed his gloves",
+            "reasoning": "The speed and silence both signal urgency and concern. If the race had gone well, we'd expect celebration. The immediate focus on data — before the driver has even finished getting out — implies the team is urgently looking for answers about what went wrong.",
+            "samLine": "When characters act with urgency and silence after an event, it usually implies something didn't go as planned!"
+          },
+          "pitWallHint": "Think about what 'urgency' usually means. Why would they load data so quickly?"
+        },
+        {
+          "id": "w2_e1_q3",
+          "stem": "Tap the phrase that BEST shows the author wants us to understand the engineer is exhausted.\n\n\"By lap 40, Zara had checked her telemetry 47 times. Her coffee had gone cold. She typed each calculation twice — just to be sure — before radioing to the driver.\"",
+          "inputType": "text_tap_select",
+          "passage": "By lap 40, Zara had checked her telemetry 47 times. Her coffee had gone cold. She typed each calculation twice — just to be sure — before radioing to the driver.",
+          "selectableSegments": [
+            "Zara had checked her telemetry 47 times",
+            "Her coffee had gone cold",
+            "She typed each calculation twice — just to be sure",
+            "before radioing to the driver"
+          ],
+          "correctAnswer": "Her coffee had gone cold",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Her coffee had gone cold",
+            "reasoning": "Cold coffee is a classic implied signal that someone has been working so hard they forgot to drink it. While all the phrases suggest hard work, 'cold coffee' is the one that most powerfully implies exhaustion — it shows she's been too absorbed in work to even take a sip. It's an everyday image readers immediately understand.",
+            "samLine": "Authors use everyday details like cold coffee, dark circles, or slouched posture to SHOW tiredness without saying 'she was tired'!"
+          },
+          "pitWallHint": "Which phrase shows something about her state WITHOUT directly saying she's tired?"
+        },
+        {
+          "id": "w2_e1_q4",
+          "stem": "Read the passage. What does 'it' imply about the new tyre compound?\n\n\"The engineers whispered about the new compound in the paddock. Those who had driven on it said nothing in public — but their smiles told a different story.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "The tyre compound is a secret nobody likes",
+            "The drivers are unhappy but pretending otherwise",
+            "The new compound performs extremely well",
+            "The engineers are worried about the compound"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "The new compound performs extremely well",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "said nothing in public — but their smiles told a different story",
+            "reasoning": "The key phrase is 'their smiles told a different story'. Smiles imply happiness and excitement. The drivers are staying quiet publicly (perhaps to keep it secret from rival teams) but their expressions give away that the compound is very good — not bad. 'A different story' from silence suggests the truth is positive.",
+            "samLine": "When body language (smiles, frowns, posture) contradicts what people SAY, trust the body language — that's the author showing you the truth!"
+          },
+          "pitWallHint": "What do smiles usually imply? Why would drivers stay quiet publicly but smile?"
+        },
+        {
+          "id": "w2_e1_q5",
+          "stem": "Read the passage. What does the author imply about the team's chances?\n\n\"At the drivers' briefing, the other teams studied the Bahrain team's setup data with unusually intense expressions. One engineer photographed their tyre strategy board twice.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "The Bahrain team is well behind the competition",
+            "The Bahrain team is seen as a serious threat by rivals",
+            "The other teams are confused by the data",
+            "The photographer is making a documentary"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "The Bahrain team is seen as a serious threat by rivals",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "studied...with unusually intense expressions. One engineer photographed their tyre strategy board twice.",
+            "reasoning": "Rival teams don't study or photograph data from teams they consider unimportant. The intensity and the photographing implies fear and respect — they believe the Bahrain team might beat them. You only worry about and study your competitors.",
+            "samLine": "In real life and in texts, when people pay close attention to someone, it usually means they see that person as important, impressive, or a challenge!"
+          },
+          "pitWallHint": "Why would rival teams study another team's data? What does that suggest?"
+        },
+        {
+          "id": "w2_e1_q6",
+          "stem": "What does the author want us to understand from this sentence?\n\n\"Formula 1 teams spend more on a single race weekend than most families earn in a year.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Formula 1 racing is unfair",
+            "Formula 1 families earn very little money",
+            "The cost of competing in Formula 1 is extraordinary",
+            "Race weekends should be cheaper"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "The cost of competing in Formula 1 is extraordinary",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "more on a single race weekend than most families earn in a year",
+            "reasoning": "The comparison between 'one race weekend' and 'a year's earnings' is designed to help the reader understand HOW expensive F1 is. The author is not saying F1 is unfair or that anyone earns too little — they're creating a relatable comparison to make an enormous number feel real. The implied message is: F1 costs an extraordinary amount of money.",
+            "samLine": "When authors make comparisons, ask yourself: what is the comparison designed to make me FEEL or understand? The comparison IS the message!"
+          },
+          "pitWallHint": "The author isn't making a judgment — they're helping you understand the SCALE of something. What are they illustrating?"
+        },
+        {
+          "id": "w2_e1_q7",
+          "stem": "Read the passage and predict what will happen next.\n\n\"The championship leader's car coasted to a stop on lap 58 of 60. He climbed out slowly, removed his helmet, and looked back at his stationary car. His rival was still running, 12 seconds behind.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "The championship leader will win the race",
+            "The rival will win the race and close the championship gap",
+            "The race will be cancelled",
+            "The rival will also break down"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "The rival will win the race and close the championship gap",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "coasted to a stop... His rival was still running, 12 seconds behind.",
+            "reasoning": "The evidence is clear: the leader's car has stopped (retired from the race) with only 2 laps left. The rival is still running. If the rival finishes, they will win the race. This is a prediction based on solid evidence from the text — not a guess. The 12-second gap tells us the rival will easily finish ahead of the stopped car.",
+            "samLine": "Good predictions are evidence-based: what has happened + what the text tells us = what MUST happen next. The leader stopped. The rival is still running. Therefore..."
+          },
+          "pitWallHint": "What happens in a race when the leader's car breaks down 2 laps from the finish?"
+        },
+        {
+          "id": "w2_e1_q8",
+          "stem": "Why did the author most likely write this paragraph?\n\n\"In the 1950s, Formula 1 drivers raced without seatbelts, helmets were made of thin leather, and safety barriers were nothing more than hay bales. Today, drivers survive crashes at 300km/h that would have been fatal 70 years ago.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "To argue that old F1 was more exciting",
+            "To show how dramatically safety in F1 has improved",
+            "To explain why hay bales are no longer used",
+            "To persuade readers that modern F1 is too safe"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "To show how dramatically safety in F1 has improved",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Today, drivers survive crashes at 300km/h that would have been fatal 70 years ago.",
+            "reasoning": "The author uses contrast — dangerous past vs safe present — to show how dramatic the improvement has been. The final sentence summarises the purpose: something that was fatal is now survivable. The details about leather helmets and hay bales set up the contrast. The author's purpose is to impress on the reader how much safety has changed, not to argue for or against it.",
+            "samLine": "When authors use 'then vs now' structure (past vs present), the PURPOSE is usually to show CHANGE or PROGRESS. The contrast is intentional!"
+          },
+          "pitWallHint": "Look at the structure: past vs present. What does this contrast help you understand?"
+        }
+      ]
+    },
+    {
+      "sessionId": "english_2",
+      "subject": "english",
+      "title": "Cracking the Code: More Implied Meaning",
+      "briefing": "Not everything in the race report says what it means directly. This session, you'll decode the hidden messages between the lines. Read carefully, Engineer.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Suspension",
+      "questions": [
+        {
+          "id": "w2_e2_q1",
+          "stem": "What does 'they' refer to in this passage?\n\n\"The engineers spent three hours calibrating the sensors on the car. When they were finally satisfied, the team principal signed off on the setup.\"",
+          "inputType": "multiple_choice",
+          "options": ["The sensors", "The engineers", "The hours", "The team principal and the engineers"],
+          "correctIndex": 1,
+          "correctAnswer": "The engineers",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The engineers spent three hours calibrating... When they were finally satisfied",
+            "reasoning": "The pronoun 'they' refers back to 'the engineers' — the people doing the calibrating. It is the engineers who become satisfied (or not satisfied) with the work. Sensors and hours cannot be satisfied. The team principal signs off AFTER the engineers are satisfied, so she is separate from 'they'.",
+            "samLine": "Pronouns point backwards — find the most recent NOUN that makes sense as the subject of the sentence. Engineers can be satisfied. Sensors cannot!"
+          },
+          "pitWallHint": "Who is capable of being 'satisfied' — the sensors or the engineers?"
+        },
+        {
+          "id": "w2_e2_q2",
+          "stem": "Tap the sentence that BEST summarises the main argument of this passage.\n\n\"Pit strategy is often decided in seconds, using data collected over thousands of kilometres of testing. A wrong call — even by one lap — can mean the difference between winning and finishing fifth. The best strategists are not just good at maths; they are good at reading uncertainty.\"",
+          "inputType": "text_tap_select",
+          "passage": "Pit strategy is often decided in seconds, using data collected over thousands of kilometres of testing. A wrong call — even by one lap — can mean the difference between winning and finishing fifth. The best strategists are not just good at maths; they are good at reading uncertainty.",
+          "selectableSegments": [
+            "Pit strategy is often decided in seconds, using data collected over thousands of kilometres of testing.",
+            "A wrong call — even by one lap — can mean the difference between winning and finishing fifth.",
+            "The best strategists are not just good at maths; they are good at reading uncertainty.",
+            "using data collected over thousands of kilometres of testing"
+          ],
+          "correctAnswer": "The best strategists are not just good at maths; they are good at reading uncertainty.",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The best strategists are not just good at maths; they are good at reading uncertainty.",
+            "reasoning": "The first two sentences set up the CONTEXT (strategy is fast and high-stakes). The final sentence is the CONCLUSION — the author's main point. It says strategy requires more than numbers; it requires reading unpredictable situations. This is the sentence that contains the author's argument, not just a fact or example.",
+            "samLine": "In three-sentence paragraphs, the first two usually set up the problem and the last one states the main idea. The word 'but' or 'not just... but' signals the real point is coming!"
+          },
+          "pitWallHint": "Which sentence makes a broader point beyond just describing facts?"
+        },
+        {
+          "id": "w2_e2_q3",
+          "stem": "What does 'this' refer to in the sentence?\n\n\"The driver crossed the finish line, fists raised. This was the moment he had worked towards for eight years.\"",
+          "inputType": "multiple_choice",
+          "options": ["The finish line", "The fists being raised", "Winning the race", "Eight years of work"],
+          "correctIndex": 2,
+          "correctAnswer": "Winning the race",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The driver crossed the finish line... This was the moment he had worked towards",
+            "reasoning": "'This' is a demonstrative pronoun that refers to the whole situation described in the sentence before it — crossing the finish line with fists raised = winning the race. It's not just the finish line (a physical object) or just the fists, but the entire event: winning. That's what someone works towards for 8 years.",
+            "samLine": "'This' and 'it' often refer to a whole EVENT or IDEA, not just one word. Ask: what is the entire situation the author just described?"
+          },
+          "pitWallHint": "'This' refers to a whole event or idea, not just one word. What event just happened?"
+        },
+        {
+          "id": "w2_e2_q4",
+          "stem": "Read the passage. What does the author want you to understand about practice laps?\n\n\"During practice, every lap is logged, every corner measured, every millisecond analysed. By race day, the engineers know the circuit better than the drivers who drove it.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Practice laps are not important for the race",
+            "The engineers are more important than the drivers",
+            "The depth of analysis in F1 practice is extraordinary",
+            "F1 engineers drive the cars during practice"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "The depth of analysis in F1 practice is extraordinary",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "engineers know the circuit better than the drivers who drove it",
+            "reasoning": "The list of things measured (every lap, every corner, every millisecond) shows the level of detail. But the most powerful implied message is in the final sentence — that engineers, who didn't drive the car, know the circuit better than those who did, BECAUSE of the depth of their data analysis. This implies the analysis is extraordinarily thorough.",
+            "samLine": "Hyperbole (saying something that seems impossible for effect) is a technique authors use to imply scale. 'Know it better than the drivers' is meant to show how DEEP the analysis goes!"
+          },
+          "pitWallHint": "The last sentence is a hyperbole — it's exaggerated to make a point. What point is it making?"
+        },
+        {
+          "id": "w2_e2_q5",
+          "stem": "Read the passage and identify the author's MAIN ARGUMENT.\n\n\"Many fans believe the most exciting part of F1 is the race itself. But experts argue the real competition begins in the factory months before the season starts. By the time the cars reach the grid, the outcome is already largely determined.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "F1 races are not exciting for fans",
+            "The real battle in F1 is won in the factory during car development",
+            "Factories are more important than circuits",
+            "Experts disagree with fans about everything"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "The real battle in F1 is won in the factory during car development",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "By the time the cars reach the grid, the outcome is already largely determined.",
+            "reasoning": "The passage sets up a contrast: fans think the race is the competition, but experts argue the real competition is earlier. The final sentence resolves this: by race day, the car's potential has already been decided in the factory. The main argument is that factory development, not the race itself, determines the outcome.",
+            "samLine": "Look for 'but' — it signals the real argument is about to contradict something. 'But experts argue...' tells you the author agrees with the experts, not the fans."
+          },
+          "pitWallHint": "Find the 'But' — that's where the author's real argument usually appears."
+        },
+        {
+          "id": "w2_e2_q6",
+          "stem": "What does 'it' refer to in this sentence?\n\n\"The safety car was deployed on lap 22. Some teams chose to pit immediately, believing it could be their best chance to gain track position.\"",
+          "inputType": "multiple_choice",
+          "options": ["The safety car", "Lap 22", "Pitting during the safety car period", "The track position"],
+          "correctIndex": 2,
+          "correctAnswer": "Pitting during the safety car period",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "believing it could be their best chance to gain track position",
+            "reasoning": "'It' refers to the opportunity — specifically, pitting during the safety car period. This is the STRATEGY the teams believed was their best chance, not the safety car itself (you can't 'believe' a car is your best chance). The pronoun refers to the action or opportunity described in context.",
+            "samLine": "Sometimes pronouns refer to a whole STRATEGY or OPPORTUNITY rather than a single noun. Ask: what is the 'it' that teams believe in? What is the opportunity?"
+          },
+          "pitWallHint": "What are the teams choosing to do? That action is what 'it' refers to."
+        },
+        {
+          "id": "w2_e2_q7",
+          "stem": "Read the passage and identify what the author IMPLIES about the rookie driver.\n\n\"On his debut, Leon drove every corner with the caution of someone memorising a new street rather than racing. By lap 15, however, he had found a rhythm that made the experienced drivers uncomfortable.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Leon is a slow and unskilled driver",
+            "Leon started carefully but showed rapid improvement",
+            "The experienced drivers were being too cautious",
+            "Leon memorised the circuit before the race"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Leon started carefully but showed rapid improvement",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "started with caution... By lap 15, however, he had found a rhythm that made the experienced drivers uncomfortable.",
+            "reasoning": "The word 'however' signals a reversal. The initial caution (natural for a debut) gives way to a 'rhythm that made experienced drivers uncomfortable' — meaning he became fast enough that the veterans noticed him as a threat. This implies rapid adaptation, not permanent slowness.",
+            "samLine": "'However' is one of the most important words in reading. It signals a CONTRAST or REVERSAL. What comes after 'however' is usually the more important information!"
+          },
+          "pitWallHint": "Focus on the word 'however'. What does it signal is about to happen?"
+        },
+        {
+          "id": "w2_e2_q8",
+          "stem": "Why did the author include the detail about the mechanic's hands?\n\n\"The senior mechanic's hands were steady as she bolted the front wing into place — steady as they had been in 312 previous pit stops.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "To show that she is shaking with nerves",
+            "To show her extraordinary experience and calm professionalism",
+            "To explain how wings are attached to F1 cars",
+            "To suggest the mechanic has been working too long"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "To show her extraordinary experience and calm professionalism",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "steady as they had been in 312 previous pit stops",
+            "reasoning": "The number 312 is very specific and very large — the author chose it deliberately. It implies vast experience. 'Steady hands' signals calm and expertise. The author is using this detail to show the reader that this mechanic is not nervous, not new — she is supremely experienced. The detail creates respect for the character.",
+            "samLine": "Specific numbers in texts are almost always there for a PURPOSE. 312 isn't random — it's the author's way of showing you just HOW experienced this person is!"
+          },
+          "pitWallHint": "Why did the author choose the specific number 312? What does it tell you?"
+        }
+      ]
+    }
+  ]
+}

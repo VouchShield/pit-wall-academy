@@ -1,0 +1,657 @@
+{
+  "week": 7,
+  "grandPrix": "United States Grand Prix",
+  "circuit": "Circuit of the Americas",
+  "sessions": [
+    {
+      "sessionId": "maths_1",
+      "subject": "maths",
+      "title": "COTA Qualifying: Maths Simulation I",
+      "briefing": "COTA tests every skill — Turn 1, the esses, the hairpin. This session tests everything you've learned: patterns, data, operations, and geometry. Give it everything!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Championship Trophy",
+      "questions": [
+        {
+          "id": "w7_m1_q1",
+          "stem": "What are the next two terms in this sequence?\n1, 4, 9, 16, ___,  ___\n(These are square numbers!)",
+          "inputType": "multiple_choice",
+          "options": ["25 and 36", "20 and 24", "25 and 35", "24 and 36"],
+          "correctIndex": 0,
+          "correctAnswer": "25 and 36",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "These are square numbers: 1²=1, 2²=4, 3²=9, 4²=16.",
+              "Next: 5² = 25.",
+              "Then: 6² = 36.",
+              "The next two terms are 25 and 36! ✓"
+            ]
+          },
+          "pitWallHint": "Each number is a whole number multiplied by itself. What is 5 × 5? And 6 × 6?"
+        },
+        {
+          "id": "w7_m1_q2",
+          "stem": "A rectangle-shaped pitstop zone is 12 m long and 4 m wide.\nWhat is the PERIMETER of the pitstop zone?",
+          "inputType": "number_input",
+          "correctAnswer": "32",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Perimeter = add all four sides.",
+              "Sides: 12, 4, 12, 4.",
+              "Perimeter = 12 + 4 + 12 + 4 = 32.",
+              "The perimeter is 32 metres! ✓"
+            ]
+          },
+          "pitWallHint": "Perimeter = 2 × (length + width). Or add all four sides."
+        },
+        {
+          "id": "w7_m1_q3",
+          "stem": "A team's points over 5 races:\n12, 25, 18, 15, 10\n\nWhat is the MEDIAN (middle value) when sorted?",
+          "inputType": "multiple_choice",
+          "options": ["15", "16", "18", "12"],
+          "correctIndex": 0,
+          "correctAnswer": "15",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Sort the values from smallest to largest: 10, 12, 15, 18, 25.",
+              "The median is the middle value (3rd of 5).",
+              "Middle value: 15.",
+              "The median is 15! ✓"
+            ]
+          },
+          "pitWallHint": "Sort the numbers first. The median is the one in the middle."
+        },
+        {
+          "id": "w7_m1_q4",
+          "stem": "A grid-shaped garage has squares arranged in 7 rows of 8.\nA section of 12 squares is blocked off for safety.\nHow many squares are available?",
+          "inputType": "number_input",
+          "correctAnswer": "44",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Total squares: 7 × 8 = 56.",
+              "Blocked squares: 12.",
+              "Available: 56 - 12 = 44.",
+              "44 squares are available! ✓"
+            ]
+          },
+          "pitWallHint": "Multiply to find the total, then subtract the blocked squares."
+        },
+        {
+          "id": "w7_m1_q5",
+          "stem": "A sequence has the rule: add 8 each time.\nThe 3rd term is 30.\nWhat is the 1st term?",
+          "inputType": "multiple_choice",
+          "options": ["14", "22", "6", "18"],
+          "correctIndex": 0,
+          "correctAnswer": "14",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Work backwards from term 3.",
+              "Term 3 = 30. Rule: add 8, so going back means subtract 8.",
+              "Term 2: 30 - 8 = 22.",
+              "Term 1: 22 - 8 = 14. ✓"
+            ]
+          },
+          "pitWallHint": "If the rule is add 8 going forward, going backwards means subtract 8."
+        },
+        {
+          "id": "w7_m1_q6",
+          "stem": "Drag the correct mean to the answer box.\nA driver's 5 lap times (seconds): 88, 92, 90, 88, 92",
+          "inputType": "drag_and_drop",
+          "dragItems": ["90", "88", "92", "91"],
+          "dropZoneLabel": "Mean lap time (seconds)",
+          "correctAnswer": "90",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Mean = total ÷ number of values.",
+              "Total: 88+92+90+88+92 = 450.",
+              "Divide: 450 ÷ 5 = 90.",
+              "Mean lap time = 90 seconds! ✓"
+            ]
+          },
+          "pitWallHint": "Add all 5 lap times, then divide by 5."
+        },
+        {
+          "id": "w7_m1_q7",
+          "stem": "An L-shaped pit lane is made from two rectangles:\nRectangle A: 10 m × 3 m\nRectangle B: 6 m × 3 m\n\nWhat is the total AREA of the L-shape?",
+          "inputType": "number_input",
+          "correctAnswer": "48",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Area of Rectangle A: 10 × 3 = 30 m².",
+              "Area of Rectangle B: 6 × 3 = 18 m².",
+              "Total area: 30 + 18 = 48 m².",
+              "The total area is 48 m²! ✓"
+            ]
+          },
+          "pitWallHint": "Calculate each rectangle's area separately, then add them."
+        },
+        {
+          "id": "w7_m1_q8",
+          "stem": "A driver's race result was at position P where:\nP is a prime number between 10 and 20.\nP is odd.\nThe sum of P's digits is 8.\n\nWhat is P?",
+          "inputType": "multiple_choice",
+          "options": ["17", "13", "11", "19"],
+          "correctIndex": 0,
+          "correctAnswer": "17",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Prime numbers between 10 and 20: 11, 13, 17, 19.",
+              "All are odd — that condition is already met!",
+              "Check digit sums: 11→1+1=2, 13→1+3=4, 17→1+7=8 ✓, 19→1+9=10.",
+              "P = 17! ✓"
+            ]
+          },
+          "pitWallHint": "List the prime numbers between 10 and 20, then check which has digits that sum to 8."
+        }
+      ]
+    },
+    {
+      "sessionId": "maths_2",
+      "subject": "maths",
+      "title": "COTA Race: Maths Simulation II",
+      "briefing": "The race is on! Mixed problems, real pressure. Apply everything from the championship — sequences, data, operations, measurement. The podium awaits!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Championship Trophy",
+      "questions": [
+        {
+          "id": "w7_m2_q1",
+          "stem": "A race team collects data at 3 checkpoints.\nAt each checkpoint, the car's speed is: 280, 310, 295 km/h.\nWhat is the mean speed across the three checkpoints?",
+          "inputType": "number_input",
+          "correctAnswer": "295",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Mean = total ÷ number of values.",
+              "Total: 280 + 310 + 295 = 885.",
+              "Mean: 885 ÷ 3 = 295.",
+              "Mean speed = 295 km/h! ✓"
+            ]
+          },
+          "pitWallHint": "Add all three speeds, then divide by 3."
+        },
+        {
+          "id": "w7_m2_q2",
+          "stem": "A sequence: 2, 5, 8, 11...\nWhich term is the number 29?",
+          "inputType": "multiple_choice",
+          "options": ["10th term", "9th term", "11th term", "8th term"],
+          "correctIndex": 0,
+          "correctAnswer": "10th term",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Rule: start at 2, add 3. Term n = 2 + (n-1) × 3 = 3n - 1.",
+              "Set 3n - 1 = 29: 3n = 30, n = 10.",
+              "Check: term 10 = 2 + 9 × 3 = 2 + 27 = 29. ✓",
+              "29 is the 10th term! ✓"
+            ]
+          },
+          "pitWallHint": "List the terms: 2, 5, 8, 11, 14, 17, 20, 23, 26, 29. Count which position 29 is in."
+        },
+        {
+          "id": "w7_m2_q3",
+          "stem": "A square paddock has a side length of 9 metres.\nWhat is the AREA of the paddock?",
+          "inputType": "number_input",
+          "correctAnswer": "81",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Area of a square = side × side.",
+              "9 × 9 = 81.",
+              "Area = 81 m².",
+              "The paddock area is 81 square metres! ✓"
+            ]
+          },
+          "pitWallHint": "Area of a square = side × side. What is 9 × 9?"
+        },
+        {
+          "id": "w7_m2_q4",
+          "stem": "Bar chart data — race wins this season:\nRed Bull: 8 wins\nMercedes: 6 wins\nFerrari: 4 wins\nMcLaren: 2 wins\n\nWhat fraction of all wins did Ferrari achieve?",
+          "inputType": "multiple_choice",
+          "options": ["1/5", "1/4", "2/5", "1/3"],
+          "correctIndex": 0,
+          "correctAnswer": "1/5",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Total wins: 8 + 6 + 4 + 2 = 20.",
+              "Ferrari's wins: 4.",
+              "Fraction: 4/20 = 1/5.",
+              "Ferrari won 1/5 of all races! ✓"
+            ]
+          },
+          "pitWallHint": "Find the total number of wins, then make a fraction: Ferrari's wins ÷ total."
+        },
+        {
+          "id": "w7_m2_q5",
+          "stem": "A team spends 3/8 of their $400 budget on tyres.\nHow much is spent on tyres?",
+          "inputType": "number_input",
+          "correctAnswer": "150",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Find 3/8 of 400.",
+              "First find 1/8: 400 ÷ 8 = 50.",
+              "Then multiply by 3: 50 × 3 = 150.",
+              "$150 is spent on tyres! ✓"
+            ]
+          },
+          "pitWallHint": "Find 1/8 of 400 first, then multiply by 3."
+        },
+        {
+          "id": "w7_m2_q6",
+          "stem": "Drag the correct value:\nA car travels at 200 km/h for 0.5 hours (30 minutes).\nHow far does it travel?",
+          "inputType": "drag_and_drop",
+          "dragItems": ["100 km", "200 km", "50 km", "150 km"],
+          "dropZoneLabel": "Distance travelled",
+          "correctAnswer": "100 km",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Distance = speed × time.",
+              "Speed = 200 km/h. Time = 0.5 hours.",
+              "200 × 0.5 = 100.",
+              "The car travels 100 km! ✓"
+            ]
+          },
+          "pitWallHint": "Distance = speed × time. What is 200 × 0.5?"
+        },
+        {
+          "id": "w7_m2_q7",
+          "stem": "In a data set of 6 values, the mean is 12.\nFive of the values are: 10, 14, 11, 15, 12.\nWhat is the sixth value?",
+          "inputType": "number_input",
+          "correctAnswer": "10",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Total of all 6 values = mean × 6 = 12 × 6 = 72.",
+              "Sum of known 5: 10+14+11+15+12 = 62.",
+              "Sixth value: 72 - 62 = 10.",
+              "The sixth value is 10! ✓"
+            ]
+          },
+          "pitWallHint": "Total = mean × number of values. Then subtract the known ones."
+        },
+        {
+          "id": "w7_m2_q8",
+          "stem": "A triangular podium diagram has a base of 6 m and a height of 4 m.\nWhat is the AREA of the triangle?\n(Area = ½ × base × height)",
+          "inputType": "multiple_choice",
+          "options": ["12 m²", "24 m²", "10 m²", "8 m²"],
+          "correctIndex": 0,
+          "correctAnswer": "12 m²",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Formula: Area = ½ × base × height.",
+              "Base = 6 m, height = 4 m.",
+              "Area = ½ × 6 × 4 = ½ × 24 = 12.",
+              "The area is 12 m²! ✓"
+            ]
+          },
+          "pitWallHint": "Use the formula: Area = ½ × base × height. Half of (6 × 4) = ?"
+        }
+      ]
+    },
+    {
+      "sessionId": "english_1",
+      "subject": "english",
+      "title": "Team Radio ICAS: English Simulation I",
+      "briefing": "This is your full ICAS simulation — all inference types, all skill tags. Read every passage carefully. The championship is on the line!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Championship Trophy",
+      "questions": [
+        {
+          "id": "w7_e1_q1",
+          "stem": "Read this passage:\n\"As the safety car pulled in, the driver's hands gripped the wheel so hard his knuckles turned white. He didn't speak on the radio — he just breathed, slowly, deliberately.\"\n\nHow does the driver most likely feel in this moment?",
+          "inputType": "multiple_choice",
+          "options": ["Tense and focused", "Relaxed and happy", "Angry at the team", "Bored and tired"],
+          "correctIndex": 0,
+          "correctAnswer": "Tense and focused",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "EMOTIONAL INFERENCE",
+          "skillEmoji": "🎭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "His hands gripped the wheel so hard his knuckles turned white. He just breathed, slowly, deliberately.",
+            "reasoning": "White knuckles show extreme grip — a physical sign of tension. The controlled breathing ('slowly, deliberately') shows the driver managing their emotions under pressure. These are signs of focus and intensity, not relaxation.",
+            "samLine": "Physical clues (white knuckles, controlled breathing) reveal emotions the character doesn't say out loud!"
+          },
+          "pitWallHint": "What do white knuckles suggest? Why would someone breathe very slowly and carefully?"
+        },
+        {
+          "id": "w7_e1_q2",
+          "stem": "Read this passage:\n\"The team celebrated with champagne. Everyone was laughing. Even the chief engineer, who never smiled during race weekends, had tears running down her face.\"\n\nWhat can you INFER about the chief engineer from this passage?",
+          "inputType": "multiple_choice",
+          "options": ["She found this victory especially meaningful", "She disliked champagne celebrations", "She was upset that the race had ended", "She cried because she was disappointed"],
+          "correctIndex": 0,
+          "correctAnswer": "She found this victory especially meaningful",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Even the chief engineer, who never smiled during race weekends, had tears running down her face.",
+            "reasoning": "The word 'even' signals surprise — it is unexpected that she cried. Since she 'never smiled during race weekends', her showing emotion here implies this victory was extraordinary and deeply meaningful to her.",
+            "samLine": "'Even' signals something unexpected — when even the most reserved person reacts, the moment must be powerful!"
+          },
+          "pitWallHint": "The word 'even' tells you this was unusual for her. What does that imply about this victory?"
+        },
+        {
+          "id": "w7_e1_q3",
+          "stem": "Read this passage:\n\"The young driver had qualified in 18th place. His setup notes were meticulous. He studied data until midnight. He was up at 5am reviewing lap simulations.\"\n\nTap the detail that BEST helps you predict he will improve his result in the race.",
+          "inputType": "text_tap_select",
+          "passage": "The young driver had qualified in 18th place. His setup notes were meticulous. He studied data until midnight. He was up at 5am reviewing lap simulations.",
+          "selectableSegments": ["His setup notes were meticulous.", "He studied data until midnight.", "He was up at 5am reviewing lap simulations."],
+          "correctAnswer": "He studied data until midnight.",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "He studied data until midnight.",
+            "reasoning": "Studying data until midnight shows extreme preparation. In racing, data analysis directly translates to better race decisions. All three details show effort, but studying data has the most direct link to race performance. Drivers who prepare deeply tend to out-perform their qualifying positions.",
+            "samLine": "Predict outcomes from actions — studying data = better decisions in the race!"
+          },
+          "pitWallHint": "Which action has the most direct connection to making better decisions DURING the race?"
+        },
+        {
+          "id": "w7_e1_q4",
+          "stem": "Read this passage:\n\"The engineer stared at the monitor. The gap to the leader was 1.2 seconds. The tyres had 12 laps left. She tapped her pen three times against her notebook — a habit that everyone on the pit wall recognised.\"\n\nWhat does 'a habit that everyone on the pit wall recognised' most likely mean?",
+          "inputType": "multiple_choice",
+          "options": ["She was about to make a major strategy call", "She was nervous and unsure what to do", "She was signalling to the driver to slow down", "She wanted everyone to stop talking"],
+          "correctIndex": 0,
+          "correctAnswer": "She was about to make a major strategy call",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "She tapped her pen three times against her notebook — a habit that everyone on the pit wall recognised.",
+            "reasoning": "The phrase 'a habit that everyone recognised' implies the team had seen this before and knew what it meant. Combined with the tight data (1.2 second gap, 12 laps on tyres), this suggests she was computing a strategy. The ritual signals decision-making, not uncertainty.",
+            "samLine": "When a character has a recognisable habit, the author wants you to read what it MEANS to those who know them!"
+          },
+          "pitWallHint": "The team 'recognised' the habit — they knew what it meant. What is she likely about to do given the data on screen?"
+        },
+        {
+          "id": "w7_e1_q5",
+          "stem": "Read this passage:\n\"The veteran driver agreed to mentor the rookie. 'Take Turn 1 wide on the first lap,' he said. 'You'll lose two tenths, but you'll keep the car intact. There's no trophy for the bravest lap 1.'\"\n\nWho does 'you'll' refer to each time in the veteran's advice?",
+          "inputType": "multiple_choice",
+          "options": ["The rookie", "The veteran himself", "Both drivers together", "The pit crew"],
+          "correctIndex": 0,
+          "correctAnswer": "The rookie",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "'Take Turn 1 wide on the first lap,' he said. 'You'll lose two tenths, but you'll keep the car intact.'",
+            "reasoning": "The veteran is giving advice TO the rookie. 'You'll lose two tenths' means the rookie will — the veteran is talking about what will happen to the person being advised, not himself.",
+            "samLine": "When advice is given using 'you', the 'you' refers to the person being advised — not the speaker!"
+          },
+          "pitWallHint": "Who is the veteran giving this advice to? 'You'll' refers to the person receiving the advice."
+        },
+        {
+          "id": "w7_e1_q6",
+          "stem": "Read this passage:\n\"Formula 1 car tyres are nothing like road car tyres. They are specifically engineered to work at extremely high temperatures — often above 100°C. Below that temperature, they barely grip at all.\"\n\nWhat is the author's purpose in writing this passage?",
+          "inputType": "multiple_choice",
+          "options": ["To inform the reader about how F1 tyres are different from road tyres", "To persuade the reader to use high-performance tyres", "To entertain with a story about a tyre failure", "To describe what the tyres look like on a car"],
+          "correctIndex": 0,
+          "correctAnswer": "To inform the reader about how F1 tyres are different from road tyres",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "They are specifically engineered to work at extremely high temperatures — often above 100°C.",
+            "reasoning": "Technical facts (temperature thresholds, engineering specifications) are the hallmarks of informational writing. The author is explaining how something works, not trying to entertain or persuade.",
+            "samLine": "Technical facts and explanations of HOW things work = the author's purpose is to INFORM!"
+          },
+          "pitWallHint": "Does this passage explain facts about how tyres work, or tell a story?"
+        },
+        {
+          "id": "w7_e1_q7",
+          "stem": "Read this passage:\n\"The race commentator's voice dropped: 'And he's slowing... He's slowing! Something is wrong. The crowd holds its breath...'\"\n\nHow does the crowd most likely feel at this moment?",
+          "inputType": "multiple_choice",
+          "options": ["Anxious and worried", "Excited and cheering", "Bored and distracted", "Happy and relieved"],
+          "correctIndex": 0,
+          "correctAnswer": "Anxious and worried",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "EMOTIONAL INFERENCE",
+          "skillEmoji": "🎭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The crowd holds its breath...",
+            "reasoning": "Holding your breath is an involuntary reaction to shock or anxiety. The repetition ('He's slowing... He's slowing!') adds urgency. The ellipsis (...) creates suspense. Together, these signal that the crowd is anxious and worried.",
+            "samLine": "Physical group reactions like 'holding your breath' show collective anxiety — the crowd fears something bad is happening!"
+          },
+          "pitWallHint": "What does 'holds its breath' suggest the crowd is feeling?"
+        },
+        {
+          "id": "w7_e1_q8",
+          "stem": "Read this passage:\n\"Teams that invest in aerodynamics today will win races in two years' time. The data from the wind tunnel may look dull now, but it will be the difference between a championship and an also-ran season.\"\n\nWhat is the author arguing?",
+          "inputType": "multiple_choice",
+          "options": ["Investing in aerodynamics now leads to future race wins", "Wind tunnel data is boring and not worth studying", "Championships are decided only by aerodynamics", "Teams should focus on results now, not future planning"],
+          "correctIndex": 0,
+          "correctAnswer": "Investing in aerodynamics now leads to future race wins",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Teams that invest in aerodynamics today will win races in two years' time.",
+            "reasoning": "The first sentence states the argument directly: invest now, win later. The rest of the passage supports this with the wind tunnel example. The main argument is about long-term investment paying off.",
+            "samLine": "The main argument is often in the first sentence — read it carefully before looking at the rest!"
+          },
+          "pitWallHint": "What is the author saying will happen to teams that invest in aerodynamics?"
+        }
+      ]
+    },
+    {
+      "sessionId": "english_2",
+      "subject": "english",
+      "title": "Chequered Flag: English Simulation II",
+      "briefing": "Final simulation session before Abu Dhabi. All skills, all question types. You've trained for this — trust the process and read like a champion!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Championship Trophy",
+      "questions": [
+        {
+          "id": "w7_e2_q1",
+          "stem": "Read this passage:\n\"She sat in the cockpit for three minutes after the engine died. The other drivers had long gone. A marshal approached cautiously, but she raised one hand — wait.\"\n\nHow does the driver most likely feel?",
+          "inputType": "multiple_choice",
+          "options": ["Disappointed and needing a moment to herself", "Angry at the marshal for approaching", "Excited about her next race", "Confused about what happened"],
+          "correctIndex": 0,
+          "correctAnswer": "Disappointed and needing a moment to herself",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "EMOTIONAL INFERENCE",
+          "skillEmoji": "🎭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "She sat in the cockpit for three minutes after the engine died... she raised one hand — wait.",
+            "reasoning": "Sitting alone after a retirement, not rushing to get out, and signalling 'wait' to the marshal all suggest she needs time to process an emotional moment. After an engine failure, this is most naturally disappointment.",
+            "samLine": "When a character withdraws from others and needs time alone, they are usually processing a difficult emotion!"
+          },
+          "pitWallHint": "Why would someone stay in a stopped car and signal 'wait' to someone approaching?"
+        },
+        {
+          "id": "w7_e2_q2",
+          "stem": "Read this passage:\n\"The car was returned to the garage in pieces. But the team principal was already on his phone, already planning. He hadn't eaten all day, and nobody dared interrupt him.\"\n\nWhat can you infer about the team principal's personality?",
+          "inputType": "multiple_choice",
+          "options": ["He is intensely focused and driven, even in crisis", "He is calm and unworried about the crash", "He is angry and blaming the driver", "He is hungry and cannot focus properly"],
+          "correctIndex": 0,
+          "correctAnswer": "He is intensely focused and driven, even in crisis",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "He hadn't eaten all day, and nobody dared interrupt him.",
+            "reasoning": "'Nobody dared interrupt him' shows he projects authority and focus. 'Already planning' despite the setback implies resilience. 'Hadn't eaten all day' shows total dedication. Together these paint a picture of intense, crisis-focused leadership.",
+            "samLine": "Character implied meaning: actions tell us MORE about a person than words do!"
+          },
+          "pitWallHint": "What do his actions (not eating, already planning, nobody daring to interrupt) tell you about him?"
+        },
+        {
+          "id": "w7_e2_q3",
+          "stem": "Read this passage:\n\"The rookie's hands were shaking during the warm-up lap. His engineer had noticed but said nothing. Later, at the end of the season, that engineer said it was one of the bravest drives he'd ever seen.\"\n\nTap the detail that BEST supports a prediction that the rookie would race well despite his nerves.",
+          "inputType": "text_tap_select",
+          "passage": "The rookie's hands were shaking during the warm-up lap. His engineer had noticed but said nothing. Later, at the end of the season, that engineer said it was one of the bravest drives he'd ever seen.",
+          "selectableSegments": ["The rookie's hands were shaking during the warm-up lap.", "His engineer had noticed but said nothing.", "Later, at the end of the season, that engineer said it was one of the bravest drives he'd ever seen."],
+          "correctAnswer": "His engineer had noticed but said nothing.",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "His engineer had noticed but said nothing.",
+            "reasoning": "The engineer's choice to say nothing — not to panic the driver, not to report it — shows confidence. A good engineer who says nothing despite noticing a problem believes the driver will manage. This confidence from an experienced person predicts success.",
+            "samLine": "Sometimes SILENCE is the most important detail — the engineer's trust predicts the driver will handle it!"
+          },
+          "pitWallHint": "Why would an engineer who noticed a problem choose to say nothing? What does that decision tell us?"
+        },
+        {
+          "id": "w7_e2_q4",
+          "stem": "Read this passage:\n\"The new tyre compound was released in secret. Three teams had it. Four did not. Those four teams spent qualifying wondering why the front row was suddenly so far away.\"\n\nWhat is implied about the four teams that didn't have the new compound?",
+          "inputType": "multiple_choice",
+          "options": ["They were disadvantaged and didn't know why they were slower", "They chose not to use the new compound on purpose", "They were faster than the three teams with the new compound", "They already knew about the new compound and had rejected it"],
+          "correctIndex": 0,
+          "correctAnswer": "They were disadvantaged and didn't know why they were slower",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Those four teams spent qualifying wondering why the front row was suddenly so far away.",
+            "reasoning": "'Wondering why' implies they didn't know the reason for the gap. 'Suddenly so far away' implies they were surprised. The secret release explains the gap — but the four teams were unaware of this. They were disadvantaged without knowing why.",
+            "samLine": "'Wondering why' is an important implied meaning clue — not knowing the reason means you're in the dark!"
+          },
+          "pitWallHint": "'Wondering why' tells you what they didn't know. What does it imply about their situation?"
+        },
+        {
+          "id": "w7_e2_q5",
+          "stem": "Read this passage:\n\"The team manager said they would look at all the data before making any decisions. The mechanics nodded — they had heard that before.\"\n\nWho does 'they' refer to in 'they had heard that before'?",
+          "inputType": "multiple_choice",
+          "options": ["The mechanics", "The team manager", "The data team", "The drivers"],
+          "correctIndex": 0,
+          "correctAnswer": "The mechanics",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The mechanics nodded — they had heard that before.",
+            "reasoning": "'The mechanics nodded' and then 'they had heard that before' — the 'they' continues the subject of the mechanics. It was the mechanics who had heard this phrase before, suggesting the manager often delays decisions.",
+            "samLine": "The pronoun refers to the last subject mentioned BEFORE the pronoun — here, the mechanics nodded, so 'they' = the mechanics!"
+          },
+          "pitWallHint": "Who nodded? The 'they' in the next phrase continues talking about those same people."
+        },
+        {
+          "id": "w7_e2_q6",
+          "stem": "Read this passage:\n\"Imagine being the person who has to tell the driver his race is over. That knock on the helmet. That moment when the visor goes up and the driver looks at you with all the hope of a race winner — and you have to shake your head.\"\n\nWhat is the author's main purpose in this passage?",
+          "inputType": "multiple_choice",
+          "options": ["To help the reader feel the emotional weight of delivering bad news", "To inform the reader about how a race is ended by officials", "To persuade teams to have better communication with drivers", "To describe what a race marshal's uniform looks like"],
+          "correctIndex": 0,
+          "correctAnswer": "To help the reader feel the emotional weight of delivering bad news",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "That moment when the visor goes up and the driver looks at you with all the hope of a race winner — and you have to shake your head.",
+            "reasoning": "The author uses 'imagine' to put the reader in someone else's shoes. The vivid sensory moment (visor going up, hope in the driver's eyes, shaking your head) is designed to create an emotional response. This is empathetic, descriptive writing.",
+            "samLine": "When an author says 'imagine' and puts you in someone's shoes, the purpose is to make you FEEL something!"
+          },
+          "pitWallHint": "The author uses 'Imagine'. What is the effect of putting the reader in someone else's position?"
+        },
+        {
+          "id": "w7_e2_q7",
+          "stem": "Read this passage:\n\"Motorsport should be for everyone. But entry costs, travel, and sponsorship barriers mean that the sport remains largely inaccessible to those without significant financial backing. Until this changes, the sport will lose the talent of a generation.\"\n\nWhat is the author's main argument?",
+          "inputType": "multiple_choice",
+          "options": ["Financial barriers are preventing talented people from entering motorsport", "Motorsport is too expensive for everyone to enjoy", "Sponsors should give more money to motorsport", "Only the wealthiest drivers deserve to reach the top"],
+          "correctIndex": 0,
+          "correctAnswer": "Financial barriers are preventing talented people from entering motorsport",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Until this changes, the sport will lose the talent of a generation.",
+            "reasoning": "The argument has two parts: (1) financial barriers exist and (2) they are causing the sport to lose talent. The final sentence is the consequence — 'will lose the talent of a generation' — which is the strongest evidence of the author's concern and the heart of the argument.",
+            "samLine": "The final warning ('will lose the talent of a generation') shows what the author MOST cares about — that's the core argument!"
+          },
+          "pitWallHint": "What does the author say will happen if the financial barriers don't change? That's the core argument."
+        },
+        {
+          "id": "w7_e2_q8",
+          "stem": "Read this passage:\n\"The race engineer stared at the tyre data. Degradation was accelerating. The driver was three seconds ahead. She had three options: pit now and lose track position, extend the stint and risk a blowout, or... wait.\"\n\nWhat does the ellipsis (...) before 'wait' most likely suggest?",
+          "inputType": "multiple_choice",
+          "options": ["The engineer is thinking carefully and hasn't decided yet", "The engineer has already decided to wait", "The driver has asked the engineer to wait", "The data shows that waiting is definitely the right choice"],
+          "correctIndex": 0,
+          "correctAnswer": "The engineer is thinking carefully and hasn't decided yet",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "or... wait.",
+            "reasoning": "The ellipsis (...) in writing represents a pause — a moment of thought or hesitation. By placing it before 'wait', the author suggests the engineer is still processing. 'Wait' as the third option is itself ambiguous — it could mean wait before deciding, or actually choose to stay out.",
+            "samLine": "The ellipsis (...) is a punctuation clue — it signals a pause, hesitation, or unfinished thought. Read what surrounds it carefully!"
+          },
+          "pitWallHint": "Ellipsis (...) in writing shows a pause or hesitation. What is the engineer doing in that pause?"
+        }
+      ]
+    }
+  ]
+}

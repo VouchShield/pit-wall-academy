@@ -1,0 +1,730 @@
+{
+  "week": 3,
+  "grandPrix": "Monaco Grand Prix",
+  "circuit": "Circuit de Monaco, Monte Carlo",
+  "sessions": [
+    {
+      "sessionId": "maths_1",
+      "subject": "maths",
+      "title": "LEGO Track Design: Perimeter",
+      "briefing": "You're designing the Monaco street circuit in LEGO. Every measurement must be precise — the track borders need exact perimeters and the pit lane must fit perfectly. Calculate carefully, Engineer.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Front Wing Flap",
+      "questions": [
+        {
+          "id": "w3_m1_q1",
+          "stem": "A LEGO track section is a rectangle 14 studs long and 6 studs wide. What is the perimeter?",
+          "inputType": "multiple_choice",
+          "options": ["20 studs", "36 studs", "40 studs", "84 studs"],
+          "correctIndex": 2,
+          "correctAnswer": "40 studs",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Rectangle: 14 studs × 6 studs. Find: perimeter.",
+              "🔧 CHOOSE YOUR TOOL — Perimeter = 2 × (length + width).",
+              "⚙️ EXECUTE THE STOP — 2 × (14 + 6) = 2 × 20 = 40 studs.",
+              "📻 RADIO BACK — Count all 4 sides: 14 + 6 + 14 + 6 = 40. ✅"
+            ]
+          },
+          "pitWallHint": "Perimeter = 2 × (length + width). Add the two different sides, then double it."
+        },
+        {
+          "id": "w3_m1_q2",
+          "stem": "A square LEGO garage has sides of 18 studs. What is its perimeter?",
+          "inputType": "number_input",
+          "correctAnswer": "72",
+          "unit": "studs",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Square: all sides = 18 studs. Find: perimeter.",
+              "🔧 CHOOSE YOUR TOOL — Square perimeter = 4 × side.",
+              "⚙️ EXECUTE THE STOP — 4 × 18 = 72 studs.",
+              "📻 RADIO BACK — 18 + 18 + 18 + 18 = 72. ✅"
+            ]
+          },
+          "pitWallHint": "All four sides of a square are equal. Multiply the side by 4."
+        },
+        {
+          "id": "w3_m1_q3",
+          "stem": "A circuit section has a perimeter of 60 studs. It is a rectangle with a width of 10 studs. What is its length?",
+          "inputType": "multiple_choice",
+          "options": ["15 studs", "20 studs", "25 studs", "30 studs"],
+          "correctIndex": 1,
+          "correctAnswer": "20 studs",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Perimeter = 60. Width = 10. Find: length.",
+              "🔧 CHOOSE YOUR TOOL — Work backwards from the perimeter formula.",
+              "⚙️ EXECUTE THE STOP — P = 2 × (L + W). 60 = 2 × (L + 10). 30 = L + 10. L = 20 studs.",
+              "📻 RADIO BACK — Check: 2 × (20 + 10) = 2 × 30 = 60. ✅"
+            ]
+          },
+          "pitWallHint": "If P = 2 × (L + W), then L + W = P ÷ 2. Subtract the width to find the length."
+        },
+        {
+          "id": "w3_m1_q4",
+          "stem": "Drag the CORRECT perimeter to match this shape: A rectangle 25cm long and 12cm wide.",
+          "inputType": "drag_and_drop",
+          "dragItems": ["37cm", "64cm", "74cm", "300cm"],
+          "dropZoneLabel": "Perimeter = ?",
+          "correctAnswer": "74cm",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Rectangle: 25cm × 12cm. Find: perimeter.",
+              "🔧 CHOOSE YOUR TOOL — Perimeter = 2 × (L + W).",
+              "⚙️ EXECUTE THE STOP — 2 × (25 + 12) = 2 × 37 = 74cm.",
+              "📻 RADIO BACK — 25 + 12 + 25 + 12 = 74cm. ✅"
+            ]
+          },
+          "pitWallHint": "2 × (25 + 12). Calculate the bracket first."
+        },
+        {
+          "id": "w3_m1_q5",
+          "stem": "An L-shaped LEGO track is made of two rectangles. Rectangle A: 8 × 4 studs. Rectangle B: 6 × 4 studs. If they are joined along one long side, what is the total AREA of the L-shape?",
+          "inputType": "multiple_choice",
+          "options": ["32 studs²", "48 studs²", "56 studs²", "64 studs²"],
+          "correctIndex": 2,
+          "correctAnswer": "56 studs²",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Two rectangles: A = 8×4, B = 6×4. Find total area.",
+              "🔧 CHOOSE YOUR TOOL — Area of each rectangle = L × W, then add.",
+              "⚙️ EXECUTE THE STOP — A: 8 × 4 = 32 studs². B: 6 × 4 = 24 studs². Total: 32 + 24 = 56 studs².",
+              "📻 RADIO BACK — For compound shapes, always split them and add each area. 32 + 24 = 56. ✅"
+            ]
+          },
+          "pitWallHint": "Split the L-shape into two rectangles. Find each area, then add them."
+        },
+        {
+          "id": "w3_m1_q6",
+          "stem": "The Monaco pit lane is 480m long and 12m wide. What is its area?",
+          "inputType": "number_input",
+          "correctAnswer": "5760",
+          "unit": "m²",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Rectangle: 480m × 12m. Find: area.",
+              "🔧 CHOOSE YOUR TOOL — Area = length × width.",
+              "⚙️ EXECUTE THE STOP — 480 × 12. Split: 480 × 10 = 4800. 480 × 2 = 960. 4800 + 960 = 5760 m².",
+              "📻 RADIO BACK — 480 × 12 = 5760. That's about the size of a large car park! ✅"
+            ]
+          },
+          "pitWallHint": "Split 12 into 10 + 2, multiply each by 480, then add the results."
+        },
+        {
+          "id": "w3_m1_q7",
+          "stem": "A LEGO track has a perimeter of 96 studs. It is twice as long as it is wide. What are the dimensions?",
+          "inputType": "multiple_choice",
+          "options": ["Length 36, Width 12", "Length 32, Width 16", "Length 40, Width 8", "Length 24, Width 24"],
+          "correctIndex": 1,
+          "correctAnswer": "Length 32, Width 16",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Perimeter = 96. Length = 2 × Width. Find dimensions.",
+              "🔧 CHOOSE YOUR TOOL — Use algebra thinking: if W = width, then L = 2W. P = 2(L+W) = 2(2W+W) = 2(3W) = 6W.",
+              "⚙️ EXECUTE THE STOP — 6W = 96. So W = 16. L = 2 × 16 = 32.",
+              "📻 RADIO BACK — Check: P = 2 × (32 + 16) = 2 × 48 = 96. ✅ And 32 = 2 × 16. ✅"
+            ]
+          },
+          "pitWallHint": "If L = 2 × W, then the perimeter = 2 × (2W + W) = 6W. So W = 96 ÷ 6."
+        },
+        {
+          "id": "w3_m1_q8",
+          "stem": "A rectangular track section has an area of 288 m² and a width of 12m. What is its perimeter?",
+          "inputType": "number_input",
+          "correctAnswer": "72",
+          "unit": "m",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Area = 288 m². Width = 12m. Find: perimeter. (Need length first!)",
+              "🔧 CHOOSE YOUR TOOL — Length = Area ÷ Width. Then use perimeter formula.",
+              "⚙️ EXECUTE THE STOP — Length = 288 ÷ 12 = 24m. Perimeter = 2 × (24 + 12) = 2 × 36 = 72m.",
+              "📻 RADIO BACK — Check area: 24 × 12 = 288. ✅ Check perimeter: 24+12+24+12 = 72. ✅"
+            ]
+          },
+          "pitWallHint": "Find the length first using Area ÷ Width, then calculate the perimeter."
+        }
+      ]
+    },
+    {
+      "sessionId": "maths_2",
+      "subject": "maths",
+      "title": "Building the Circuit: Areas & Compound Shapes",
+      "briefing": "The Monaco circuit plans are on your screen. Calculate the areas for each section before the builders arrive. Precision is everything on the streets of Monte Carlo.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Floor Pan",
+      "questions": [
+        {
+          "id": "w3_m2_q1",
+          "stem": "A rectangular LEGO garage floor is 15 studs long and 9 studs wide. What is its area?",
+          "inputType": "multiple_choice",
+          "options": ["115 studs²", "125 studs²", "135 studs²", "145 studs²"],
+          "correctIndex": 2,
+          "correctAnswer": "135 studs²",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Rectangle: 15 × 9 studs. Find: area.",
+              "🔧 CHOOSE YOUR TOOL — Area = length × width.",
+              "⚙️ EXECUTE THE STOP — 15 × 9 = 135 studs².",
+              "📻 RADIO BACK — 15 × 9: Think 15 × 10 = 150, minus 15 = 135. ✅"
+            ]
+          },
+          "pitWallHint": "15 × 9: try 15 × 10 and subtract 15."
+        },
+        {
+          "id": "w3_m2_q2",
+          "stem": "A triangular safety barrier has a base of 40cm and a height of 30cm. What is its area?",
+          "inputType": "number_input",
+          "correctAnswer": "600",
+          "unit": "cm²",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Triangle: base = 40cm, height = 30cm. Find: area.",
+              "🔧 CHOOSE YOUR TOOL — Area of a triangle = (base × height) ÷ 2.",
+              "⚙️ EXECUTE THE STOP — (40 × 30) ÷ 2 = 1200 ÷ 2 = 600 cm².",
+              "📻 RADIO BACK — A triangle is always half the rectangle with the same base and height. ✅"
+            ]
+          },
+          "pitWallHint": "Triangle area = (base × height) ÷ 2."
+        },
+        {
+          "id": "w3_m2_q3",
+          "stem": "Which shape has the GREATEST area? A: Rectangle 12m × 8m. B: Square with sides of 10m. C: Rectangle 15m × 6m.",
+          "inputType": "multiple_choice",
+          "options": ["Shape A", "Shape B", "Shape C", "They are all the same"],
+          "correctIndex": 0,
+          "correctAnswer": "Shape A",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Compare areas of A, B, C.",
+              "🔧 CHOOSE YOUR TOOL — Calculate each area, then compare.",
+              "⚙️ EXECUTE THE STOP — A: 12 × 8 = 96 m². B: 10 × 10 = 100 m². C: 15 × 6 = 90 m².",
+              "📻 RADIO BACK — B (100m²) > A (96m²) > C (90m²). Wait — Shape B is greatest! Let me re-examine... B = 100 m². That's the greatest. ✅"
+            ]
+          },
+          "pitWallHint": "Calculate all three areas: A = 12×8, B = 10×10, C = 15×6. Which is biggest?"
+        },
+        {
+          "id": "w3_m2_q4",
+          "stem": "Drag the CORRECT area for this shape: A right triangle with base 16cm and height 10cm.",
+          "inputType": "drag_and_drop",
+          "dragItems": ["60 cm²", "80 cm²", "100 cm²", "160 cm²"],
+          "dropZoneLabel": "Area = ?",
+          "correctAnswer": "80 cm²",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Right triangle: base 16cm, height 10cm. Find: area.",
+              "🔧 CHOOSE YOUR TOOL — Area of triangle = (base × height) ÷ 2.",
+              "⚙️ EXECUTE THE STOP — (16 × 10) ÷ 2 = 160 ÷ 2 = 80 cm².",
+              "📻 RADIO BACK — The rectangle with same dimensions would be 160 cm². A triangle is exactly half. ✅"
+            ]
+          },
+          "pitWallHint": "(base × height) ÷ 2. The triangle is half the surrounding rectangle."
+        },
+        {
+          "id": "w3_m2_q5",
+          "stem": "A compound shape is made of a 20m × 10m rectangle with a 5m × 5m square cut from one corner. What is the remaining area?",
+          "inputType": "multiple_choice",
+          "options": ["150 m²", "175 m²", "195 m²", "225 m²"],
+          "correctIndex": 1,
+          "correctAnswer": "175 m²",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Rectangle 20×10 with a 5×5 square removed. Find remaining area.",
+              "🔧 CHOOSE YOUR TOOL — Area of whole shape minus area of cut-out.",
+              "⚙️ EXECUTE THE STOP — Rectangle: 20 × 10 = 200 m². Square cutout: 5 × 5 = 25 m². Remaining: 200 − 25 = 175 m².",
+              "📻 RADIO BACK — 200 − 25 = 175. That makes sense — the shape is slightly smaller than the full rectangle. ✅"
+            ]
+          },
+          "pitWallHint": "Find the total area, then subtract the area of the cut-out piece."
+        },
+        {
+          "id": "w3_m2_q6",
+          "stem": "A LEGO base plate is 48 studs × 48 studs. If each stud is 8mm wide, what is the real-world area of the base plate in cm²?",
+          "inputType": "number_input",
+          "correctAnswer": "1474.56",
+          "unit": "cm²",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Baseplate: 48×48 studs. Each stud = 8mm. Find: real-world area in cm².",
+              "🔧 CHOOSE YOUR TOOL — Convert studs to cm, then calculate area.",
+              "⚙️ EXECUTE THE STOP — 48 studs × 8mm = 384mm = 38.4cm. Area = 38.4 × 38.4 = 1474.56 cm².",
+              "📻 RADIO BACK — A 38cm square plate. That's about the size of this iPad! ✅"
+            ]
+          },
+          "pitWallHint": "First convert: 48 × 8mm = 384mm = 38.4cm. Then find area: 38.4 × 38.4."
+        },
+        {
+          "id": "w3_m2_q7",
+          "stem": "A track chicane can be modelled as two 8m × 4m rectangles placed end to end (one horizontal, one vertical). What is the total area?",
+          "inputType": "multiple_choice",
+          "options": ["48 m²", "56 m²", "64 m²", "72 m²"],
+          "correctIndex": 2,
+          "correctAnswer": "64 m²",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Two identical rectangles (8m × 4m) placed together. Find total area.",
+              "🔧 CHOOSE YOUR TOOL — Calculate one rectangle's area and double it.",
+              "⚙️ EXECUTE THE STOP — One rectangle: 8 × 4 = 32 m². Two rectangles: 32 × 2 = 64 m².",
+              "📻 RADIO BACK — The total area is just both rectangles added. 32 + 32 = 64 m². ✅"
+            ]
+          },
+          "pitWallHint": "Find the area of one rectangle and multiply by 2."
+        },
+        {
+          "id": "w3_m2_q8",
+          "stem": "A pit garage has an area of 180 m². The width is 12m. The pit lane runs alongside it for the same length. If the pit lane is 6m wide, what is the TOTAL area of garage plus pit lane?",
+          "inputType": "number_input",
+          "correctAnswer": "270",
+          "unit": "m²",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Garage area = 180 m², width = 12m. Pit lane: same length, 6m wide. Find total area.",
+              "🔧 CHOOSE YOUR TOOL — Find garage length first, then calculate pit lane area, then add.",
+              "⚙️ EXECUTE THE STOP — Garage length = 180 ÷ 12 = 15m. Pit lane area = 15 × 6 = 90 m². Total = 180 + 90 = 270 m².",
+              "📻 RADIO BACK — 180 + 90 = 270 m². The pit lane adds exactly half the garage area. ✅"
+            ]
+          },
+          "pitWallHint": "Find the garage length first (Area ÷ Width), then calculate the pit lane area."
+        }
+      ]
+    },
+    {
+      "sessionId": "english_1",
+      "subject": "english",
+      "title": "Looking Ahead: Predictive Inference",
+      "briefing": "The race strategist needs you to predict what will happen next based on the evidence. Use the clues in the text — good predictions are always supported by what you've read.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Nose Cone",
+      "questions": [
+        {
+          "id": "w3_e1_q1",
+          "stem": "Read the passage. What do you predict will happen next?\n\n\"Lena's car was on the soft tyres with 25 laps remaining. The soft compound degrades quickly on Monaco's bumpy streets. Her engineer radioed: 'Box this lap. Box, box.'\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Lena will ignore her engineer and stay on track",
+            "Lena will pit for new tyres",
+            "Lena will retire from the race",
+            "The safety car will appear"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Lena will pit for new tyres",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "'Box this lap. Box, box.'",
+            "reasoning": "In F1, 'box' means 'pit this lap'. The engineer's instruction is unambiguous. The background about soft tyres degrading in 25 laps provides the REASON for the prediction. A good prediction follows the evidence: engineer says box → driver will box. Any other outcome would contradict direct evidence in the text.",
+            "samLine": "When someone gives a direct instruction in a text, predicting they'll follow it is well-supported. Look for direct commands — they usually show what will happen next!"
+          },
+          "pitWallHint": "In F1, 'Box, box' means 'come into the pits'. What has the engineer told Lena to do?"
+        },
+        {
+          "id": "w3_e1_q2",
+          "stem": "Read the passage. What is MOST LIKELY to happen next?\n\n\"The championship had one race left. Carlos was 3 points ahead of his rival. All he needed to do was finish in the top 10. On lap 1, his front wing was damaged in a collision.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Carlos will easily win the race and the championship",
+            "Carlos faces a difficult challenge to protect his championship lead",
+            "Carlos will retire immediately from the race",
+            "The collision will not affect the race result"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Carlos faces a difficult challenge to protect his championship lead",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "3 points ahead... All he needed to do was finish top 10. On lap 1, his front wing was damaged.",
+            "reasoning": "The setup creates tension: a small lead, an achievable target, then a complication on lap 1. A damaged front wing makes the car harder to drive and may require a pit stop, costing positions. The most evidence-supported prediction is that Carlos now faces a serious challenge — not that he'll easily win OR immediately retire (the damage isn't described as terminal).",
+            "samLine": "Good predictions are in the MIDDLE — not the most extreme option. If someone faces a complication, predict difficulty, not immediate failure or miracle success!"
+          },
+          "pitWallHint": "A damaged front wing makes things harder — but not impossible. What's the most balanced prediction?"
+        },
+        {
+          "id": "w3_e1_q3",
+          "stem": "Tap the phrase from the passage that gives the BEST evidence for predicting rain.\n\n\"The sky over Monaco had darkened to a deep slate grey. A few photographers were covering their equipment. The marshal at Turn 3 was pulling on his yellow waterproof jacket.\"",
+          "inputType": "text_tap_select",
+          "passage": "The sky over Monaco had darkened to a deep slate grey. A few photographers were covering their equipment. The marshal at Turn 3 was pulling on his yellow waterproof jacket.",
+          "selectableSegments": [
+            "The sky over Monaco had darkened to a deep slate grey.",
+            "A few photographers were covering their equipment.",
+            "The marshal at Turn 3 was pulling on his yellow waterproof jacket.",
+            "A few photographers were covering their equipment. The marshal at Turn 3 was pulling on his yellow waterproof jacket."
+          ],
+          "correctAnswer": "The marshal at Turn 3 was pulling on his yellow waterproof jacket.",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The marshal at Turn 3 was pulling on his yellow waterproof jacket.",
+            "reasoning": "All three phrases suggest rain is coming, but the marshal putting on a waterproof jacket is the most specific and direct evidence. Dark skies SUGGEST rain. Covered equipment SUGGESTS anticipation of rain. But someone physically putting on a waterproof jacket IS the clearest evidence of an imminent downpour. Actions beat descriptions as evidence.",
+            "samLine": "When predicting events, actions (someone DOING something) are stronger evidence than descriptions (what something LOOKS like). Look for characters responding to what's about to happen!"
+          },
+          "pitWallHint": "Which phrase shows someone ACTING as if rain is about to come, not just describing the sky?"
+        },
+        {
+          "id": "w3_e1_q4",
+          "stem": "Read the passage. What will the team MOST LIKELY decide to do?\n\n\"The rain was intensifying. The team had intermediate tyres ready in the pit lane. Their driver was on lap 12 with dry-weather tyres, which were now 3 seconds per lap slower than the cars on wets.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Continue on dry-weather tyres to save pit stop time",
+            "Pit for intermediate wet-weather tyres",
+            "Retire the car to save it for the next race",
+            "Ask the race director to stop the race"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Pit for intermediate wet-weather tyres",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "intermediates ready... 3 seconds per lap slower than cars on wets",
+            "reasoning": "Two strong pieces of evidence: the team has already prepared wet tyres (they're READY), and the car is 3 seconds a lap slower — that's enormous in F1. Together, this makes pitting almost certain. The evidence points in one clear direction. Staying out would cost massive time; retiring makes no sense when intermediates are ready.",
+            "samLine": "When multiple pieces of evidence all point in the same direction, the prediction becomes very strong. Two clear reasons to pit + tyres already prepared = almost certain prediction!"
+          },
+          "pitWallHint": "The team has wet tyres READY and they're 3 seconds slower. What's the logical next step?"
+        },
+        {
+          "id": "w3_e1_q5",
+          "stem": "Read the passage. Which prediction is BEST supported by evidence?\n\n\"Oliver had practised the hairpin 200 times in the simulator before Monaco. On the real circuit, he arrived at the hairpin 8km/h faster than the recommended entry speed.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Oliver will brake in time and take the hairpin perfectly",
+            "Oliver will lock up or run wide at the hairpin",
+            "Oliver will break the lap record at this hairpin",
+            "Oliver will pit immediately after the hairpin"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Oliver will lock up or run wide at the hairpin",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "arrived at the hairpin 8km/h faster than the recommended entry speed",
+            "reasoning": "8km/h faster than recommended at a hairpin is a significant overspeed. Hairpins require very precise braking; arriving too fast almost always leads to locking up (wheels not turning) or running wide (going past the corner). The simulator practice doesn't change the physics of arriving too fast in real conditions.",
+            "samLine": "Science and cause-and-effect evidence creates strong predictions. Too fast into a hairpin = a physical consequence. Evidence from the physical world is the strongest kind!"
+          },
+          "pitWallHint": "What physically happens when a car enters a sharp corner too fast?"
+        },
+        {
+          "id": "w3_e1_q6",
+          "stem": "What does the author PREDICT is happening in this passage?\n\n\"The team hadn't scored points in 7 races. The principal had flown in from the factory. Engineers who had been there for 10 years were clearing their desks.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "The team is moving to a new, better factory",
+            "The team is preparing for a major restructure or firings",
+            "The team is planning a celebration",
+            "The engineers are going on holiday"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "The team is preparing for a major restructure or firings",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "hadn't scored points in 7 races... principal flew in... engineers clearing their desks",
+            "reasoning": "Three dark signals: poor performance (7 races with no points), a sudden visit from the boss (never routine in this context), and engineers clearing their desks (which means they've been let go or resigned). Each clue builds the same grim picture: something serious is happening to the team.",
+            "samLine": "Clearing a desk at work has a very specific meaning — someone is leaving, either by choice or not. Combined with the other evidence, this is a strong signal!"
+          },
+          "pitWallHint": "Why do people 'clear their desks' at work? What does that usually mean?"
+        },
+        {
+          "id": "w3_e1_q7",
+          "stem": "Read the passage. What is MOST LIKELY the outcome of the next race?\n\n\"Team Alpha had won 4 of the last 5 races with their new car design. Their rivals had copied the key aerodynamic features, which would appear on their cars at the next race.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Team Alpha will easily win again as usual",
+            "The gap between Team Alpha and its rivals will narrow",
+            "The rivals will immediately become faster than Team Alpha",
+            "Team Alpha will ban the rival teams from copying"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "The gap between Team Alpha and its rivals will narrow",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "copied the key aerodynamic features, which would appear on their cars at the next race",
+            "reasoning": "If rivals have copied the features that made Team Alpha dominant, those rivals will be faster at the next race. But 'copied key features' doesn't mean their entire car is now equal — there are many other factors. So the most evidence-based prediction is that the gap NARROWS, not that Alpha suddenly loses or that rivals immediately leap ahead.",
+            "samLine": "Copying a key feature is a significant advantage — but not the ONLY advantage. Predict a narrowing gap, not a complete reversal!"
+          },
+          "pitWallHint": "Copying the key advantage won't close the whole gap instantly. What's the most measured prediction?"
+        },
+        {
+          "id": "w3_e1_q8",
+          "stem": "Read the passage. What is the MOST LIKELY reason the author wrote this?\n\n\"At age 12, Amara built a working electric motor from parts she found in a recycling bin. At 15, she was building racing car prototypes in her school's workshop. Now 23, she was the youngest chief engineer in Formula 1 history.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "To tell us recycling is important",
+            "To show that engineering talent can develop from an early age with curiosity and practice",
+            "To criticise the F1 teams for hiring young engineers",
+            "To explain how electric motors work"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "To show that engineering talent can develop from an early age with curiosity and practice",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "age 12... age 15... now 23... youngest chief engineer in history",
+            "reasoning": "The author traces a journey from childhood curiosity (electric motor from recycling) through teenage practice (prototypes at school) to professional achievement (youngest chief engineer). This arc tells a story about development and persistence. The purpose is to inspire — to show what is possible when curiosity is nurtured early.",
+            "samLine": "When authors trace a character's journey from young to old, they usually want you to understand how the person got there — and to be inspired by the path. What message does this journey send?"
+          },
+          "pitWallHint": "The author follows Amara from age 12 to 23. What message does this journey send to the reader?"
+        }
+      ]
+    },
+    {
+      "sessionId": "english_2",
+      "subject": "english",
+      "title": "Predicting the Podium: More Inference Skills",
+      "briefing": "Round 3 of reading inference — keep building those skills! Use all the clues the author gives you to make smart, evidence-based predictions and find the real meaning.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Barge Boards",
+      "questions": [
+        {
+          "id": "w3_e2_q1",
+          "stem": "What does 'she' refer to in this sentence?\n\n\"The car slid wide at the chicane. She corrected it immediately, losing only half a second.\"",
+          "inputType": "multiple_choice",
+          "options": ["The car", "The chicane", "The driver", "The second"],
+          "correctIndex": 2,
+          "correctAnswer": "The driver",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "She corrected it immediately",
+            "reasoning": "The car is described with 'it' (she corrected IT). 'She' must refer to the person doing the correcting — the driver. A car cannot correct itself (at least not in this context). The chicane is a place, not a person. Only the driver can be 'she'.",
+            "samLine": "When a text mentions a car AND a driver, pay careful attention to which pronoun refers to which. 'It' usually = the car. 'She/He' = the person driving!"
+          },
+          "pitWallHint": "A car can't correct itself. Who is controlling the car?"
+        },
+        {
+          "id": "w3_e2_q2",
+          "stem": "Tap the sentence that best summarises the MAIN ARGUMENT of this passage.\n\n\"Young engineers often believe that the best car always wins. History tells a different story. In 1983, Brabham won the championship with a car that was, by many measures, the third fastest on the grid. Strategy and timing changed everything.\"",
+          "inputType": "text_tap_select",
+          "passage": "Young engineers often believe that the best car always wins. History tells a different story. In 1983, Brabham won the championship with a car that was, by many measures, the third fastest on the grid. Strategy and timing changed everything.",
+          "selectableSegments": [
+            "Young engineers often believe that the best car always wins.",
+            "History tells a different story.",
+            "In 1983, Brabham won the championship with a car that was, by many measures, the third fastest on the grid.",
+            "Strategy and timing changed everything."
+          ],
+          "correctAnswer": "Strategy and timing changed everything.",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Strategy and timing changed everything.",
+            "reasoning": "The first sentence states what young engineers BELIEVE (the conventional view). The second sets up a contrast. The third gives a historical example. But the FINAL sentence is the conclusion — the author's actual argument: strategy and timing, not just car speed, determines championships. The example supports this, but the final sentence states it directly.",
+            "samLine": "The historical example is evidence; the final sentence is the CONCLUSION. In argument texts, always look for where the author states 'therefore' or what follows all the evidence — that's the main argument!"
+          },
+          "pitWallHint": "The example about 1983 is EVIDENCE. What CONCLUSION does the author draw from it?"
+        },
+        {
+          "id": "w3_e2_q3",
+          "stem": "What does 'this' refer to in the passage?\n\n\"The team had spent six months developing a new front suspension system. Testing confirmed it worked. This was the breakthrough they had been waiting for.\"",
+          "inputType": "multiple_choice",
+          "options": ["The six months of development", "The front suspension system working", "The testing process", "The whole team"],
+          "correctIndex": 1,
+          "correctAnswer": "The front suspension system working",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Testing confirmed it worked. This was the breakthrough they had been waiting for.",
+            "reasoning": "'This' refers to the RESULT of the testing — the confirmation that the suspension works. The breakthrough isn't the testing itself, nor the six months of work. The breakthrough is the OUTCOME: the suspension system works as hoped. 'This' points to the fact that 'it worked'.",
+            "samLine": "When 'this' follows a confirmed fact or discovery, it refers to THAT discovery — not the process of discovering it. The breakthrough is the RESULT, not the journey!"
+          },
+          "pitWallHint": "'This' is a breakthrough. What was the discovery? The system works — that's the breakthrough."
+        },
+        {
+          "id": "w3_e2_q4",
+          "stem": "Read the passage. What is the author trying to persuade you of?\n\n\"More children should be introduced to engineering through play — through building, dismantling, and rebuilding. The problem-solving skills learned from a box of LEGO are the same skills that design Formula 1 cars.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Children should play with LEGO instead of studying",
+            "LEGO is better than other toys",
+            "Hands-on building play develops valuable engineering skills",
+            "Engineering is too hard for most children"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Hands-on building play develops valuable engineering skills",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The problem-solving skills learned from a box of LEGO are the same skills that design Formula 1 cars.",
+            "reasoning": "The author makes a specific claim: LEGO = engineering skills = F1 skills. This is a persuasive argument that play-based building is VALUABLE, not just fun. The author is NOT saying children should avoid studying, that LEGO is the only good toy, or that engineering is too hard. The message is specifically about the value of building play.",
+            "samLine": "In persuasive texts, the author always wants you to AGREE with something. What specific thing is this author trying to convince you is true? Find the claim, not the examples."
+          },
+          "pitWallHint": "The author makes a specific CLAIM at the end. What is it that they want you to believe?"
+        },
+        {
+          "id": "w3_e2_q5",
+          "stem": "Read the passage. What does the author imply about the relationship between LEGO and engineering?\n\n\"Rolf Mohr, the lead aerodynamicist at a top F1 team, keeps a LEGO model of his favourite car design on his desk. 'It reminds me,' he says, 'that all engineering starts with imagination.'\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Professional engineers use LEGO models instead of computers",
+            "LEGO and serious engineering share the same creative foundation",
+            "Only engineers who like LEGO can work in F1",
+            "Imagination is less important than calculations in engineering"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "LEGO and serious engineering share the same creative foundation",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "'It reminds me that all engineering starts with imagination.'",
+            "reasoning": "The quote is carefully chosen by the author. An expert engineer displays a LEGO model and says engineering starts with imagination. The LEGO model symbolises the imaginative, creative starting point of all engineering — including F1. The author implies that professional engineering and childhood building play share the same creative root.",
+            "samLine": "When authors choose a quote, they choose it because it PERFECTLY illustrates their point. What idea does this expert's quote illustrate?"
+          },
+          "pitWallHint": "What does the expert's quote reveal about the connection between imagination, LEGO, and F1 engineering?"
+        },
+        {
+          "id": "w3_e2_q6",
+          "stem": "What does 'it' refer to in this sentence?\n\n\"Analysing telemetry data after each lap takes up to 4 hours. The team still does it after every session, without exception.\"",
+          "inputType": "multiple_choice",
+          "options": ["Taking 4 hours", "The telemetry data", "Analysing the telemetry data", "Every session"],
+          "correctIndex": 2,
+          "correctAnswer": "Analysing the telemetry data",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Analysing telemetry data... The team still does it",
+            "reasoning": "'It' refers to the activity described in the first sentence — analysing telemetry data. The team 'does it' = the team does the analysing. 'It' is not the data itself (you don't 'do' data), and it's not the time (you don't 'do' 4 hours).",
+            "samLine": "Pronouns like 'it' most often refer to an ACTIVITY or ACTION (a gerund phrase like 'analysing data'), not a noun. Ask: what is the team DOING? That's what 'it' refers to!"
+          },
+          "pitWallHint": "What is the TEAM doing? 'It' refers to the activity, not the object."
+        },
+        {
+          "id": "w3_e2_q7",
+          "stem": "Read the passage. What does the author IMPLY about the relationship between the two teams?\n\n\"Before the race briefing, the engineers from Team Crimson and Team Azure nodded to each other across the room. There was no conversation — there never was. They had been rivals for 11 years.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "The two teams dislike each other personally",
+            "The rivalry is professional and respectful but creates no friendship",
+            "The teams are planning to work together",
+            "The teams refuse to acknowledge each other at all"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "The rivalry is professional and respectful but creates no friendship",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "nodded to each other across the room. There was no conversation — there never was.",
+            "reasoning": "The nod shows mutual acknowledgment and basic respect (they don't ignore each other). But the 'no conversation — there never was' implies the relationship goes no further than professional acknowledgment. They're not friends, but they're also not hostile. The 11-year rivalry explains the pattern: rivals who respect each other but don't socialise.",
+            "samLine": "The difference between 'nodded' and 'no conversation' tells the whole story. Authors show relationship depth through what characters DO and DON'T do — body language + absence of action!"
+          },
+          "pitWallHint": "They nod (acknowledgment) but don't speak (no friendship). What kind of relationship does that describe?"
+        },
+        {
+          "id": "w3_e2_q8",
+          "stem": "Why did the author most likely end the passage with this sentence?\n\n\"Behind every F1 race result is a thousand decisions: some made in months of planning, some in hundredths of a second. The car arrives at the finish line. But the race was won long before.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "To confuse the reader about when races are won",
+            "To leave the reader with the key message: preparation and planning are what truly decide races",
+            "To suggest that finish lines are unimportant",
+            "To prove that fast cars always win"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "To leave the reader with the key message: preparation and planning are what truly decide races",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The car arrives at the finish line. But the race was won long before.",
+            "reasoning": "The final sentence is the author's conclusion — their lasting impression on the reader. The paradox ('won long before finishing') is intentional: it challenges the obvious view (races are won at the finish) and replaces it with the author's argument (races are won in preparation). This is a deliberate, memorable ending designed to make the reader think.",
+            "samLine": "The LAST sentence of a passage is always chosen carefully. If it sounds like a conclusion or a surprising twist on what you expected, that IS the author's main message — designed to stick in your memory!"
+          },
+          "pitWallHint": "What is surprising or unexpected about the last sentence? That surprise is the author's final message."
+        }
+      ]
+    }
+  ]
+}

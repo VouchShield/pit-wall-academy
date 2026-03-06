@@ -1,0 +1,655 @@
+{
+  "week": 6,
+  "grandPrix": "Singapore Grand Prix",
+  "circuit": "Marina Bay Street Circuit",
+  "sessions": [
+    {
+      "sessionId": "maths_1",
+      "subject": "maths",
+      "title": "Night Shift: Mixed Operations",
+      "briefing": "The Singapore GP is a night race — and the strategy team works hardest when the lights go on. Multi-step problems need cool heads. Think it through one step at a time!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Full Build! (almost...)",
+      "questions": [
+        {
+          "id": "w6_m1_q1",
+          "stem": "A mechanic earns $12 per hour.\nShe works 8 hours on Saturday and 6 hours on Sunday.\nHow much does she earn in total?",
+          "inputType": "number_input",
+          "correctAnswer": "168",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Total hours worked: 8 + 6 = 14 hours.",
+              "Earnings = hours × rate = 14 × 12.",
+              "14 × 12 = 14 × 10 + 14 × 2 = 140 + 28 = 168.",
+              "She earns $168 in total! ✓"
+            ]
+          },
+          "pitWallHint": "Step 1: find the total hours. Step 2: multiply by $12."
+        },
+        {
+          "id": "w6_m1_q2",
+          "stem": "The team ordered 5 boxes of parts.\nEach box contained 24 bolts.\nThe team used 67 bolts during the race weekend.\nHow many bolts are left?",
+          "inputType": "multiple_choice",
+          "options": ["53", "47", "63", "57"],
+          "correctIndex": 0,
+          "correctAnswer": "53",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Total bolts: 5 × 24 = 120.",
+              "Bolts used: 67.",
+              "Bolts left: 120 - 67 = 53.",
+              "53 bolts remain! ✓"
+            ]
+          },
+          "pitWallHint": "Step 1: multiply to find total bolts. Step 2: subtract the ones used."
+        },
+        {
+          "id": "w6_m1_q3",
+          "stem": "A driver completes 3 laps in 4 minutes and 51 seconds.\nWhat is the average time per lap in seconds?",
+          "inputType": "multiple_choice",
+          "options": ["97 seconds", "91 seconds", "87 seconds", "103 seconds"],
+          "correctIndex": 0,
+          "correctAnswer": "97 seconds",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Convert total time to seconds: 4 minutes = 240 seconds. 240 + 51 = 291 seconds.",
+              "Divide by 3 laps: 291 ÷ 3 = 97.",
+              "Check: 97 × 3 = 291. ✓",
+              "The average lap time is 97 seconds! ✓"
+            ]
+          },
+          "pitWallHint": "Convert minutes to seconds first. Then divide by the number of laps."
+        },
+        {
+          "id": "w6_m1_q4",
+          "stem": "The pit crew has 240 seconds of race data to review.\nThey spend half the time on tyre data and a quarter of the time on fuel data.\nHow many seconds are left for engine data?",
+          "inputType": "number_input",
+          "correctAnswer": "60",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Half of 240 = 120 seconds (tyres).",
+              "Quarter of 240 = 60 seconds (fuel).",
+              "Time used so far: 120 + 60 = 180 seconds.",
+              "Time left: 240 - 180 = 60 seconds for engine data! ✓"
+            ]
+          },
+          "pitWallHint": "Find half, then find a quarter. Add them, then subtract from 240."
+        },
+        {
+          "id": "w6_m1_q5",
+          "stem": "A team scores points in 4 races:\n25, 18, 25, 12\nAnother team scores: 15, 22, 15, 18\n\nHow many more points did the first team score in total?",
+          "inputType": "number_input",
+          "correctAnswer": "10",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Team 1 total: 25+18+25+12 = 80.",
+              "Team 2 total: 15+22+15+18 = 70.",
+              "Difference: 80 - 70 = 10.",
+              "Team 1 scored 10 more points! ✓"
+            ]
+          },
+          "pitWallHint": "Add each team's total, then find the difference."
+        },
+        {
+          "id": "w6_m1_q6",
+          "stem": "Drag the correct answer:\nA car travels 45 km in 30 minutes.\nAt the same speed, how far does it travel in 1 hour?",
+          "inputType": "drag_and_drop",
+          "dragItems": ["90 km", "45 km", "60 km", "75 km"],
+          "dropZoneLabel": "Distance in 1 hour",
+          "correctAnswer": "90 km",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "30 minutes = half an hour.",
+              "In half an hour, the car travels 45 km.",
+              "In a full hour, it travels double: 45 × 2 = 90 km.",
+              "The car travels 90 km in one hour! ✓"
+            ]
+          },
+          "pitWallHint": "If 30 minutes = half an hour, what does a full hour equal?"
+        },
+        {
+          "id": "w6_m1_q7",
+          "stem": "A team has a budget of $1000 for parts.\nThey buy 3 identical sensors at $85 each and 2 brake pads at $120 each.\nHow much budget remains?",
+          "inputType": "number_input",
+          "correctAnswer": "505",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Cost of sensors: 3 × 85 = 255.",
+              "Cost of brake pads: 2 × 120 = 240.",
+              "Total spent: 255 + 240 = 495.",
+              "Budget remaining: 1000 - 495 = 505. ✓"
+            ]
+          },
+          "pitWallHint": "Calculate each cost separately, add them, then subtract from $1000."
+        },
+        {
+          "id": "w6_m1_q8",
+          "stem": "A driver completes 57 laps in a race.\nFor the first 20 laps, they average 88 seconds per lap.\nFor the remaining laps, they average 92 seconds per lap.\nWhat is the total race time in seconds?",
+          "inputType": "number_input",
+          "correctAnswer": "5164",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "First 20 laps: 20 × 88 = 1760 seconds.",
+              "Remaining laps: 57 - 20 = 37 laps.",
+              "Last 37 laps: 37 × 92 = 3404 seconds.",
+              "Total: 1760 + 3404 = 5164 seconds. ✓"
+            ]
+          },
+          "pitWallHint": "Calculate each section separately, then add the totals."
+        }
+      ]
+    },
+    {
+      "sessionId": "maths_2",
+      "subject": "maths",
+      "title": "Strategy Combinations",
+      "briefing": "Singapore nights demand full focus — no shortcuts! These mixed problems combine everything you've learned. Read carefully and pick the right operations.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Full Build! (finishing lap)",
+      "questions": [
+        {
+          "id": "w6_m2_q1",
+          "stem": "A tyre lasts 18 laps. The race is 61 laps long.\nThe team plans to use exactly 3 tyre sets.\nIs 3 sets enough to finish the race?",
+          "inputType": "multiple_choice",
+          "options": ["Yes — 3 sets cover 54 laps which is less than 61... wait, NO — 3 sets is not enough", "Yes — 3 × 18 = 54, which is enough", "No — 3 × 18 = 54, which is less than 61", "Yes — because the last set can go more than 18 laps"],
+          "correctIndex": 2,
+          "correctAnswer": "No — 3 × 18 = 54, which is less than 61",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Each tyre set lasts 18 laps.",
+              "3 sets × 18 laps = 54 laps total coverage.",
+              "The race is 61 laps — 54 < 61.",
+              "3 sets is NOT enough! The team needs at least 4 sets. ✓"
+            ]
+          },
+          "pitWallHint": "Multiply 3 × 18 first. Is that number bigger or smaller than 61?"
+        },
+        {
+          "id": "w6_m2_q2",
+          "stem": "A session runs for 1 hour and 30 minutes.\nThe team gets a 15-minute break halfway through.\nHow many minutes of actual session time is there (not including the break)?",
+          "inputType": "number_input",
+          "correctAnswer": "75",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Total time: 1 hour 30 minutes = 90 minutes.",
+              "Subtract the break: 90 - 15 = 75 minutes.",
+              "There are 75 minutes of actual session time.",
+              "75 minutes of session time! ✓"
+            ]
+          },
+          "pitWallHint": "Convert 1 hour 30 minutes to minutes, then subtract 15."
+        },
+        {
+          "id": "w6_m2_q3",
+          "stem": "The team has 4 drivers. Each driver needs 3 sets of tyres for the weekend.\nEach tyre set costs $800.\nWhat is the total tyre cost for all drivers?",
+          "inputType": "multiple_choice",
+          "options": ["$9600", "$4800", "$3200", "$12000"],
+          "correctIndex": 0,
+          "correctAnswer": "$9600",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Total tyre sets: 4 drivers × 3 sets = 12 sets.",
+              "Cost per set: $800.",
+              "Total cost: 12 × 800 = $9600.",
+              "The total tyre cost is $9600! ✓"
+            ]
+          },
+          "pitWallHint": "Multiply drivers × sets first, then multiply by the cost."
+        },
+        {
+          "id": "w6_m2_q4",
+          "stem": "In a qualifying session, a driver sets 4 timed laps:\n1 min 23 sec, 1 min 21 sec, 1 min 22 sec, 1 min 24 sec.\n\nWhat is the driver's BEST lap time (the fastest)?",
+          "inputType": "multiple_choice",
+          "options": ["1 min 21 sec", "1 min 22 sec", "1 min 23 sec", "1 min 24 sec"],
+          "correctIndex": 0,
+          "correctAnswer": "1 min 21 sec",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Convert to seconds: 83, 81, 82, 84.",
+              "The smallest number of seconds = the fastest time.",
+              "81 seconds is the smallest (= 1 min 21 sec).",
+              "The best lap time is 1 min 21 sec! ✓"
+            ]
+          },
+          "pitWallHint": "Faster means LESS time. Which lap time has the fewest seconds?"
+        },
+        {
+          "id": "w6_m2_q5",
+          "stem": "A car uses 2.4 litres of fuel per lap.\nThe fuel tank holds 110 litres.\nThe race is 42 laps long.\nHow much fuel is left at the end of the race?",
+          "inputType": "number_input",
+          "correctAnswer": "9.2",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Fuel used: 42 × 2.4 = 100.8 litres.",
+              "Fuel remaining: 110 - 100.8 = 9.2 litres.",
+              "Check: 42 × 2 = 84, 42 × 0.4 = 16.8, total = 100.8. ✓",
+              "9.2 litres of fuel remain! ✓"
+            ]
+          },
+          "pitWallHint": "Step 1: multiply laps × fuel per lap. Step 2: subtract from 110."
+        },
+        {
+          "id": "w6_m2_q6",
+          "stem": "Drag the correct missing number to complete this problem:\n___ × 7 = 84\n\nA team orders 7 identical parts. The total cost is $84.\nEach part costs $___",
+          "inputType": "drag_and_drop",
+          "dragItems": ["12", "14", "11", "7"],
+          "dropZoneLabel": "Each part costs $___",
+          "correctAnswer": "12",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "We need: ___ × 7 = 84.",
+              "Use the inverse operation: 84 ÷ 7 = 12.",
+              "Check: 12 × 7 = 84. ✓",
+              "Each part costs $12! ✓"
+            ]
+          },
+          "pitWallHint": "Use the inverse operation: if ___ × 7 = 84, then 84 ÷ 7 = ___"
+        },
+        {
+          "id": "w6_m2_q7",
+          "stem": "A team earns championship points based on position:\n1st = 25 pts, 2nd = 18 pts, 3rd = 15 pts, 4th = 12 pts, 5th = 10 pts\n\nDriver A finishes: 2nd, 1st, 3rd across 3 races.\nDriver B finishes: 1st, 4th, 2nd across 3 races.\n\nHow many more points does the leader have?",
+          "inputType": "number_input",
+          "correctAnswer": "3",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Driver A: 18 + 25 + 15 = 58 points.",
+              "Driver B: 25 + 12 + 18 = 55 points.",
+              "Difference: 58 - 55 = 3.",
+              "Driver A leads by 3 points! ✓"
+            ]
+          },
+          "pitWallHint": "Use the points table to calculate each driver's total, then subtract."
+        },
+        {
+          "id": "w6_m2_q8",
+          "stem": "A garage has 4 mechanics. Each can service 3 cars per day.\nThe team has 9 cars to service.\nIf they start on Monday, on which day will all cars be finished?\n(They work Monday to Friday only.)",
+          "inputType": "multiple_choice",
+          "options": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+          "correctIndex": 0,
+          "correctAnswer": "Monday",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Total capacity per day: 4 mechanics × 3 cars = 12 cars.",
+              "Cars to service: 9.",
+              "9 ≤ 12 — they can finish all 9 cars in one day!",
+              "All cars will be finished on Monday! ✓"
+            ]
+          },
+          "pitWallHint": "How many cars can ALL mechanics service in one day? Compare that to 9."
+        }
+      ]
+    },
+    {
+      "sessionId": "english_1",
+      "subject": "english",
+      "title": "Reading the Room: Argument Summary",
+      "briefing": "Every team has a strategy argument at some point. Your job: cut through the noise and identify the MAIN argument in each passage. What is the author really trying to say?",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Full Build! (almost there)",
+      "questions": [
+        {
+          "id": "w6_e1_q1",
+          "stem": "Read this passage:\n\"Formula 1 teams should be allowed to use more testing days. More testing means more data, better safety, and faster development. Teams that can't test enough fall behind, and the competition suffers.\"\n\nWhat is the MAIN argument the author is making?",
+          "inputType": "multiple_choice",
+          "options": ["F1 teams need more testing days to improve safety and competition", "F1 teams are not testing enough at the moment", "Safety is the most important thing in F1", "Competition suffers when teams fall behind"],
+          "correctIndex": 0,
+          "correctAnswer": "F1 teams need more testing days to improve safety and competition",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Formula 1 teams should be allowed to use more testing days.",
+            "reasoning": "The first sentence is the main argument — it states what 'should' happen. Everything that follows (data, safety, competition) is supporting evidence for that main point. The main argument = 'allow more testing days'.",
+            "samLine": "The main argument is usually stated first — often as what someone 'should' do!"
+          },
+          "pitWallHint": "Find the sentence that says what SHOULD happen. That's the main argument."
+        },
+        {
+          "id": "w6_e1_q2",
+          "stem": "Read this passage:\n\"Budget caps in Formula 1 are good for the sport. Without them, wealthy teams would dominate indefinitely. The cap levels the playing field and gives smaller teams a genuine chance to compete.\"\n\nWhich sentence BEST summarises the author's argument?",
+          "inputType": "multiple_choice",
+          "options": ["Budget caps make F1 fairer for smaller teams", "Wealthy teams have always dominated F1", "The playing field in F1 has never been level", "Budget caps should be removed from F1"],
+          "correctIndex": 0,
+          "correctAnswer": "Budget caps make F1 fairer for smaller teams",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Budget caps in Formula 1 are good for the sport.",
+            "reasoning": "The author's position is clear from the first sentence: budget caps are 'good for the sport'. The rest explains why — they level the playing field. The summary should capture both the stance (caps are good) and the reason (fairer for smaller teams).",
+            "samLine": "A good summary captures the main stance AND the key reason — not just one of them!"
+          },
+          "pitWallHint": "What is the author's main opinion? Look at the first sentence."
+        },
+        {
+          "id": "w6_e1_q3",
+          "stem": "Read this passage:\n\"Young drivers should not be pushed into Formula 1 too early. The physical and mental demands of the top level can overwhelm teenagers who haven't developed the resilience needed. Patient development leads to longer, more successful careers.\"\n\nTap the sentence that BEST states the main argument.",
+          "inputType": "text_tap_select",
+          "passage": "Young drivers should not be pushed into Formula 1 too early. The physical and mental demands of the top level can overwhelm teenagers who haven't developed the resilience needed. Patient development leads to longer, more successful careers.",
+          "selectableSegments": ["Young drivers should not be pushed into Formula 1 too early.", "The physical and mental demands of the top level can overwhelm teenagers who haven't developed the resilience needed.", "Patient development leads to longer, more successful careers."],
+          "correctAnswer": "Young drivers should not be pushed into Formula 1 too early.",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Young drivers should not be pushed into Formula 1 too early.",
+            "reasoning": "This sentence contains the word 'should not' — a clear statement of what the author believes ought to happen. The other sentences are supporting reasons (demands, careers) but not the main argument.",
+            "samLine": "Look for 'should', 'must', 'ought to' — these signal the main argument!"
+          },
+          "pitWallHint": "Look for the sentence with 'should' — that's the main argument, not a supporting reason."
+        },
+        {
+          "id": "w6_e1_q4",
+          "stem": "Read this passage:\n\"The Friday practice sessions in F1 are too long. Fans who attend on Friday pay full price but see little meaningful action. Teams could achieve the same preparation in fewer hours, and fans would get better value.\"\n\nWhat is the author's main argument?",
+          "inputType": "multiple_choice",
+          "options": ["Friday practice sessions should be shorter to benefit both teams and fans", "Fans should not have to pay full price on Fridays", "Teams can prepare just as well in shorter sessions", "F1 practice sessions are not exciting enough for fans"],
+          "correctIndex": 0,
+          "correctAnswer": "Friday practice sessions should be shorter to benefit both teams and fans",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The Friday practice sessions in F1 are too long.",
+            "reasoning": "The author's main point is that sessions are 'too long'. The rest of the passage gives two reasons: fan value and team efficiency. A good summary includes the main claim + who benefits — both fans and teams.",
+            "samLine": "The best summary captures the main claim AND who is affected by it!"
+          },
+          "pitWallHint": "What is the main claim? And who does the author say would benefit from a change?"
+        },
+        {
+          "id": "w6_e1_q5",
+          "stem": "Read this passage:\n\"Some argue that sprint races cheapen the excitement of a Grand Prix weekend. However, the data shows that sprint races attract new viewers and fill more seats. The sport must evolve to survive, and sprint races are part of that evolution.\"\n\nWhat is the author's overall position?",
+          "inputType": "multiple_choice",
+          "options": ["Sprint races are good for F1 and help it grow", "Sprint races cheapen the Grand Prix experience", "The data on sprint races is not reliable", "The sport does not need to change to survive"],
+          "correctIndex": 0,
+          "correctAnswer": "Sprint races are good for F1 and help it grow",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The sport must evolve to survive, and sprint races are part of that evolution.",
+            "reasoning": "The author starts with the opposing view ('Some argue'), then argues against it using data. The final sentence states the author's own position: sprint races help the sport evolve. This is a classic argument structure — acknowledge the opposition, then counter it.",
+            "samLine": "When an author says 'however' or 'but', they are switching to THEIR OWN argument!"
+          },
+          "pitWallHint": "The word 'However' is a turning point. The author's view comes AFTER 'However'."
+        },
+        {
+          "id": "w6_e1_q6",
+          "stem": "Read this passage:\n\"All F1 drivers should be required to do at least one season in a lower formula before entering F1. This ensures they have the experience and maturity to handle the pressure. It also protects them from the dangers of being underprepared at 300 km/h.\"\n\nTap the sentence that gives the MOST IMPORTANT reason supporting the main argument.",
+          "inputType": "text_tap_select",
+          "passage": "All F1 drivers should be required to do at least one season in a lower formula before entering F1. This ensures they have the experience and maturity to handle the pressure. It also protects them from the dangers of being underprepared at 300 km/h.",
+          "selectableSegments": ["All F1 drivers should be required to do at least one season in a lower formula before entering F1.", "This ensures they have the experience and maturity to handle the pressure.", "It also protects them from the dangers of being underprepared at 300 km/h."],
+          "correctAnswer": "It also protects them from the dangers of being underprepared at 300 km/h.",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "It also protects them from the dangers of being underprepared at 300 km/h.",
+            "reasoning": "Both sentences are supporting reasons, but safety ('dangers at 300 km/h') is the strongest reason because it involves life and wellbeing. Experience and maturity are important but safety is the most critical argument.",
+            "samLine": "When choosing the strongest supporting reason, look for the one with the biggest real-world impact — often safety or fairness!"
+          },
+          "pitWallHint": "Which reason feels more serious or important — experience, or safety at 300 km/h?"
+        },
+        {
+          "id": "w6_e1_q7",
+          "stem": "Read this passage:\n\"Critics say that hybrid power units have made F1 too complicated and too quiet. But these critics miss the point. Hybrid technology developed in F1 has directly influenced the engines in the cars we all drive today. The sport's relevance depends on it being at the cutting edge.\"\n\nWhat is the BEST one-sentence summary of the author's argument?",
+          "inputType": "multiple_choice",
+          "options": ["F1's hybrid technology benefits road cars, making it relevant and important", "Critics are wrong to think F1 has become too complicated", "F1 cars should be louder to please fans", "Hybrid technology is the future of all motorsport"],
+          "correctIndex": 0,
+          "correctAnswer": "F1's hybrid technology benefits road cars, making it relevant and important",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Hybrid technology developed in F1 has directly influenced the engines in the cars we all drive today.",
+            "reasoning": "The author's main argument is that hybrids make F1 relevant because the technology trickles down to road cars. This is both the strongest evidence and the conclusion. A good summary captures the main claim AND the key evidence.",
+            "samLine": "The best summary includes the main claim AND the strongest reason — not just one of them!"
+          },
+          "pitWallHint": "What is the most important thing the author says F1's hybrid tech does?"
+        },
+        {
+          "id": "w6_e1_q8",
+          "stem": "Read this passage:\n\"Some people believe that racing circuits should be permanent, purpose-built venues. Others prefer street circuits. Street circuits bring racing to the city, attract a different audience, and create images that travel the world. The Singapore GP proves that street racing is F1 at its most spectacular.\"\n\nWhich statement BEST captures the author's argument?",
+          "inputType": "multiple_choice",
+          "options": ["Street circuits are better for F1 than purpose-built tracks because they reach more people", "Purpose-built circuits are safer than street circuits", "Both types of circuit have equal value in F1", "The Singapore GP is the best race on the calendar"],
+          "correctIndex": 0,
+          "correctAnswer": "Street circuits are better for F1 than purpose-built tracks because they reach more people",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Street circuits bring racing to the city, attract a different audience, and create images that travel the world.",
+            "reasoning": "The author mentions two views at the start but clearly favours street circuits. The evidence given (audience, global images, Singapore example) all supports street circuits. The conclusion — 'most spectacular' — confirms the author's preference.",
+            "samLine": "When an author presents two views but only gives evidence for one, THAT is the view they're arguing for!"
+          },
+          "pitWallHint": "The author mentions two views. Which one gets all the evidence and support?"
+        }
+      ]
+    },
+    {
+      "sessionId": "english_2",
+      "subject": "english",
+      "title": "Pit Wall Debate",
+      "briefing": "The Singapore night has one more debate to settle. Identify the main argument, the strongest supporting reason, and the conclusion. Read like a strategist!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Full Build! (championship lap)",
+      "questions": [
+        {
+          "id": "w6_e2_q1",
+          "stem": "Read this passage:\n\"Female drivers should have the same opportunities as male drivers in Formula 1. Talent has no gender. The current system, which rarely gives women the same budget or support, must change.\"\n\nWhat is the main argument?",
+          "inputType": "multiple_choice",
+          "options": ["Female drivers deserve equal opportunities in F1", "Talent is more important than gender in racing", "The current F1 system is unfair to everyone", "Female drivers should get more funding than male drivers"],
+          "correctIndex": 0,
+          "correctAnswer": "Female drivers deserve equal opportunities in F1",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Female drivers should have the same opportunities as male drivers in Formula 1.",
+            "reasoning": "The first sentence contains 'should' — a clear signal of the main argument. The rest explains why (talent has no gender) and what should change (the system). The summary must capture: equal opportunity is the goal.",
+            "samLine": "The sentence with 'should' is almost always the main argument!"
+          },
+          "pitWallHint": "Which sentence says what SHOULD happen? That's the main argument."
+        },
+        {
+          "id": "w6_e2_q2",
+          "stem": "Read this passage:\n\"The Monaco Grand Prix should remain on the Formula 1 calendar forever. It is the crown jewel of motor racing — a race unlike any other. Every great champion must conquer Monaco to be considered truly great.\"\n\nWhich sentence BEST summarises this argument?",
+          "inputType": "multiple_choice",
+          "options": ["Monaco is an essential and irreplaceable part of F1", "Monaco is harder than other F1 circuits", "Only great champions can win at Monaco", "The Monaco GP has been on the calendar for a long time"],
+          "correctIndex": 0,
+          "correctAnswer": "Monaco is an essential and irreplaceable part of F1",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The Monaco Grand Prix should remain on the Formula 1 calendar forever.",
+            "reasoning": "The author's position is that Monaco must stay ('forever'). The supporting points — crown jewel, test of greatness — are reasons, not the main argument. The summary must capture the key claim: Monaco is essential to F1.",
+            "samLine": "Don't summarise the reasons — summarise the MAIN CLAIM those reasons are supporting!"
+          },
+          "pitWallHint": "The main argument is what the author wants to happen — look at the first sentence."
+        },
+        {
+          "id": "w6_e2_q3",
+          "stem": "Read this passage:\n\"The noise of a naturally aspirated V10 engine was what made F1 special. The sound was unforgettable — fans travelled from around the world just to hear it. The switch to hybrid V6 engines has, undeniably, cost the sport some of its emotional impact.\"\n\nTap the sentence that most directly states the author's main argument.",
+          "inputType": "text_tap_select",
+          "passage": "The noise of a naturally aspirated V10 engine was what made F1 special. The sound was unforgettable — fans travelled from around the world just to hear it. The switch to hybrid V6 engines has, undeniably, cost the sport some of its emotional impact.",
+          "selectableSegments": ["The noise of a naturally aspirated V10 engine was what made F1 special.", "The sound was unforgettable — fans travelled from around the world just to hear it.", "The switch to hybrid V6 engines has, undeniably, cost the sport some of its emotional impact."],
+          "correctAnswer": "The switch to hybrid V6 engines has, undeniably, cost the sport some of its emotional impact.",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The switch to hybrid V6 engines has, undeniably, cost the sport some of its emotional impact.",
+            "reasoning": "The word 'undeniably' signals the author's strongest claim. While the first sentence sets up the topic and the second provides evidence, the final sentence is the conclusion — the author's main argument about what the change has COST the sport.",
+            "samLine": "The conclusion of a passage is often where the author's main argument lives!"
+          },
+          "pitWallHint": "The main argument is often the conclusion at the END — what does the author conclude?"
+        },
+        {
+          "id": "w6_e2_q4",
+          "stem": "Read this passage:\n\"Tyre management is the hidden skill that separates the good drivers from the great ones. Anyone can drive fast on fresh tyres. But the ability to nurse a set of compounds for 30 laps while staying within a second of the leader? That requires a rare kind of intelligence.\"\n\nWhat is the author arguing?",
+          "inputType": "multiple_choice",
+          "options": ["Tyre management is a key skill that distinguishes the best F1 drivers", "Fresh tyres are always faster than old tyres", "Driving fast is easier than managing tyres", "Intelligence is more important than speed in F1"],
+          "correctIndex": 0,
+          "correctAnswer": "Tyre management is a key skill that distinguishes the best F1 drivers",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Tyre management is the hidden skill that separates the good drivers from the great ones.",
+            "reasoning": "The first sentence states the argument directly: tyre management separates good from great. The rest of the passage gives evidence for this claim. A good summary focuses on this main claim and the distinction it makes (good vs great drivers).",
+            "samLine": "The first sentence of an argument passage often contains the complete main argument — read it carefully!"
+          },
+          "pitWallHint": "The first sentence of this passage states the complete argument. What does it say?"
+        },
+        {
+          "id": "w6_e2_q5",
+          "stem": "Read this passage:\n\"Many believe the stewards' decisions in F1 are inconsistent. One driver gets a penalty; another does something similar and receives nothing. This unpredictability damages the sport's credibility. The FIA must publish clearer guidelines so that fans and drivers understand what is and isn't acceptable.\"\n\nWhat solution does the author argue for?",
+          "inputType": "multiple_choice",
+          "options": ["The FIA should publish clearer rules to make stewarding more consistent", "Stewards should give more penalties to make racing fairer", "Drivers should be given more freedom to make risky moves", "F1 credibility has never been higher than it is today"],
+          "correctIndex": 0,
+          "correctAnswer": "The FIA should publish clearer rules to make stewarding more consistent",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The FIA must publish clearer guidelines so that fans and drivers understand what is and isn't acceptable.",
+            "reasoning": "The argument structure is: problem (inconsistency) + effect (damages credibility) + solution (clearer guidelines). The final sentence proposes the solution — this is what the author is arguing FOR.",
+            "samLine": "In argument passages, look for the SOLUTION being proposed — that's what the author really wants to happen!"
+          },
+          "pitWallHint": "The last sentence tells you what the author wants to happen — that's the solution being argued for."
+        },
+        {
+          "id": "w6_e2_q6",
+          "stem": "Read this passage:\n\"Not all F1 records are worth chasing. Some argue that Michael Schumacher's seven championships is the ultimate target. But records don't define a driver's legacy — the way they raced does. No one remembers only the trophies.\"\n\nTap the sentence that BEST captures the author's main argument.",
+          "inputType": "text_tap_select",
+          "passage": "Not all F1 records are worth chasing. Some argue that Michael Schumacher's seven championships is the ultimate target. But records don't define a driver's legacy — the way they raced does. No one remembers only the trophies.",
+          "selectableSegments": ["Not all F1 records are worth chasing.", "But records don't define a driver's legacy — the way they raced does.", "No one remembers only the trophies."],
+          "correctAnswer": "But records don't define a driver's legacy — the way they raced does.",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "But records don't define a driver's legacy — the way they raced does.",
+            "reasoning": "This sentence, starting with 'But', is the pivot — the author's actual argument. It makes a direct claim (legacy ≠ records; legacy = how you raced). The first sentence is introductory; the last is a memorable summary but less specific.",
+            "samLine": "The sentence after 'But' or 'However' is where the author reveals their true argument!"
+          },
+          "pitWallHint": "The word 'But' signals the author's real argument — it comes right after 'But'."
+        },
+        {
+          "id": "w6_e2_q7",
+          "stem": "Read this passage:\n\"Artificial intelligence could soon replace human race strategists. AI can process thousands of data points per second — far beyond any human capacity. But strategy is not just calculation; it is reading the driver's mood, the team's morale, and making brave calls under pressure. No algorithm can do that — yet.\"\n\nWhat is the author's overall argument?",
+          "inputType": "multiple_choice",
+          "options": ["AI is impressive but cannot yet replace the human element in race strategy", "AI will definitely replace human strategists in the near future", "Human strategists are better than AI in every way", "Race strategy is entirely based on data and calculation"],
+          "correctIndex": 0,
+          "correctAnswer": "AI is impressive but cannot yet replace the human element in race strategy",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "No algorithm can do that — yet.",
+            "reasoning": "The author acknowledges AI's power ('far beyond any human capacity') but argues it cannot replace human judgement ('reading the driver's mood', 'brave calls'). The word 'yet' is crucial — the author is not dismissing AI, just saying it can't do everything now.",
+            "samLine": "The word 'yet' shows the author has a nuanced view — AI is impressive but not complete. Don't miss small words that change meaning!"
+          },
+          "pitWallHint": "Notice the word 'yet' at the end. What does this tell us about the author's view of AI?"
+        },
+        {
+          "id": "w6_e2_q8",
+          "stem": "Read this passage:\n\"The best pit stop in history means nothing if the driver spins on the out-lap. The best engine in the paddock is worthless if the driver panics under pressure. Formula 1 is ultimately a test of the human being behind the wheel — not the machine beneath them.\"\n\nWhat is the BEST summary of this argument?",
+          "inputType": "multiple_choice",
+          "options": ["The driver's ability is more important than the car's technology in determining success", "Pit stops and engines are not important in F1", "Technology has made drivers less important over time", "F1 is primarily an engineering competition rather than a driving contest"],
+          "correctIndex": 0,
+          "correctAnswer": "The driver's ability is more important than the car's technology in determining success",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Formula 1 is ultimately a test of the human being behind the wheel — not the machine beneath them.",
+            "reasoning": "The final sentence is the conclusion and main argument: the HUMAN, not the machine, is what F1 really tests. The two examples at the start (pit stop, engine) are used to show that even the best technology fails without a great driver.",
+            "samLine": "The conclusion of an argument is often the most important sentence — it's where everything comes together!"
+          },
+          "pitWallHint": "What does the final sentence say F1 is 'ultimately' about? That's the main argument."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "week": 8,
+  "grandPrix": "Abu Dhabi Grand Prix",
+  "circuit": "Yas Marina Circuit",
+  "sessions": [
+    {
+      "sessionId": "maths_1",
+      "subject": "maths",
+      "title": "Championship Maths: Final Stint I",
+      "briefing": "Yas Marina. Season finale. Everything is on the line. This is the hardest maths of the season — multi-step problems, all skills combined. Champion your way through!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "World Champion Car",
+      "questions": [
+        {
+          "id": "w8_m1_q1",
+          "stem": "A race team needs to complete 3 pitstops.\nPitstop 1 is on lap 18. Pitstop 2 is 22 laps later. Pitstop 3 is 19 laps after that.\nThe race ends 12 laps after the final pitstop.\nHow many laps is the race in total?",
+          "inputType": "number_input",
+          "correctAnswer": "71",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Pitstop 1: lap 18. Pitstop 2: 18 + 22 = lap 40. Pitstop 3: 40 + 19 = lap 59.",
+              "Race ends 12 laps after lap 59: 59 + 12 = 71.",
+              "Total race laps = 71.",
+              "The race is 71 laps long! ✓"
+            ]
+          },
+          "pitWallHint": "Work through each pitstop lap number one at a time, then add the final 12 laps."
+        },
+        {
+          "id": "w8_m1_q2",
+          "stem": "A team's championship points total so far:\nRounds 1–4: 88 points\nRounds 5–7: 61 points\n\nTo win the championship they need 175 points.\nHow many more points do they need?",
+          "inputType": "number_input",
+          "correctAnswer": "26",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Total so far: 88 + 61 = 149 points.",
+              "Points needed to win: 175.",
+              "More points needed: 175 - 149 = 26.",
+              "They need 26 more points! ✓"
+            ]
+          },
+          "pitWallHint": "Add the existing points first, then subtract from 175."
+        },
+        {
+          "id": "w8_m1_q3",
+          "stem": "A car's fuel efficiency is 2.1 litres per lap.\nThe race is 55 laps long.\nThe fuel tank holds 120 litres.\n\nApproximately how many litres of fuel are left at the end?",
+          "inputType": "multiple_choice",
+          "options": ["4.5 litres", "10.5 litres", "15 litres", "0 litres"],
+          "correctIndex": 0,
+          "correctAnswer": "4.5 litres",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Fuel used: 55 × 2.1 = 115.5 litres.",
+              "Fuel remaining: 120 - 115.5 = 4.5 litres.",
+              "Check: 55 × 2 = 110, 55 × 0.1 = 5.5, total = 115.5. ✓",
+              "4.5 litres remain at the finish! ✓"
+            ]
+          },
+          "pitWallHint": "Multiply laps × fuel rate, then subtract from 120."
+        },
+        {
+          "id": "w8_m1_q4",
+          "stem": "A sequence follows two alternating rules:\nOdd terms: +10\nEven terms: −3\n\nThe first term is 5.\n5, 15, 12, 22, ___, ___\n\nWhat are the next two terms?",
+          "inputType": "multiple_choice",
+          "options": ["19 and 29", "22 and 32", "19 and 27", "25 and 22"],
+          "correctIndex": 0,
+          "correctAnswer": "19 and 29",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Sequence: 5, 15, 12, 22, ___, ___",
+              "Pattern: +10, -3, +10, -3, ...",
+              "Term 5 (odd): 22 - 3 = 19.",
+              "Term 6 (even): 19 + 10 = 29. ✓"
+            ]
+          },
+          "pitWallHint": "The rule alternates: add 10 on odd terms, subtract 3 on even terms. Which rule applies next?"
+        },
+        {
+          "id": "w8_m1_q5",
+          "stem": "The garage has a floor area of 240 m².\nOne third of the area is for car storage.\nOne quarter of the area is for the parts room.\nThe rest is the mechanics' work area.\n\nHow many square metres is the work area?",
+          "inputType": "number_input",
+          "correctAnswer": "100",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Car storage: 240 ÷ 3 = 80 m².",
+              "Parts room: 240 ÷ 4 = 60 m².",
+              "Used so far: 80 + 60 = 140 m².",
+              "Work area: 240 - 140 = 100 m². ✓"
+            ]
+          },
+          "pitWallHint": "Find 1/3 and 1/4 of 240 separately. Add them, then subtract from 240."
+        },
+        {
+          "id": "w8_m1_q6",
+          "stem": "Drag the correct answer:\nA driver scores points in a race as follows:\nFinishing position P gives 26 − P points (for P from 1 to 10).\n\nIf the driver finishes 4th, how many points do they score?",
+          "inputType": "drag_and_drop",
+          "dragItems": ["22", "18", "20", "24"],
+          "dropZoneLabel": "Points scored for 4th place",
+          "correctAnswer": "22",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Formula: points = 26 − P, where P = finishing position.",
+              "Driver finishes 4th: P = 4.",
+              "Points = 26 − 4 = 22.",
+              "The driver scores 22 points! ✓"
+            ]
+          },
+          "pitWallHint": "Substitute P = 4 into the formula: 26 − 4 = ?"
+        },
+        {
+          "id": "w8_m1_q7",
+          "stem": "Two drivers are equal on points before the final race.\nDriver A finishes 2nd (+18 pts). Driver B finishes 5th (+10 pts).\nBefore the race, both had 235 points.\n\nBy how many points does the champion win?",
+          "inputType": "number_input",
+          "correctAnswer": "8",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Driver A final total: 235 + 18 = 253 points.",
+              "Driver B final total: 235 + 10 = 245 points.",
+              "Difference: 253 - 245 = 8.",
+              "Driver A wins the championship by 8 points! ✓"
+            ]
+          },
+          "pitWallHint": "Calculate each driver's final total, then find the difference."
+        },
+        {
+          "id": "w8_m1_q8",
+          "stem": "A car's lap time improves by 0.3 seconds every 5 laps.\nAt lap 1, the time is 95.0 seconds.\nWhat is the lap time at lap 31?",
+          "inputType": "multiple_choice",
+          "options": ["93.2 seconds", "93.0 seconds", "92.5 seconds", "94.1 seconds"],
+          "correctIndex": 0,
+          "correctAnswer": "93.2 seconds",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "From lap 1 to lap 31 = 30 laps elapsed.",
+              "Improvement every 5 laps = 30 ÷ 5 = 6 improvements.",
+              "Total improvement: 6 × 0.3 = 1.8 seconds.",
+              "Lap time at lap 31: 95.0 - 1.8 = 93.2 seconds. ✓"
+            ]
+          },
+          "pitWallHint": "How many 5-lap groups are there in 30 laps? Multiply by 0.3 to find total improvement."
+        }
+      ]
+    },
+    {
+      "sessionId": "maths_2",
+      "subject": "maths",
+      "title": "Championship Maths: Final Stint II",
+      "briefing": "Last session. Last questions. The hardest of the championship. Every calculation must be precise — one mistake and the trophy goes to your rival!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "World Champion Car",
+      "questions": [
+        {
+          "id": "w8_m2_q1",
+          "stem": "A tyre compound has a working window.\nSoft tyres: last 15 laps.\nMedium tyres: last 25 laps.\nHard tyres: last 40 laps.\n\nFor a 58-lap race using exactly TWO tyre sets, which combination gives the team the most laps within their tyre windows combined?",
+          "inputType": "multiple_choice",
+          "options": ["Medium + Hard (25 + 40 = 65 laps covered)", "Soft + Hard (15 + 40 = 55 laps covered)", "Soft + Medium (15 + 25 = 40 laps covered)", "Hard + Hard (40 + 40 = 80 laps covered — not allowed, same compound twice)"],
+          "correctIndex": 0,
+          "correctAnswer": "Medium + Hard (25 + 40 = 65 laps covered)",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Calculate the combined laps for each option.",
+              "Medium + Hard: 25 + 40 = 65 laps — highest total.",
+              "Soft + Hard: 15 + 40 = 55. Soft + Medium: 15 + 25 = 40.",
+              "Medium + Hard covers the most laps! ✓"
+            ]
+          },
+          "pitWallHint": "Add each combination's laps together. Which gives the highest total?"
+        },
+        {
+          "id": "w8_m2_q2",
+          "stem": "The team's average pitstop time over 4 stops was 2.8 seconds.\nThree of the stops took: 2.6, 3.1, 2.7 seconds.\nHow long did the fourth stop take?",
+          "inputType": "number_input",
+          "correctAnswer": "2.8",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Total time = mean × number of stops = 2.8 × 4 = 11.2 seconds.",
+              "Sum of known stops: 2.6 + 3.1 + 2.7 = 8.4 seconds.",
+              "Fourth stop: 11.2 - 8.4 = 2.8 seconds.",
+              "The fourth stop took 2.8 seconds! ✓"
+            ]
+          },
+          "pitWallHint": "Total = mean × count. Then subtract the three known stops."
+        },
+        {
+          "id": "w8_m2_q3",
+          "stem": "A car completes a qualifying lap in 1 minute 23.7 seconds.\nA rival's lap is 1 minute 24.2 seconds.\n\nHow many HUNDREDTHS of a second faster is the first car?",
+          "inputType": "number_input",
+          "correctAnswer": "50",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Convert both to seconds: 83.7 seconds vs 84.2 seconds.",
+              "Difference: 84.2 - 83.7 = 0.5 seconds.",
+              "In hundredths: 0.5 seconds = 50 hundredths.",
+              "The first car is 50 hundredths faster! ✓"
+            ]
+          },
+          "pitWallHint": "Find the difference in seconds, then convert to hundredths (multiply by 100)."
+        },
+        {
+          "id": "w8_m2_q4",
+          "stem": "A race has 58 laps. A car uses exactly 2.0 L of fuel per lap for the first 30 laps, then reduces to 1.8 L per lap to save fuel.\nHow much fuel does the car use in total?",
+          "inputType": "number_input",
+          "correctAnswer": "110.4",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "First 30 laps: 30 × 2.0 = 60 L.",
+              "Remaining laps: 58 - 30 = 28 laps.",
+              "Last 28 laps: 28 × 1.8 = 50.4 L.",
+              "Total: 60 + 50.4 = 110.4 L. ✓"
+            ]
+          },
+          "pitWallHint": "Calculate each section's fuel use separately, then add."
+        },
+        {
+          "id": "w8_m2_q5",
+          "stem": "Points system: 1st=25, 2nd=18, 3rd=15, 4th=12, 5th=10, 6th=8, 7th=6, 8th=4, 9th=2, 10th=1.\n\nA driver needs exactly 21 points from two races to win the championship.\nWhich combination of finishing positions scores EXACTLY 21 points?",
+          "inputType": "multiple_choice",
+          "options": ["3rd and 7th (15 + 6 = 21)", "2nd and 9th (18 + 2 = 20)", "4th and 6th (12 + 8 = 20)", "1st and 10th (25 + 1 = 26)"],
+          "correctIndex": 0,
+          "correctAnswer": "3rd and 7th (15 + 6 = 21)",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "We need two race results that sum to exactly 21 points.",
+              "Try combinations: 3rd (15) + 7th (6) = 21. ✓",
+              "Check others: 2nd (18) + 9th (2) = 20, not 21.",
+              "3rd + 7th = 15 + 6 = 21. ✓"
+            ]
+          },
+          "pitWallHint": "Use the points table. Try combinations — what two positions add up to exactly 21?"
+        },
+        {
+          "id": "w8_m2_q6",
+          "stem": "Drag the correct total:\nA compound sequence: 1, 1, 2, 3, 5, 8...\n(Each term = sum of the two terms before it — this is the Fibonacci sequence!)\n\nWhat is the 8th term?",
+          "inputType": "drag_and_drop",
+          "dragItems": ["21", "13", "34", "18"],
+          "dropZoneLabel": "8th term of the Fibonacci sequence",
+          "correctAnswer": "21",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "List the terms: 1, 1, 2, 3, 5, 8, ...",
+              "Term 7: 5 + 8 = 13.",
+              "Term 8: 8 + 13 = 21.",
+              "The 8th term is 21! ✓"
+            ]
+          },
+          "pitWallHint": "Add the 6th and 7th terms together. What is 8 + 13?"
+        },
+        {
+          "id": "w8_m2_q7",
+          "stem": "A team spends their $2000 budget in this ratio:\nAerodynamics : Tyres : Engine = 5 : 3 : 2\n\nHow much is spent on aerodynamics?",
+          "inputType": "number_input",
+          "correctAnswer": "1000",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Total ratio parts: 5 + 3 + 2 = 10 parts.",
+              "Value of 1 part: 2000 ÷ 10 = 200.",
+              "Aerodynamics gets 5 parts: 5 × 200 = 1000.",
+              "$1000 is spent on aerodynamics! ✓"
+            ]
+          },
+          "pitWallHint": "Find the total ratio parts, divide the budget to find 1 part, then multiply by 5."
+        },
+        {
+          "id": "w8_m2_q8",
+          "stem": "The world champion scores the highest total in a season.\nDriver A's scores across 8 rounds: 25, 18, 25, 15, 18, 25, 12, 18\nDriver B's scores: 18, 25, 18, 25, 25, 15, 18, 18\n\nWho is the champion, and by how many points?",
+          "inputType": "number_input",
+          "correctAnswer": "6",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "Driver A total: 25+18+25+15+18+25+12+18 = 156.",
+              "Driver B total: 18+25+18+25+25+15+18+18 = 162.",
+              "Driver B wins: 162 - 156 = 6 points.",
+              "Driver B is champion by 6 points! ✓"
+            ]
+          },
+          "pitWallHint": "Add up each driver's total carefully. A calculator approach: group numbers in pairs."
+        }
+      ]
+    },
+    {
+      "sessionId": "english_1",
+      "subject": "english",
+      "title": "Championship English: Final Lap I",
+      "briefing": "This is the final English session of the championship. Every skill, every question type — the hardest passages of the year. Read with a champion's focus!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "World Champion Car",
+      "questions": [
+        {
+          "id": "w8_e1_q1",
+          "stem": "Read this passage:\n\"After the race, the champion sat in the car for a long moment. When she finally removed her helmet, her face was completely calm — as if a great weight had been lifted.\"\n\nHow does the champion most likely feel?",
+          "inputType": "multiple_choice",
+          "options": ["Peaceful and relieved after a long battle", "Angry that the race was so difficult", "Confused about the final result", "Bored with the victory celebrations"],
+          "correctIndex": 0,
+          "correctAnswer": "Peaceful and relieved after a long battle",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "EMOTIONAL INFERENCE",
+          "skillEmoji": "🎭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Her face was completely calm — as if a great weight had been lifted.",
+            "reasoning": "The simile 'as if a great weight had been lifted' suggests release and relief — the pressure has passed. Combined with sitting quietly in the car before removing the helmet, the author shows someone processing the end of a long emotional journey.",
+            "samLine": "Similes ('as if', 'like') are emotional clues — 'a great weight lifted' = relief after prolonged pressure!"
+          },
+          "pitWallHint": "What does 'as if a great weight had been lifted' suggest about how she felt before this moment?"
+        },
+        {
+          "id": "w8_e1_q2",
+          "stem": "Read this passage:\n\"The team had finished in 8th place. It wasn't the result they had hoped for, but as the team principal shook every mechanic's hand individually, not one person looked away.\"\n\nWhat can you infer about the team's relationship?",
+          "inputType": "multiple_choice",
+          "options": ["They respect each other deeply, even in defeat", "The team principal is disappointed in the mechanics", "The mechanics are embarrassed by the result", "The team has no confidence in their team principal"],
+          "correctIndex": 0,
+          "correctAnswer": "They respect each other deeply, even in defeat",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "As the team principal shook every mechanic's hand individually, not one person looked away.",
+            "reasoning": "Shaking hands individually (not just waving) shows deliberate personal acknowledgement. 'Not one person looked away' means everyone met his eye — showing mutual respect and dignity despite a disappointing result.",
+            "samLine": "Physical actions (handshakes, eye contact) imply the emotional bond between characters — look beyond the words!"
+          },
+          "pitWallHint": "What do the handshakes and eye contact imply about how they feel about each other?"
+        },
+        {
+          "id": "w8_e1_q3",
+          "stem": "Read this passage:\n\"The young engineer had triple-checked the fuel calculations. She had flagged a 0.2 litre discrepancy and corrected it before the race. During the race, the car crossed the finish line with 0.1 litres remaining.\"\n\nTap the detail that BEST supports the prediction that her attention to detail saved the race.",
+          "inputType": "text_tap_select",
+          "passage": "The young engineer had triple-checked the fuel calculations. She had flagged a 0.2 litre discrepancy and corrected it before the race. During the race, the car crossed the finish line with 0.1 litres remaining.",
+          "selectableSegments": ["The young engineer had triple-checked the fuel calculations.", "She had flagged a 0.2 litre discrepancy and corrected it before the race.", "During the race, the car crossed the finish line with 0.1 litres remaining."],
+          "correctAnswer": "She had flagged a 0.2 litre discrepancy and corrected it before the race.",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "She had flagged a 0.2 litre discrepancy and corrected it before the race.",
+            "reasoning": "The car finished with only 0.1 litres remaining — it would have run out of fuel if uncorrected. The 0.2 litre correction is what made the difference. Triple-checking shows method, but finding and fixing the actual error is the evidence that saved the race.",
+            "samLine": "The most specific evidence (finding the exact error and fixing it) predicts the outcome most directly!"
+          },
+          "pitWallHint": "The car finished with 0.1L left. Which detail explains why it didn't run out?"
+        },
+        {
+          "id": "w8_e1_q4",
+          "stem": "Read this passage:\n\"The race director's voice was steady on the radio, but his pen clicked four times in rapid succession. The safety car was in, the race was live, and everyone on the pit wall was watching him.\"\n\nWhat does the repeated pen-clicking most likely imply?",
+          "inputType": "multiple_choice",
+          "options": ["He is under pressure despite his calm exterior", "He is confident and in complete control", "He is bored and distracted during the race", "He is signalling to the team to make a pitstop"],
+          "correctIndex": 0,
+          "correctAnswer": "He is under pressure despite his calm exterior",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "His voice was steady on the radio, but his pen clicked four times in rapid succession.",
+            "reasoning": "The contrast ('but') between the steady voice and the rapid pen-clicking is the key. The voice is controlled — public-facing. The pen clicking is unconscious — revealing inner stress. 'But' signals the true emotion beneath the professional exterior.",
+            "samLine": "The word 'but' signals a contrast — the outward appearance vs the inner truth. Look for what the 'but' reveals!"
+          },
+          "pitWallHint": "Notice the contrast between his voice and his pen. What does the pen-clicking reveal that his voice hides?"
+        },
+        {
+          "id": "w8_e1_q5",
+          "stem": "Read this passage:\n\"The team manager told the drivers they needed to bring it home safely. He reminded them that the car, the sponsor, and the team's future all depended on it. Both drivers nodded. They understood.\"\n\nWho does 'They' refer to in the last sentence?",
+          "inputType": "multiple_choice",
+          "options": ["Both drivers", "The team manager and the drivers", "The team and the sponsors", "The mechanics"],
+          "correctIndex": 0,
+          "correctAnswer": "Both drivers",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Both drivers nodded. They understood.",
+            "reasoning": "'Both drivers nodded' is the subject — then 'They understood' directly follows it. 'They' continues referring to the same subject: both drivers. The team manager told them; they (the drivers) understood.",
+            "samLine": "When a pronoun immediately follows a stated subject, it almost always refers to that exact subject!"
+          },
+          "pitWallHint": "Who nodded in the sentence just before 'They understood'?"
+        },
+        {
+          "id": "w8_e1_q6",
+          "stem": "Read this passage:\n\"One lap to go. The leader and the chaser. Separated by eight-tenths of a second. No one in the grandstand sat down. The commentator's voice dropped to almost nothing.\"\n\nWhat is the author's purpose in this passage?",
+          "inputType": "multiple_choice",
+          "options": ["To entertain and build suspense for the reader", "To inform the reader about the points system", "To persuade the reader to attend live races", "To describe what the cars look like on track"],
+          "correctIndex": 0,
+          "correctAnswer": "To entertain and build suspense for the reader",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "No one in the grandstand sat down. The commentator's voice dropped to almost nothing.",
+            "reasoning": "Short sentences, crowd reactions, and a hushed commentator all create tension. There are no facts or arguments — only atmosphere. The author is building suspense to entertain the reader, making them feel they are there.",
+            "samLine": "Short sentences + crowd reactions + silence = building tension to ENTERTAIN the reader!"
+          },
+          "pitWallHint": "What effect do the short sentences and crowd reactions create? What is the author trying to make you feel?"
+        },
+        {
+          "id": "w8_e1_q7",
+          "stem": "Read this passage:\n\"We cannot allow the cost of motorsport to continue rising unchecked. Young talent is being priced out before it is even discovered. The governing bodies must act now to regulate entry costs or risk losing an entire generation of potential champions.\"\n\nWhich is the BEST one-sentence summary of this argument?",
+          "inputType": "multiple_choice",
+          "options": ["Governing bodies must limit costs to give talented young drivers a chance", "Motorsport is already too expensive for most young drivers", "Entry fees in motorsport have been rising for decades", "Young drivers need better support from their families and sponsors"],
+          "correctIndex": 0,
+          "correctAnswer": "Governing bodies must limit costs to give talented young drivers a chance",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The governing bodies must act now to regulate entry costs or risk losing an entire generation of potential champions.",
+            "reasoning": "The final sentence states the conclusion: governing bodies must regulate costs. The rest of the passage provides the reason (talent priced out). A good summary combines the action required AND who benefits — the talented young drivers.",
+            "samLine": "The best summary captures the solution AND who it helps — not just one of them!"
+          },
+          "pitWallHint": "What does the author want governing bodies to DO, and WHY? Your summary needs both parts."
+        },
+        {
+          "id": "w8_e1_q8",
+          "stem": "Read this passage:\n\"The mechanic had worked on every car that had won the championship for the past decade. He never sought the spotlight. His name wasn't on the trophy. But on every podium, if you looked carefully, you could see him — always at the back, always smiling.\"\n\nWhat does the author most likely want the reader to feel about this mechanic?",
+          "inputType": "multiple_choice",
+          "options": ["Admiration for his dedication without seeking recognition", "Sympathy because he was never given proper credit", "Curiosity about why he stayed in the background", "Sadness that his name was not on the trophy"],
+          "correctIndex": 0,
+          "correctAnswer": "Admiration for his dedication without seeking recognition",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "EMOTIONAL INFERENCE",
+          "skillEmoji": "🎭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "He never sought the spotlight... always at the back, always smiling.",
+            "reasoning": "The mechanic chooses to stay in the background ('never sought the spotlight') but is happy ('always smiling'). The contrast between his contribution (every winning car) and his invisibility creates a portrait of quiet dignity. The author frames this positively — he is content, not bitter.",
+            "samLine": "When a character has great impact but seeks no recognition AND is happy, the author wants you to ADMIRE them — not pity them!"
+          },
+          "pitWallHint": "Is the mechanic bitter about not getting credit, or content? What does 'always smiling' suggest?"
+        }
+      ]
+    },
+    {
+      "sessionId": "english_2",
+      "subject": "english",
+      "title": "Championship English: Podium Lap",
+      "briefing": "Final session of the championship year. Eight questions. Every skill combined. Read with everything you've learned this season. This is your podium lap, Engineer!",
+      "xpAvailable": 180,
+      "legoPartAtStake": "World Champion Car",
+      "questions": [
+        {
+          "id": "w8_e2_q1",
+          "stem": "Read this passage:\n\"The veteran driver pulled over voluntarily to let the rookie past. It wasn't in the rules. It wasn't in the strategy. After the race, when asked why, he just said: 'Because I remember what it felt like to be him.'\"\n\nWhat does his answer most reveal about his character?",
+          "inputType": "multiple_choice",
+          "options": ["Empathy — he can still feel another's experience from his own past", "Regret — he wishes he had driven differently when he was young", "Generosity — he wanted to give away his points", "Strategy — he was following a secret team order"],
+          "correctIndex": 0,
+          "correctAnswer": "Empathy — he can still feel another's experience from his own past",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "EMOTIONAL INFERENCE",
+          "skillEmoji": "🎭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "'Because I remember what it felt like to be him.'",
+            "reasoning": "The driver didn't follow rules or strategy — he followed memory and feeling. 'I remember what it felt like' shows he is putting himself in the rookie's position. This is empathy — understanding someone else's experience by connecting it to your own.",
+            "samLine": "When a character acts based on personal memory and feeling for another, that is empathy in action!"
+          },
+          "pitWallHint": "Why did he do something that wasn't required? What does 'I remember what it felt like to be him' reveal?"
+        },
+        {
+          "id": "w8_e2_q2",
+          "stem": "Read this passage:\n\"The car that crossed the finish line first hadn't been the fastest all season. But its engineers had understood something the others had missed: it is not the fastest car that wins — it is the most reliable one.\"\n\nWhat does the author imply about racing strategy?",
+          "inputType": "multiple_choice",
+          "options": ["Consistency and reliability matter more than peak speed in the long run", "The fastest car always has mechanical problems", "Engineers are more important than drivers in F1", "The most unreliable cars often beat the fastest ones"],
+          "correctIndex": 0,
+          "correctAnswer": "Consistency and reliability matter more than peak speed in the long run",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "It is not the fastest car that wins — it is the most reliable one.",
+            "reasoning": "This direct statement from the author encapsulates the implied lesson: reliability > raw speed over a whole season. The example of a not-fastest car winning proves this point.",
+            "samLine": "When an author states a rule or lesson directly, that IS the implied meaning — it's their main message!"
+          },
+          "pitWallHint": "What lesson does the winning car's story teach us about what really matters in racing?"
+        },
+        {
+          "id": "w8_e2_q3",
+          "stem": "Read this passage:\n\"The data showed the tyres would last another 8 laps. The driver had been told to push hard. She had been on this compound before and knew differently. She backed off half a second per lap. The tyres lasted 11 laps.\"\n\nTap the detail that BEST predicts the driver would make the tyres last longer than the data suggested.",
+          "inputType": "text_tap_select",
+          "passage": "The data showed the tyres would last another 8 laps. The driver had been told to push hard. She had been on this compound before and knew differently. She backed off half a second per lap. The tyres lasted 11 laps.",
+          "selectableSegments": ["The data showed the tyres would last another 8 laps.", "She had been on this compound before and knew differently.", "She backed off half a second per lap."],
+          "correctAnswer": "She had been on this compound before and knew differently.",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "She had been on this compound before and knew differently.",
+            "reasoning": "This is the causal detail — WHY she backed off. 'Knew differently' means she had prior experience that told her the data was wrong. This knowledge is what predicts she would succeed: she acted on experience rather than only on data.",
+            "samLine": "In prediction questions, look for the detail that EXPLAINS why the outcome occurs — the cause, not just the action!"
+          },
+          "pitWallHint": "Which detail explains WHY she believed she could make the tyres last longer? That's what predicts the outcome."
+        },
+        {
+          "id": "w8_e2_q4",
+          "stem": "Read this passage:\n\"The car is just a machine. It does not care about championships or glory. But the team that builds it, the driver who steers it, and the engineers who programme every millisecond of its behaviour — they care. And that is what separates a car from a champion.\"\n\nWhat is the author implying about what makes a true champion?",
+          "inputType": "multiple_choice",
+          "options": ["Human passion and care are what transform a machine into a championship contender", "The car's engineering is the most important factor in winning", "Drivers care more about winning than engineers do", "A championship is won by the machine, not the humans behind it"],
+          "correctIndex": 0,
+          "correctAnswer": "Human passion and care are what transform a machine into a championship contender",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "They care. And that is what separates a car from a champion.",
+            "reasoning": "The author's contrast between the car (machine, no feelings) and the team (they care) is the key. The conclusion — 'that is what separates a car from a champion' — implies that caring is what creates greatness. The machine is the tool; the people are the champions.",
+            "samLine": "The author's conclusion tells you the implied message — what 'separates' things is always the key difference!"
+          },
+          "pitWallHint": "What does the author say separates a car from a champion? That's the implied message."
+        },
+        {
+          "id": "w8_e2_q5",
+          "stem": "Read this passage:\n\"The constructor's trophy was placed in the centre of the room. Around it stood the team. No one moved to pick it up. The team principal gestured to the newest apprentice mechanic — just 17 years old, first season — and said: 'You earned this as much as anyone. You take it.'\"\n\nWho does 'You' refer to throughout the team principal's statement?",
+          "inputType": "multiple_choice",
+          "options": ["The newest apprentice mechanic", "The whole team", "The most senior mechanic", "The team principal himself"],
+          "correctIndex": 0,
+          "correctAnswer": "The newest apprentice mechanic",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The team principal gestured to the newest apprentice mechanic... and said: 'You earned this as much as anyone. You take it.'",
+            "reasoning": "'You' in speech is addressed to the person being gestured at or spoken to directly. The team principal gestured TO the apprentice mechanic, then spoke to them. Both uses of 'You' refer to the apprentice.",
+            "samLine": "In spoken dialogue, 'you' always refers to the person being addressed — trace the gesture or look!"
+          },
+          "pitWallHint": "Who did the team principal gesture towards and then speak to? That's who 'You' refers to."
+        },
+        {
+          "id": "w8_e2_q6",
+          "stem": "Read this passage:\n\"Abu Dhabi at dusk: the track glows amber in the fading sun. The cool salt air drifts in from the sea. Palm trees line the pit lane. Here, at the edge of the desert, the world's fastest cars will soon scream to life.\"\n\nWhat is the primary purpose of this passage?",
+          "inputType": "multiple_choice",
+          "options": ["To describe the atmosphere and setting of Abu Dhabi beautifully", "To inform the reader about the circuit's technical layout", "To persuade the reader that Abu Dhabi is the best race venue", "To entertain with a dramatic racing story"],
+          "correctIndex": 0,
+          "correctAnswer": "To describe the atmosphere and setting of Abu Dhabi beautifully",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The track glows amber in the fading sun. The cool salt air drifts in from the sea.",
+            "reasoning": "Multiple sensory details (sight: amber glow; smell/feel: cool salt air; sight: palm trees) paint a vivid picture. There are no facts, no arguments, no drama yet — only atmosphere. This is descriptive writing designed to place the reader in the scene.",
+            "samLine": "When every sentence adds a sensory detail to create atmosphere, the purpose is always to DESCRIBE!"
+          },
+          "pitWallHint": "Count the sensory details (sights, sounds, smells). When every sentence adds one, what is the purpose?"
+        },
+        {
+          "id": "w8_e2_q7",
+          "stem": "Read this passage:\n\"Formula 1 has never been more popular. Viewing figures have tripled in a decade. New markets in the Americas and Asia are embracing the sport. Yet the teams and the FIA are still making decisions behind closed doors, with no input from the fans who fund the sport. This must change.\"\n\nWhat does the author argue should change, and why?",
+          "inputType": "multiple_choice",
+          "options": ["Decision-making should be more transparent and include fan input, because fans fund the sport", "The FIA should reduce the number of races in new markets", "Teams should share their race strategies with fans before the race", "F1 viewing figures should be published publicly every season"],
+          "correctIndex": 0,
+          "correctAnswer": "Decision-making should be more transparent and include fan input, because fans fund the sport",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Teams and the FIA are still making decisions behind closed doors, with no input from the fans who fund the sport. This must change.",
+            "reasoning": "The argument has a clear structure: success (popularity, viewing figures) + problem (closed decisions, no fan input) + solution ('This must change'). The reason given for the change is that fans fund the sport — making them stakeholders who deserve a voice.",
+            "samLine": "A complete argument summary includes: what should change + the reason why. Don't leave out either part!"
+          },
+          "pitWallHint": "What does the author say 'must change'? And what reason do they give for why fans deserve a voice?"
+        },
+        {
+          "id": "w8_e2_q8",
+          "stem": "Read this passage:\n\"In the end, the car was parked in the museum. The trophies were on display. The records were in the history books. But what the team remembered most wasn't any of that. It was the Tuesday morning in February, at 6am, in an empty garage, when they first looked at each other and thought: we might actually do this.\"\n\nWhat does the author most want the reader to understand about the team's journey?",
+          "inputType": "multiple_choice",
+          "options": ["The belief and hope at the beginning was the most meaningful part of their journey", "The trophies and records were the most important things they achieved", "Working early mornings is the secret to success in motorsport", "The museum was the best place for the car to end up"],
+          "correctIndex": 0,
+          "correctAnswer": "The belief and hope at the beginning was the most meaningful part of their journey",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "What the team remembered most wasn't any of that. It was the Tuesday morning in February, at 6am, in an empty garage, when they first looked at each other and thought: we might actually do this.",
+            "reasoning": "The author deliberately contrasts the tangible achievements (trophies, records, museum) with an ordinary early morning moment of shared belief. By saying 'what they remembered most' was the humble beginning, the author implies that hope and belief — not prizes — are the true heart of achievement.",
+            "samLine": "When an author says 'what they remembered most' was something small and quiet, they are showing what TRULY matters in human experience!"
+          },
+          "pitWallHint": "The author says the team remembered a humble 6am moment MORE than the trophies. What does that imply about what truly matters?"
+        }
+      ]
+    }
+  ]
+}

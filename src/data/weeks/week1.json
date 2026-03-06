@@ -1,0 +1,725 @@
+{
+  "week": 1,
+  "grandPrix": "Australian Grand Prix",
+  "circuit": "Albert Park, Melbourne",
+  "sessions": [
+    {
+      "sessionId": "maths_1",
+      "subject": "maths",
+      "title": "Fuel & Lap Calculations",
+      "briefing": "Your driver is 8 laps from the podium. The strategy team needs your calculations to call the right pit window. Focus, Engineer. Every number counts.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Rear Wing",
+      "questions": [
+        {
+          "id": "w1_m1_q1",
+          "stem": "An F1 car uses 2.4 litres of fuel every 10 laps. The race is 50 laps long. How much fuel does the car use in total?",
+          "inputType": "multiple_choice",
+          "options": ["10L", "12L", "24L", "120L"],
+          "correctIndex": 1,
+          "correctAnswer": "12L",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — What we know: the car uses 2.4L every 10 laps. The race is 50 laps long. What we need: total fuel used.",
+              "🔧 CHOOSE YOUR TOOL — The crew used: multiply in groups of 10. This keeps the numbers easy!",
+              "⚙️ EXECUTE THE STOP — 50 ÷ 10 = 5 groups of 10 laps. Then 5 × 2.4L = 12 litres.",
+              "📻 RADIO BACK — Does 12L make sense? An F1 tank holds around 110L, so using 12L in a race sounds right!"
+            ]
+          },
+          "pitWallHint": "How many groups of 10 laps are there in 50 laps?"
+        },
+        {
+          "id": "w1_m1_q2",
+          "stem": "A pit stop takes 2.8 seconds for tyres. Adding a front wing change takes 4 more seconds. How long is the total pit stop?",
+          "inputType": "number_input",
+          "correctAnswer": "6.8",
+          "unit": "seconds",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Tyre change: 2.8 seconds. Wing change adds: 4 more seconds. Find: total time.",
+              "🔧 CHOOSE YOUR TOOL — Simple addition: combine both times together.",
+              "⚙️ EXECUTE THE STOP — 2.8 + 4.0 = 6.8 seconds total.",
+              "📻 RADIO BACK — A normal pit stop is 2–3 seconds, so 6.8 seconds for extra work sounds just right!"
+            ]
+          },
+          "pitWallHint": "Add the two times together. Be careful with the decimal!"
+        },
+        {
+          "id": "w1_m1_q3",
+          "stem": "The race has 58 laps. The leader has completed 34 laps. How many laps remain?",
+          "inputType": "multiple_choice",
+          "options": ["14", "22", "24", "26"],
+          "correctIndex": 2,
+          "correctAnswer": "24",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Total laps: 58. Completed: 34. Find: how many laps are left.",
+              "🔧 CHOOSE YOUR TOOL — Subtraction: take the completed laps away from the total.",
+              "⚙️ EXECUTE THE STOP — 58 − 34 = 24 laps remaining.",
+              "📻 RADIO BACK — Is 24 laps about right? It's less than half of 58, which makes sense since we're past halfway!"
+            ]
+          },
+          "pitWallHint": "Subtract the laps completed from the total laps."
+        },
+        {
+          "id": "w1_m1_q4",
+          "stem": "Three drivers set their lap times: Driver A = 1 min 24 sec, Driver B = 1 min 19 sec, Driver C = 1 min 27 sec. Drag the FASTEST lap time into the podium zone.",
+          "inputType": "drag_and_drop",
+          "dragItems": ["1:24", "1:19", "1:27"],
+          "dropZoneLabel": "Fastest Lap",
+          "correctAnswer": "1:19",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Three times: 1:24, 1:19, and 1:27. Find: which is fastest.",
+              "🔧 CHOOSE YOUR TOOL — Comparing times: smaller number = faster in lap times.",
+              "⚙️ EXECUTE THE STOP — Compare the seconds: 24 vs 19 vs 27. The smallest is 19, so 1:19 is fastest.",
+              "📻 RADIO BACK — 1:19 is about 5 seconds faster than 1:24. In F1, that's a massive gap!"
+            ]
+          },
+          "pitWallHint": "Smaller time = faster lap. Look at the seconds after the colon."
+        },
+        {
+          "id": "w1_m1_q5",
+          "stem": "A LEGO F1 car model uses 48 pieces. You have 6 bags of pieces with the same number in each. How many pieces are in each bag?",
+          "inputType": "multiple_choice",
+          "options": ["6", "7", "8", "9"],
+          "correctIndex": 2,
+          "correctAnswer": "8",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Total pieces: 48. Number of bags: 6. Find: pieces per bag.",
+              "🔧 CHOOSE YOUR TOOL — Division: share the total equally between the bags.",
+              "⚙️ EXECUTE THE STOP — 48 ÷ 6 = 8. Each bag has 8 pieces.",
+              "📻 RADIO BACK — Check: 8 × 6 = 48. ✅ The check works — 8 is correct!"
+            ]
+          },
+          "pitWallHint": "Think about what times 6 gives you 48."
+        },
+        {
+          "id": "w1_m1_q6",
+          "stem": "A team earns 10 championship points for 1st place, 8 for 2nd, 6 for 3rd, 4 for 4th. After 3 races, a driver finishes: 1st, 3rd, 2nd. How many championship points do they have?",
+          "inputType": "number_input",
+          "correctAnswer": "24",
+          "unit": "points",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — 1st = 10pts, 2nd = 8pts, 3rd = 6pts. Results: 1st, 3rd, 2nd.",
+              "🔧 CHOOSE YOUR TOOL — Work out each race, then add them together.",
+              "⚙️ EXECUTE THE STOP — Race 1 (1st): 10pts. Race 2 (3rd): 6pts. Race 3 (2nd): 8pts. Total: 10 + 6 + 8 = 24 points.",
+              "📻 RADIO BACK — 24 points from 3 races — that's an 8 point average per race. Solid consistent driving!"
+            ]
+          },
+          "pitWallHint": "Find the points for each race separately, then add them all up."
+        },
+        {
+          "id": "w1_m1_q7",
+          "stem": "The pattern below shows pitstop times (in seconds): 3.2, 2.8, 3.2, 2.8, __. What comes next?",
+          "inputType": "multiple_choice",
+          "options": ["2.4", "3.2", "2.8", "3.6"],
+          "correctIndex": 1,
+          "correctAnswer": "3.2",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Sequence: 3.2, 2.8, 3.2, 2.8, ___. Find: the next number.",
+              "🔧 CHOOSE YOUR TOOL — Pattern recognition: look for a repeating sequence.",
+              "⚙️ EXECUTE THE STOP — The pattern alternates: 3.2, 2.8, 3.2, 2.8... Two numbers keep swapping. After 2.8 comes 3.2 again.",
+              "📻 RADIO BACK — The rule is: these two times alternate every pit stop. The next stop will be 3.2 seconds."
+            ]
+          },
+          "pitWallHint": "Look at every other number. What do you notice?"
+        },
+        {
+          "id": "w1_m1_q8",
+          "stem": "A race engineer earns £85 per hour. She works 12 hours on race day. How much does she earn in total?",
+          "inputType": "number_input",
+          "correctAnswer": "1020",
+          "unit": "£",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Rate: £85 per hour. Hours: 12. Find: total earnings.",
+              "🔧 CHOOSE YOUR TOOL — Multiplication: rate × hours.",
+              "⚙️ EXECUTE THE STOP — 85 × 12. Split: 85 × 10 = 850. 85 × 2 = 170. 850 + 170 = £1,020.",
+              "📻 RADIO BACK — £1,020 for 12 hours means about £85 per hour — that matches! ✅"
+            ]
+          },
+          "pitWallHint": "Try splitting 12 into 10 + 2 to make the multiplication easier."
+        }
+      ]
+    },
+    {
+      "sessionId": "maths_2",
+      "subject": "maths",
+      "title": "Shapes & Measurements on the Circuit",
+      "briefing": "The mechanics need your geometry skills to design the new LEGO garage. Every measurement must be precise, Engineer. The championship depends on your accuracy.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Front Wing",
+      "questions": [
+        {
+          "id": "w1_m2_q1",
+          "stem": "A LEGO track border is a rectangle 20 studs long and 12 studs wide. What is its perimeter?",
+          "inputType": "multiple_choice",
+          "options": ["32 studs", "64 studs", "240 studs", "44 studs"],
+          "correctIndex": 1,
+          "correctAnswer": "64 studs",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Rectangle: length = 20 studs, width = 12 studs. Find: perimeter (the distance all the way around).",
+              "🔧 CHOOSE YOUR TOOL — Perimeter formula: 2 × (length + width).",
+              "⚙️ EXECUTE THE STOP — 2 × (20 + 12) = 2 × 32 = 64 studs.",
+              "📻 RADIO BACK — That means 64 border pieces for the whole track border. Let's double-check: 20 + 12 + 20 + 12 = 64. ✅"
+            ]
+          },
+          "pitWallHint": "Perimeter means ALL the way around. Add up all four sides."
+        },
+        {
+          "id": "w1_m2_q2",
+          "stem": "A pit garage floor is 8 metres long and 5 metres wide. What is its area?",
+          "inputType": "number_input",
+          "correctAnswer": "40",
+          "unit": "m²",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Rectangle floor: 8m long, 5m wide. Find: area (the space inside).",
+              "🔧 CHOOSE YOUR TOOL — Area formula: length × width.",
+              "⚙️ EXECUTE THE STOP — 8 × 5 = 40 square metres (m²).",
+              "📻 RADIO BACK — 40 m² is about the size of a large classroom. Plenty of room for 3 race cars!"
+            ]
+          },
+          "pitWallHint": "Area = length × width. Don't forget the squared units (m²)!"
+        },
+        {
+          "id": "w1_m2_q3",
+          "stem": "A square LEGO baseplate has sides of 32 studs. What is its area in square studs?",
+          "inputType": "multiple_choice",
+          "options": ["128", "256", "512", "1024"],
+          "correctIndex": 3,
+          "correctAnswer": "1024",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Square: all sides = 32 studs. Find: area.",
+              "🔧 CHOOSE YOUR TOOL — Area of a square: side × side.",
+              "⚙️ EXECUTE THE STOP — 32 × 32. Split: 30 × 32 = 960. 2 × 32 = 64. 960 + 64 = 1,024 square studs.",
+              "📻 RADIO BACK — A 32×32 baseplate really does have 1,024 stud positions — that's why LEGO labels them that way!"
+            ]
+          },
+          "pitWallHint": "For a square, multiply the side length by itself."
+        },
+        {
+          "id": "w1_m2_q4",
+          "stem": "Drag the correct area label onto the shape: A rectangle 6cm long and 4cm wide.",
+          "inputType": "drag_and_drop",
+          "dragItems": ["10 cm²", "20 cm²", "24 cm²", "48 cm²"],
+          "dropZoneLabel": "Area = ?",
+          "correctAnswer": "24 cm²",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Rectangle: 6cm × 4cm. Find: area.",
+              "🔧 CHOOSE YOUR TOOL — Area = length × width.",
+              "⚙️ EXECUTE THE STOP — 6 × 4 = 24 cm².",
+              "📻 RADIO BACK — 24 cm² means you could fit 24 one-centimetre squares inside this rectangle. Check: 6 rows of 4 = 24. ✅"
+            ]
+          },
+          "pitWallHint": "Multiply the two measurements together."
+        },
+        {
+          "id": "w1_m2_q5",
+          "stem": "A LEGO racing track is 32 studs long and 16 studs wide. Each stud is 8mm. What is the perimeter of the track in centimetres?",
+          "inputType": "multiple_choice",
+          "options": ["48cm", "76.8cm", "96cm", "38.4cm"],
+          "correctIndex": 1,
+          "correctAnswer": "76.8cm",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Length: 32 studs. Width: 16 studs. Each stud = 8mm. Find: perimeter in cm.",
+              "🔧 CHOOSE YOUR TOOL — Convert first (mm to cm), then use the perimeter formula.",
+              "⚙️ EXECUTE THE STOP — Length: 32 × 8mm = 256mm = 25.6cm. Width: 16 × 8mm = 128mm = 12.8cm. Perimeter: 2 × (25.6 + 12.8) = 2 × 38.4 = 76.8cm.",
+              "📻 RADIO BACK — 76.8cm is about the length of your arm! That's a nicely sized LEGO track."
+            ]
+          },
+          "pitWallHint": "Convert to centimetres FIRST, then calculate the perimeter."
+        },
+        {
+          "id": "w1_m2_q6",
+          "stem": "A triangular warning sign at the pit entry has a base of 30cm and a height of 24cm. What is its area?",
+          "inputType": "number_input",
+          "correctAnswer": "360",
+          "unit": "cm²",
+          "xpValue": 15,
+          "difficulty": "core",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Triangle: base = 30cm, height = 24cm. Find: area.",
+              "🔧 CHOOSE YOUR TOOL — Area of a triangle: (base × height) ÷ 2.",
+              "⚙️ EXECUTE THE STOP — (30 × 24) ÷ 2 = 720 ÷ 2 = 360 cm².",
+              "📻 RADIO BACK — A triangle is always exactly half the rectangle with the same base and height. 360 = 720 ÷ 2. ✅"
+            ]
+          },
+          "pitWallHint": "Triangle area = (base × height) ÷ 2"
+        },
+        {
+          "id": "w1_m2_q7",
+          "stem": "A circuit is made of two rectangles joined together. Rectangle A is 12m × 8m. Rectangle B is 6m × 4m. What is the total area?",
+          "inputType": "multiple_choice",
+          "options": ["72 m²", "96 m²", "120 m²", "136 m²"],
+          "correctIndex": 2,
+          "correctAnswer": "120 m²",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Two rectangles: A = 12m × 8m. B = 6m × 4m. Find: combined area.",
+              "🔧 CHOOSE YOUR TOOL — Calculate each area separately, then add them together.",
+              "⚙️ EXECUTE THE STOP — Rectangle A: 12 × 8 = 96 m². Rectangle B: 6 × 4 = 24 m². Total: 96 + 24 = 120 m².",
+              "📻 RADIO BACK — 120 m² for the whole track area. That's bigger than most school classrooms!"
+            ]
+          },
+          "pitWallHint": "Find the area of EACH rectangle first, then add them."
+        },
+        {
+          "id": "w1_m2_q8",
+          "stem": "A square paddock has a perimeter of 96m. What is its area?",
+          "inputType": "number_input",
+          "correctAnswer": "576",
+          "unit": "m²",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "explanation": {
+            "type": "pit_crew_4step",
+            "steps": [
+              "📋 READ THE PIT BRIEF — Square paddock. Perimeter = 96m. Find: area. Note: we need to find the side length first!",
+              "🔧 CHOOSE YOUR TOOL — Work backwards: perimeter of a square = 4 × side. So side = perimeter ÷ 4.",
+              "⚙️ EXECUTE THE STOP — Side = 96 ÷ 4 = 24m. Area = 24 × 24 = 576 m².",
+              "📻 RADIO BACK — A 24m × 24m paddock. That's about the size of a large school hall!"
+            ]
+          },
+          "pitWallHint": "Find the side length first using the perimeter, then calculate area."
+        }
+      ]
+    },
+    {
+      "sessionId": "english_1",
+      "subject": "english",
+      "title": "Reading the Race: Emotional Inference",
+      "briefing": "Incoming transmission from the pit crew. They need you to decode what's really happening — not just what the text says, but what it MEANS. Listen carefully, Engineer.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Cockpit",
+      "questions": [
+        {
+          "id": "w1_e1_q1",
+          "stem": "Read the passage, then answer: How is Mia feeling just before the race starts?\n\n\"Mia gripped the steering wheel so hard her knuckles turned white. She kept her eyes forward, away from the crowd. Her mouth was dry and she swallowed twice before the lights went out.\"",
+          "inputType": "multiple_choice",
+          "options": ["Excited", "Bored", "Nervous", "Angry"],
+          "correctIndex": 2,
+          "correctAnswer": "Nervous",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "EMOTIONAL INFERENCE",
+          "skillEmoji": "🎭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "knuckles turned white... away from the crowd... mouth was dry",
+            "reasoning": "The text never says Mia is nervous — but look at the clues: white knuckles (gripping too hard shows tension), avoiding the crowd (not wanting to look), dry mouth (a classic nervous reaction). When you put all three clues together, 'nervous' is the only answer that fits ALL the evidence.",
+            "samLine": "Great detectives look for CLUSTERS of clues, not just one. Three signs of nervousness = nervous!"
+          },
+          "pitWallHint": "Look for physical reactions in the text — what do they tell you about how Mia feels?"
+        },
+        {
+          "id": "w1_e1_q2",
+          "stem": "Read the passage, then answer: What does the text suggest about how Jake feels about losing?\n\n\"Jake removed his helmet slowly and set it on the pit wall. He sat down on the tyre wall and stared at the ground for a long time. When his engineer came over to speak, Jake held up one hand without looking up.\"",
+          "inputType": "multiple_choice",
+          "options": ["He is relieved it is over", "He is deeply disappointed", "He is angry at his engineer", "He does not care about the result"],
+          "correctIndex": 1,
+          "correctAnswer": "He is deeply disappointed",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "EMOTIONAL INFERENCE",
+          "skillEmoji": "🎭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "stared at the ground for a long time... held up one hand without looking up",
+            "reasoning": "Each action is a clue: removing the helmet slowly (no rush — deflated), staring at the ground (classic body language for sadness/disappointment), and refusing to even look up when spoken to (shutting down emotionally). None of these suggest relief, anger, or not caring. They all point to deep disappointment.",
+            "samLine": "Body language clues are powerful in texts. What someone DOES tells us what they FEEL, even when the author doesn't say it directly."
+          },
+          "pitWallHint": "Focus on Jake's body language. What do his actions tell you?"
+        },
+        {
+          "id": "w1_e1_q3",
+          "stem": "Tap the phrase that BEST shows how the crowd feels about the race.\n\n\"As the chequered flag fell, the crowd erupted — flags flew, horns blared, and strangers hugged each other as if they had known each other for years.\"",
+          "inputType": "text_tap_select",
+          "passage": "As the chequered flag fell, the crowd erupted — flags flew, horns blared, and strangers hugged each other as if they had known each other for years.",
+          "selectableSegments": [
+            "the crowd erupted",
+            "flags flew, horns blared",
+            "strangers hugged each other as if they had known each other for years",
+            "As the chequered flag fell"
+          ],
+          "correctAnswer": "strangers hugged each other as if they had known each other for years",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "EMOTIONAL INFERENCE",
+          "skillEmoji": "🎭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "strangers hugged each other as if they had known each other for years",
+            "reasoning": "While all the phrases show excitement, the image of strangers hugging like old friends is the most powerful and specific. It shows the emotion was so strong it broke down normal barriers between people. This is the BEST evidence of how intense and joyful the crowd's reaction was.",
+            "samLine": "When choosing evidence, pick the BEST example — the one that shows the idea most clearly, not just any example."
+          },
+          "pitWallHint": "Which phrase shows the strongest, most specific emotion — not just any emotion?"
+        },
+        {
+          "id": "w1_e1_q4",
+          "stem": "What does the author imply about the team's chances before the race?\n\n\"The team had worked through the night. Mechanics moved silently between cars, their faces tight with concentration. The chief engineer checked her notes for the fifth time, then closed her notebook and looked at the car for a long moment.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "The team is very confident they will win",
+            "The team is under pressure and working hard",
+            "The mechanics are bored and tired",
+            "The engineer has forgotten what to do"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "The team is under pressure and working hard",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "worked through the night... faces tight with concentration... checked her notes for the fifth time",
+            "reasoning": "Working through the night = exhausted effort. Faces 'tight with concentration' = stress/pressure (not relaxed confidence). Checking notes for the FIFTH time = anxious, wanting everything to be right. Together these imply the team is under serious pressure — not confident, not bored, not forgetful.",
+            "samLine": "Implied meaning is like reading between the lines. The text shows us clues; we put them together to understand what the author WANTS us to feel."
+          },
+          "pitWallHint": "Think about WHY someone checks their notes five times. What feeling does that suggest?"
+        },
+        {
+          "id": "w1_e1_q5",
+          "stem": "How does the team MOST LIKELY feel at the end of this passage?\n\n\"The final lap counter ticked down: 3... 2... 1. In the garage, nobody spoke. Someone gripped a stopwatch. Someone else covered their mouth with both hands.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Bored and uninterested",
+            "Calm and relaxed",
+            "Tense and anxious",
+            "Happy and celebrating"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Tense and anxious",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "EMOTIONAL INFERENCE",
+          "skillEmoji": "🎭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "nobody spoke... gripped a stopwatch... covered their mouth with both hands",
+            "reasoning": "Silence ('nobody spoke') during an exciting moment shows tension — people hold their breath. Gripping objects hard = nervous energy. Covering your mouth = barely able to watch. These are all physical signs of intense anxiety and tension. There's no celebrating yet — the race is still ending.",
+            "samLine": "When characters go QUIET at a tense moment, that silence is the author's way of showing you the pressure they're feeling."
+          },
+          "pitWallHint": "Why do people go silent? What does that tell you about what they're feeling?"
+        },
+        {
+          "id": "w1_e1_q6",
+          "stem": "What does the word 'erupted' suggest about the crowd's reaction?\n\n\"When the driver crossed the line, the crowd erupted.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "The crowd left the stadium",
+            "The crowd reacted quietly and slowly",
+            "The crowd burst into loud, wild celebration",
+            "The crowd was confused about the result"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "The crowd burst into loud, wild celebration",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "the crowd erupted",
+            "reasoning": "The word 'erupted' is borrowed from volcanoes — a sudden, explosive, unstoppable release. Authors use this word to describe reactions that are SUDDEN and POWERFUL. It implies the reaction was loud, wild, and immediate — not quiet, not confused, not an exit.",
+            "samLine": "Authors choose their words carefully! One powerful word like 'erupted' tells you more than a whole sentence of ordinary words would."
+          },
+          "pitWallHint": "Think about where else you've heard the word 'erupted'. What kind of image does it create?"
+        },
+        {
+          "id": "w1_e1_q7",
+          "stem": "Read the passage. What do you think will happen NEXT?\n\n\"Sofia's car was in P2 with 4 laps to go. The leader was 3 seconds ahead. Her engineer's voice crackled over the radio: 'Push now. The tyres are good. This is your window.'\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Sofia will retire from the race with a mechanical problem",
+            "Sofia will try to close the gap and challenge for the lead",
+            "Sofia will pit for new tyres immediately",
+            "Sofia will slow down to protect her current position"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Sofia will try to close the gap and challenge for the lead",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "PREDICTIVE INFERENCE",
+          "skillEmoji": "🔮",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Push now. The tyres are good. This is your window.",
+            "reasoning": "The engineer is telling Sofia to go for it — 'push now' means attack, 'tyres are good' means conditions are right, 'this is your window' means the opportunity is NOW. A prediction must be supported by evidence. The evidence all points to Sofia attacking: she's been told to go, she has the tyres for it, and there are still 4 laps left to close a 3-second gap.",
+            "samLine": "Good predictions aren't guesses — they're supported by evidence in the text. What the characters are TOLD to do usually tells you what they'll DO next."
+          },
+          "pitWallHint": "What is the engineer telling Sofia to do? Use that as your evidence."
+        },
+        {
+          "id": "w1_e1_q8",
+          "stem": "Read the passage. The author wrote this for what main purpose?\n\n\"Formula 1 racing isn't just about the drivers. Behind every podium finish is a team of over 300 engineers, mechanics, strategists, and data analysts who make the impossible possible. The driver holds the wheel; the team steers the outcome.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "To show that drivers are not important",
+            "To explain how a race strategy works",
+            "To argue that the whole team deserves credit for success",
+            "To describe what a race engineer does every day"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "To argue that the whole team deserves credit for success",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The driver holds the wheel; the team steers the outcome.",
+            "reasoning": "The final sentence is the key to the author's purpose. It's a deliberate, balanced statement that says: drivers are part of it, but the TEAM determines the result. The statistic of '300 people' supports this argument. The passage isn't giving instructions or describing one person's job — it's making a clear ARGUMENT that team = success.",
+            "samLine": "The LAST sentence of a passage is often where the author puts their main point. If it sounds like an argument or conclusion, it probably IS the main point!"
+          },
+          "pitWallHint": "Read the last sentence very carefully. What is the author trying to convince you of?"
+        }
+      ]
+    },
+    {
+      "sessionId": "english_2",
+      "subject": "english",
+      "title": "Team Radio: Implied Meaning & Evidence",
+      "briefing": "The team radio is full of messages — but not everything is stated directly. Your job, Engineer, is to read between the lines and decode what's really being said.",
+      "xpAvailable": 180,
+      "legoPartAtStake": "Engine Cover",
+      "questions": [
+        {
+          "id": "w1_e2_q1",
+          "stem": "What does 'it' refer to in the underlined sentence?\n\n\"Max had been working on his LEGO car for three hours. He had carefully sorted the pieces by colour, read the instructions twice, and laid everything out on the table. Finally, ___he___ was ready.\"\n\nWhat does 'he' refer to?",
+          "inputType": "multiple_choice",
+          "options": ["The LEGO car", "Max", "The instructions", "The table"],
+          "correctIndex": 1,
+          "correctAnswer": "Max",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "He had carefully sorted... read... and laid everything out",
+            "reasoning": "This is a pronoun question — 'he' is a pronoun, a word that stands in for a name. To find what 'he' means, look back at who the sentence is about. The whole paragraph is about Max doing things: sorting, reading, laying out. So 'he' = Max. The car can't be ready by itself — it doesn't have hands!",
+            "samLine": "For pronoun questions: look back in the text to find who or what the pronoun is replacing. The answer is always nearby!"
+          },
+          "pitWallHint": "Look at what actions are happening in the sentence. Who or what is doing them?"
+        },
+        {
+          "id": "w1_e2_q2",
+          "stem": "What does the word 'they' refer to in this sentence?\n\n\"The pit crew sprinted out as the car arrived. They moved in perfect unison, each person knowing exactly what to do.\"",
+          "inputType": "multiple_choice",
+          "options": ["The car and the driver", "The pit crew", "The spectators", "The engineers"],
+          "correctIndex": 1,
+          "correctAnswer": "The pit crew",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The pit crew sprinted out... They moved in perfect unison",
+            "reasoning": "The noun immediately before 'they' is 'the pit crew'. They sprinted out — then THEY (the same group) moved in unison. The subject of both sentences is the pit crew, and 'they' is the pronoun that replaces 'the pit crew' in the second sentence.",
+            "samLine": "Pronouns usually refer to the most recently mentioned noun. Look for it in the sentence just before!"
+          },
+          "pitWallHint": "Who is the last group of people mentioned before 'they'?"
+        },
+        {
+          "id": "w1_e2_q3",
+          "stem": "Tap the phrase that BEST shows what the author wants us to understand.\n\n\"Formula 1 cars are tested in wind tunnels for hundreds of hours before race day. A tiny change in the angle of a wing — just one degree — can mean the difference between winning and losing.\"",
+          "inputType": "text_tap_select",
+          "passage": "Formula 1 cars are tested in wind tunnels for hundreds of hours before race day. A tiny change in the angle of a wing — just one degree — can mean the difference between winning and losing.",
+          "selectableSegments": [
+            "Formula 1 cars are tested in wind tunnels for hundreds of hours",
+            "A tiny change in the angle of a wing",
+            "just one degree — can mean the difference between winning and losing",
+            "A tiny change in the angle of a wing — just one degree — can mean the difference between winning and losing"
+          ],
+          "correctAnswer": "A tiny change in the angle of a wing — just one degree — can mean the difference between winning and losing",
+          "xpValue": 15,
+          "difficulty": "foundation",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "just one degree — can mean the difference between winning and losing",
+            "reasoning": "The author's point is that tiny details have huge consequences in F1. The first sentence gives context (lots of testing), but the second sentence contains the KEY message: one tiny degree can decide a championship. This is the best evidence of the author's main implied idea — precision matters enormously.",
+            "samLine": "Look for the sentence that carries the author's CONCLUSION or KEY POINT. It's usually the one that makes the biggest statement."
+          },
+          "pitWallHint": "Which phrase contains the author's main message about F1 engineering?"
+        },
+        {
+          "id": "w1_e2_q4",
+          "stem": "What does the author imply about the relationship between strategy and luck in this passage?\n\n\"When asked if their victory was lucky, the team principal smiled. 'We make our own luck,' she said, 'by being better prepared than everyone else.'\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Luck is the most important factor in racing",
+            "The team got lucky and knows it",
+            "Good preparation creates what looks like luck",
+            "Strategy does not matter — only luck does"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Good preparation creates what looks like luck",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "IMPLIED MEANING",
+          "skillEmoji": "💭",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "'We make our own luck,' she said, 'by being better prepared than everyone else.'",
+            "reasoning": "The team principal is redefining what 'luck' means — she's saying it's not random chance but the result of superior preparation. 'We MAKE our own luck' implies it's in their control. The implied meaning is that what seems like luck to outsiders is actually the result of hard work and planning.",
+            "samLine": "Quotations in texts are super important — authors include them to make a specific point. Ask yourself: WHY did the author include this quote?"
+          },
+          "pitWallHint": "What is the team principal really saying when she says 'we make our own luck'?"
+        },
+        {
+          "id": "w1_e2_q5",
+          "stem": "What is the MAIN argument of this passage?\n\n\"Many people believe Formula 1 is simply about the fastest car. However, records show that the team with the most wins does not always have the fastest car. Strategy, tyre management, and split-second decision-making have decided more championships than raw speed.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "Formula 1 is only about having the fastest car",
+            "Strategy and decisions matter more than just speed",
+            "Tyre management is the most important skill in F1",
+            "Records show that no team wins more than once"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Strategy and decisions matter more than just speed",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Strategy, tyre management, and split-second decision-making have decided more championships than raw speed.",
+            "reasoning": "The passage starts by mentioning what 'many people believe' (fast car = wins) then uses 'However' to introduce the COUNTER-ARGUMENT — the real argument. The final sentence summarises it: other factors beat raw speed. This is the main argument, not just one supporting detail like tyres.",
+            "samLine": "In argument texts, look for the word 'However' or 'But' — it signals that the REAL argument is about to be stated!"
+          },
+          "pitWallHint": "Look for the sentence that starts with 'However'. What does it argue?"
+        },
+        {
+          "id": "w1_e2_q6",
+          "stem": "What does 'this' refer to in the passage?\n\n\"Engineers had calculated that pitting on lap 28 would give them fresh tyres for the final sprint. The driver radioed: 'I trust this completely.'\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "The radio system",
+            "The driver's trust",
+            "The decision to pit on lap 28",
+            "The fresh tyres"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "The decision to pit on lap 28",
+          "xpValue": 15,
+          "difficulty": "core",
+          "skillTag": "PRONOUN REFERENT",
+          "skillEmoji": "🔗",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "Engineers had calculated that pitting on lap 28 would give them fresh tyres... 'I trust this completely.'",
+            "reasoning": "The driver said 'this' in response to hearing the engineers' plan — pitting on lap 28. 'This' refers to the plan or strategy the engineers described. It's not the radio (that's just how they're communicating), not the driver's own trust, and not just the tyres.",
+            "samLine": "When a pronoun like 'this' or 'it' appears in dialogue, it usually refers to the last idea or plan discussed — find what was just being talked about!"
+          },
+          "pitWallHint": "What was the engineers talking about just before the driver spoke?"
+        },
+        {
+          "id": "w1_e2_q7",
+          "stem": "Why did the author most likely include the detail about the mechanics not sleeping?\n\n\"The mechanics had not slept in 36 hours. The car had been completely rebuilt after the practice crash. When the team principal walked into the garage at dawn, she stopped and looked at each face — and said nothing. There were no words.\"",
+          "inputType": "multiple_choice",
+          "options": [
+            "To show that mechanics have poor sleeping habits",
+            "To show the enormous effort and dedication of the team",
+            "To explain why the car was rebuilt after a crash",
+            "To suggest the team principal was not happy with the work"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "To show the enormous effort and dedication of the team",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "WRITER'S PURPOSE",
+          "skillEmoji": "🗣️",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The mechanics had not slept in 36 hours... she stopped and looked at each face — and said nothing.",
+            "reasoning": "Authors don't include details randomly. '36 hours without sleep' emphasises the sacrifice and dedication. The team principal's silence ('no words') implies respect that goes beyond what words can express. Together, these details serve the purpose of showing just how dedicated the team is — not to explain bad sleeping habits or a crash.",
+            "samLine": "Ask: WHY did the author choose to include THIS detail? Details are never accidental — they always serve a purpose."
+          },
+          "pitWallHint": "Why do authors include specific details? What feeling or idea is this detail meant to create?"
+        },
+        {
+          "id": "w1_e2_q8",
+          "stem": "Read the passage and tap the sentence that BEST summarises the author's main point.\n\n\"Pit stops used to take over a minute. Teams had to change all four wheels, refuel the car, and make any repairs. Today, a pit stop takes under three seconds. The technology has changed, but the pressure on the team has never been greater.\"",
+          "inputType": "text_tap_select",
+          "passage": "Pit stops used to take over a minute. Teams had to change all four wheels, refuel the car, and make any repairs. Today, a pit stop takes under three seconds. The technology has changed, but the pressure on the team has never been greater.",
+          "selectableSegments": [
+            "Pit stops used to take over a minute.",
+            "Teams had to change all four wheels, refuel the car, and make any repairs.",
+            "Today, a pit stop takes under three seconds.",
+            "The technology has changed, but the pressure on the team has never been greater."
+          ],
+          "correctAnswer": "The technology has changed, but the pressure on the team has never been greater.",
+          "xpValue": 15,
+          "difficulty": "stretch",
+          "skillTag": "ARGUMENT SUMMARY",
+          "skillEmoji": "📝",
+          "explanation": {
+            "type": "sam_evidence_trail",
+            "quote": "The technology has changed, but the pressure on the team has never been greater.",
+            "reasoning": "The first three sentences are background and historical context. The final sentence is the CONCLUSION — it's what the author wants you to take away. It acknowledges change (technology improved) but adds a twist: pressure has INCREASED. This 'but' structure reveals the main point: progress doesn't reduce pressure, it raises expectations.",
+            "samLine": "In a summary question, look for the sentence that wraps up ALL the ideas — not just one fact or example. The summary sentence usually comes last!"
+          },
+          "pitWallHint": "Which sentence connects ALL the ideas in the passage into one main message?"
+        }
+      ]
+    }
+  ]
+}
